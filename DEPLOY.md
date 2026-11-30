@@ -2,7 +2,7 @@
 
 本專案透過 **GitHub → Vercel 自動部署**：推送到 `main` 分支後，Vercel 會自動 build 並上線。
 
-線上網址：<https://li-ann-pharmacy-manage-git-main-hungchenyu0926s-projects.vercel.app/>
+線上網址：<https://pharmacy-manage.vercel.app/>（GitHub：`Hungchenyu0926/pharmacy-manage`）
 
 ---
 
@@ -22,7 +22,7 @@ git commit -m "說明本次變更"
 git push origin main
 ```
 
-推送後到 [vercel.com](https://vercel.com) → 專案 **li-ann-pharmacy-manage** → **Deployments** 看即時建置進度（約 1–3 分鐘）。
+推送後到 [vercel.com](https://vercel.com) → 專案 **pharmacy-manage** → **Deployments** 看即時建置進度（約 1–3 分鐘）。
 
 ---
 
