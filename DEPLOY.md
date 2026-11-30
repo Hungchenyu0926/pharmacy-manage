@@ -36,8 +36,8 @@ git push origin main
 | 變數名稱 | 用途 | 是否必填 |
 |---|---|---|
 | `ANTHROPIC_API_KEY` | 用藥安全評估（/drug-check）的 AI 分析 | 用到該功能才需要 |
-| `GOOGLE_CREDENTIALS` | Google Sheets 服務帳號憑證（整段 JSON 貼一行） | 慢箋 / 借還 / 業績功能需要 |
-| `SHEET_ID` | Google 試算表 ID | 慢箋 / 借還 / 業績功能需要 |
+| `GOOGLE_CREDENTIALS` | Google Sheets 服務帳號憑證（整段 JSON 貼一行） | 慢箋提醒功能需要 |
+| `SHEET_ID` | Google 試算表 ID | 慢箋提醒功能需要 |
 | `LINE_CHANNEL_ACCESS_TOKEN` | LINE 通知（選填） | 否 |
 | `LINE_ADMIN_USER_ID` | LINE 通知（選填） | 否 |
 
@@ -50,13 +50,11 @@ git push origin main
 
 - [ ] Vercel Deployments 顯示最新 commit 為 **Ready**（綠色）
 - [ ] 開啟線上網址，首頁總覽正常載入
-- [ ] 側邊欄五個項目都可點擊切換：
+- [ ] 側邊欄三個項目都可點擊切換：
   - [ ] 首頁總覽
   - [ ] 慢箋提醒管理
-  - [ ] 藥品借還管理
-  - [ ] 業績管理
   - [ ] 用藥安全評估
-- [ ] 慢箋 / 借還 / 業績頁面能讀到 Google Sheets 資料（若空白 → 檢查 `GOOGLE_CREDENTIALS` / `SHEET_ID`）
+- [ ] 慢箋提醒頁面能讀到 Google Sheets 資料（若空白 → 檢查 `GOOGLE_CREDENTIALS` / `SHEET_ID`）
 - [ ] 用藥安全評估：貼一組用藥清單能跑出分析（若報錯 → 檢查 `ANTHROPIC_API_KEY` 並 Redeploy）
 - [ ] 手機開啟網址，版面正常（表格可左右捲動、選單為 Hamburger）
 
@@ -70,7 +68,7 @@ A：Vercel 未設該變數，或設了但沒 Redeploy。到 Settings → Environ
 **Q：用藥安全評估顯示「credit balance too low」**
 A：Anthropic 帳戶餘額不足，到 <https://console.anthropic.com/> → Plans & Billing 儲值。
 
-**Q：慢箋 / 借還 / 業績頁面空白或報錯**
+**Q：慢箋提醒頁面空白或報錯**
 A：`GOOGLE_CREDENTIALS` 或 `SHEET_ID` 未設 / 設錯，或服務帳號沒有該試算表的存取權限。
 
 **Q：本機開發如何啟動？**

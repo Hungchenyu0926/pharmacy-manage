@@ -13,7 +13,7 @@ const notoSansTC = Noto_Sans_TC({
 
 export const metadata: Metadata = {
   title: '立安藥局 管理系統',
-  description: '立安藥局慢箋提醒與藥品借還管理平台',
+  description: '立安藥局慢箋提醒與用藥安全評估平台',
 };
 
 export default function RootLayout({

@@ -25,28 +25,6 @@ const navItems = [
     label: '慢箋提醒管理',
   },
   {
-    href: '/drug-lending',
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M19 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z" />
-        <path d="M12 11h4M12 16h4M8 11h.01M8 16h.01" />
-      </svg>
-    ),
-    label: '藥品借還管理',
-  },
-  {
-    href: '/performance',
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <line x1="18" y1="20" x2="18" y2="10" />
-        <line x1="12" y1="20" x2="12" y2="4" />
-        <line x1="6"  y1="20" x2="6"  y2="14" />
-        <line x1="2"  y1="20" x2="22" y2="20" />
-      </svg>
-    ),
-    label: '業績管理',
-  },
-  {
     href: '/drug-check',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

@@ -218,44 +218,6 @@ label {
   h1, h2, h3, h4 {
     page-break-after: avoid;
   }
-
-  /* ── 月度報表：關鍵卡片分頁 ── */
-  #print-report {
-    padding: 0 !important;
-  }
-  #print-report > .card:nth-child(n+3) {
-    page-break-before: auto;
-  }
-
-  /* ── 年度趨勢報表 ── */
-  #print-annual {
-    padding: 0 !important;
-  }
-  /* 每個年度摘要卡片不切斷 */
-  #print-annual .year-summary-card {
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
-  /* 多折線圖容器不切斷 */
-  #print-annual .chart-block {
-    break-inside: avoid;
-    page-break-inside: avoid;
-    margin-bottom: 1rem;
-  }
-  /* 慢箋統計大表在年度頁首先換頁 */
-  #print-annual .chronic-table-section {
-    page-break-before: always;
-  }
-  /* 年度趨勢各指標圖：兩欄並排（若頁面夠寬） */
-  #print-annual .rx-charts-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem;
-  }
-  #print-annual .rx-charts-grid > div {
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
 }
 
 /* 滾動條美化 */
