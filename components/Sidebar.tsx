@@ -51,7 +51,7 @@ export default function Sidebar() {
             </svg>
           </div>
           <div>
-            <div className="font-bold text-sm text-[#0e141b] leading-tight">立安藥局</div>
+            <div className="font-bold text-sm text-[#0e141b] leading-tight">藥局</div>
             <div className="text-xs text-[#4e7397]">管理系統</div>
           </div>
         </div>
@@ -83,7 +83,7 @@ export default function Sidebar() {
 
       {/* 底部版本資訊 */}
       <div className="px-5 py-4 border-t border-[#e7edf3]">
-        <p className="text-xs text-[#94a3b8]">立安藥局 © 2025</p>
+        <p className="text-xs text-[#94a3b8]">藥局 © 2025</p>
       </div>
     </div>
   );
@@ -115,7 +115,7 @@ export default function Sidebar() {
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
             </svg>
           </div>
-          <span className="font-bold text-sm text-[#0e141b]">立安藥局 管理系統</span>
+          <span className="font-bold text-sm text-[#0e141b]">藥局管理系統</span>
         </div>
       </div>
 

@@ -44,7 +44,7 @@ export default function DashboardPage() {
       {/* 標題 */}
       <div>
         <h1 className="text-2xl font-bold text-[#0e141b]">首頁總覽</h1>
-        <p className="text-sm text-[#4e7397] mt-1">立安藥局管理系統</p>
+        <p className="text-sm text-[#4e7397] mt-1">藥局管理系統</p>
       </div>
 
       {/* 統計卡片 */}

@@ -94,7 +94,7 @@ export function buildDrugCheckReportHtml(result: DrugCheckResult, patient: Patie
 </style>
 </head>
 <body>
-<h1>立安藥局　用藥安全評估報告</h1>
+<h1>藥局　用藥安全評估報告</h1>
 <p class="meta">報告產生時間：${esc(time)}</p>
 
 <h2>個案基本資料</h2>
