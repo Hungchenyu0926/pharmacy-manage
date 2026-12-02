@@ -1,0 +1,473 @@
+{
+ "checkedAt": "2026-12-01",
+ "brands": [
+  {
+   "brand": "“培力”阿西他栓劑１００毫克 ACETA SUPPOSITORY 100MG“P.L.”",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第026747號"
+  },
+  {
+   "brand": "小兒熱之100止熱栓劑 ACETA 100 SUPPOSITORY",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第030553號"
+  },
+  {
+   "brand": "樂定小兒用栓劑１６０毫克（乙醯胺酚） LOTIN CHILDREN'S SUPPOSITORIES 160MG (ACETAMINOPHEN)",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第041957號"
+  },
+  {
+   "brand": "熱之３００止熱栓劑 ACETA 300 SUPPOSITORY",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第030554號"
+  },
+  {
+   "brand": "理冒伯樂小兒用栓劑125毫克 Fucole PORO Suppositories 125mg",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028169號"
+  },
+  {
+   "brand": "鎮定栓劑１２５毫克 TINTEN SUPPOSITORIES 125MG",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第024864號"
+  },
+  {
+   "brand": "熱妙栓劑 ZAMIN SUPPOSITORIES",
+   "ingredient": "acetylsalicylate (lysine)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第000642號"
+  },
+  {
+   "brand": "安腸克栓劑 ASACOL SUPPOSITORIES",
+   "ingredient": "aminosalicylic acid meta-",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021083號"
+  },
+  {
+   "brand": "小兒熱之200止熱栓劑 ACETA 200 SUPPOSITORY",
+   "ingredient": "animal heart extract, water insoluble *",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第030552號"
+  },
+  {
+   "brand": "\"派頓”阿司比靈栓劑 ASPIRIN SUPPOSITORIES \"PATRON\"",
+   "ingredient": "aspirin",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第010335號"
+  },
+  {
+   "brand": "化熱栓劑 Lybrile Suppositories",
+   "ingredient": "aspirin",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第006485號"
+  },
+  {
+   "brand": "通樂栓劑 THROUGH SUPPOSITORIES \"C.M.\"",
+   "ingredient": "aspirin",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第006593號"
+  },
+  {
+   "brand": "阿斯匹林栓劑 ASPIRIN SUPPOSITORIES \"C.M.\"",
+   "ingredient": "aspirin",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第001128號"
+  },
+  {
+   "brand": "\"國嘉\"樂導便栓劑10毫克 Cathartinol Suppository 10mg \"Kojar\"",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛部藥製字第060236號"
+  },
+  {
+   "brand": "\"大豐\"便利栓劑10毫克 BENLY SUPPOSITORIES 10MG \"T.F.\"",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第029482號"
+  },
+  {
+   "brand": "\"明德\"秘瀉樂栓劑１０毫克（秘可舒） BISADYL SUPPOSITORIES 10MG \"MEIDER\" (BISACODYL)",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第036350號"
+  },
+  {
+   "brand": "\"永信\"無秘栓劑 BISACODYL SUPPOSITORIES \"YUNG SHIN\"",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第009250號"
+  },
+  {
+   "brand": "\"生達\"舒暢栓劑10毫克(秘可舒) LICODYL SUPPOSITORY 10MG \"STANDARD\" (BISACODYL)",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第038084號"
+  },
+  {
+   "brand": "〝華興〞舒便栓劑１０毫克 SUBEN SUPPOSITORIES 10MG \"H.S.\" (BISACODYL)",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第044211號"
+  },
+  {
+   "brand": "小兒樂下栓劑 CHILDREN LAXATIN SUPPOSITORY",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第031131號"
+  },
+  {
+   "brand": "樂下栓劑 LAXATIN SUPPOSITORY",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第031130號"
+  },
+  {
+   "brand": "秘利栓劑 BIDYL SUPPOSITORIES",
+   "ingredient": "bisacodyl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "內衛藥製字第016526號"
+  },
+  {
+   "brand": "非常理痔栓劑 PILESGOOD SUPPOSITORIES \"J.C.S.\"",
+   "ingredient": "chlorhexidine hcl＋lidocaine＋prednisolone acetate＋aluminum chlorhydroxyallantoinate (alcoxa)＋tocopherol acetate alpha dl-",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第032836號"
+  },
+  {
+   "brand": "舒伯痔栓劑 Subodyl Suppositories",
+   "ingredient": "cinchocaine hydrochloride＋polycresolsulfonate (policresulen)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第047611號"
+  },
+  {
+   "brand": "雅伯痔栓劑 EBODYL Suppositories",
+   "ingredient": "cinchocaine hydrochloride＋polycresolsulfonate (policresulen)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第047550號"
+  },
+  {
+   "brand": "\"中國化學\" 威鎮栓劑１２．５公絲(待克菲那) VETIN SUPPOSITORIES 12.5MG (DICLOFENAC) \"C.C.P.C.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第035088號"
+  },
+  {
+   "brand": "\"國嘉\" 達克芬栓劑12.5毫克（待克菲那） DICLOFEN SUPPOSITORIES 12.5MG (DICLOFENAC) \"KOJAR\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第039351號"
+  },
+  {
+   "brand": "\"培力\" 普他寧栓劑50毫克（待克菲鈉） VOTALIN SUPPOSITORY 50MG \"P.L.\" (DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第030591號"
+  },
+  {
+   "brand": "\"培力\"普他寧栓劑25毫克(待克菲鈉) VOTALIN SUPPOSITORY 25MG \"P.L\" (DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第031880號"
+  },
+  {
+   "brand": "\"大豐\" 消炎栓劑１２．５毫克（待克菲那） SHOREN SUPPOSITORIES 12.5MG \"T.F.\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029558號"
+  },
+  {
+   "brand": "\"大豐\" 消炎栓劑２５毫克（待克菲那） SHOREN SUPPOSITORIES 25MG \"T.F.\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029559號"
+  },
+  {
+   "brand": "\"明德\" 速莫炎栓劑12.5毫克 SUMOFEN SUPPOSITORY 12.5MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029608號"
+  },
+  {
+   "brand": "\"明德\"速莫炎栓劑２５毫克 SUMOFEN SUPPOSITORY 25MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029609號"
+  },
+  {
+   "brand": "\"派頓\"挪痛炎栓劑２５毫克（待克菲那） NOTAREN SUPPOSITORIED 25MG \"PATRON\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第032809號"
+  },
+  {
+   "brand": "\"生達\" 必克炎栓劑１２．５毫克（待克菲那） Difena Supp. 12.5mg \"Standard\" (Diclofenac Sodium)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第030647號"
+  },
+  {
+   "brand": "\"華興\"待可芬栓劑12.5公絲(待克菲那) DICLOFEN SUPPOSITORIES 12.5MG (DICLOFENAC)\"H.S\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第034764號"
+  },
+  {
+   "brand": "\"華興\"待可芬栓劑25公絲(待克菲那) DICLOFEN SUPPOSITORY 25MG (DICLOFENAC) \"H.S.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第032937號"
+  },
+  {
+   "brand": "\"衛達\"來克炎栓劑12.5毫克 Dicloren Suppositories 12.5mg \"Weidar\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第032800號"
+  },
+  {
+   "brand": "\"達德士\"敵克炎栓劑２５毫克 DICLOPHEN SUPPOSITORY 25MG \"DTS\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第034980號"
+  },
+  {
+   "brand": "''培力''普他寧栓劑１２．５毫克（待克菲鈉） VOTALIN SUPPOSITORY 12.5MG (DICLOFENAC SODIUM) \"P.L.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第031881號"
+  },
+  {
+   "brand": "“生達”必克炎栓劑２５毫克（待克菲那） Difena Supp. 25mg \"Standard\" (Diclofenac Sodium)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第030651號"
+  },
+  {
+   "brand": "〝達德士〞敵克炎栓劑12.5毫克 DICLOPHEN SUPPOSITORY 12.5MG (DICLOFENAC) \"DTS\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第034978號"
+  },
+  {
+   "brand": "達克芬栓劑２５毫克 DICLOFEN SUPPOSITORIES 25MG (DICLOFENAC) \"KOJAR\"",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第039350號"
+  },
+  {
+   "brand": "非炎栓劑25毫克(待克菲那) VOREN SUPOSITORIES 25MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第031176號"
+  },
+  {
+   "brand": "非炎栓劑１２．５毫克（待克菲那） VOREN SUPPOSITORIES 12.5MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第028656號"
+  },
+  {
+   "brand": "非炎栓劑５０公絲（待克菲那） VOREN SUPPOSITORIES 50MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第028659號"
+  },
+  {
+   "brand": "麻敵通栓劑12.5毫克(待克菲那) MULTIDON SUPPOSITORY 12.5MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第028805號"
+  },
+  {
+   "brand": "麻敵通栓劑２５公絲（待克菲那） MULTIDON SUPPOSITORY 25MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第028804號"
+  },
+  {
+   "brand": "小兒用喘靜栓劑 CHILDREN'S SENTIN SUPPOSITORIES",
+   "ingredient": "diprophylline",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "內衛藥製字第001073號"
+  },
+  {
+   "brand": "阿斯美栓劑 ASMETHOL SUPPOSITORIES \"C.C.P.\"",
+   "ingredient": "diprophylline＋diprophylline＋diphenhydramine hcl＋diphenhydramine hcl＋ephedrine sulfate＋ephedrine sulfate＋guaiacol glycolate (eq to glyceryl guaiacolate)＋guaiacol glycolate (eq to glyceryl guaiacolate)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第022526號"
+  },
+  {
+   "brand": "\"明德\" 咳喘寧 栓劑 CARESS SUPPOSITORIES \"MEIDER\"",
+   "ingredient": "diprophylline＋dl-methylephedrine hcl",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第040292號"
+  },
+  {
+   "brand": "\"華興\"安喘康栓劑 ATHMACON SUPPOSITORIES \"H.S.\"",
+   "ingredient": "diprophylline＋dl-methylephedrine hcl",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第037645號"
+  },
+  {
+   "brand": "\"培力\"莫吐栓劑１０毫克（多普利杜） MOTOU SUPPOSITORIES 10MG \"P.L.\" (DOMPERIDONE)",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第042341號"
+  },
+  {
+   "brand": "\"生達\"吐必止栓劑１０毫克（多普利杜） DOMPEDON SUPPOSITORY 10MG \"STANDARD\"(DOMPERIDONE)",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第031608號"
+  },
+  {
+   "brand": "“國嘉”冬培力栓劑１０毫克（多普利杜） DOMPERID SUPPOSITORY 10MG (DOMPERIDONE) \"KOJAR\"",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第039953號"
+  },
+  {
+   "brand": "“國嘉”冬培力栓劑３０毫克 DOMPERID SUPPOSITORIES 30MG (DOMPERIDONE) \"KOJAR\"",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第039303號"
+  },
+  {
+   "brand": "“大豐”莫林栓劑10毫克 Molin Suppository 10mg \"T.F.\"",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第032892號"
+  },
+  {
+   "brand": "〝華興〞吐平栓劑10 毫克(多普利杜) DOMPE SUPPOSITORIES 10MG (DOMPERIDONE) \"H.S.\"",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第035051號"
+  },
+  {
+   "brand": "〝華興〞吐平栓劑３０毫克（多普利杜） DOMPE SUPPOSITORIES 30MG (DOMPERIDONE) \"H.S.\"",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第042954號"
+  },
+  {
+   "brand": "吐福栓劑１０毫克（多普利杜） DOMPER SUPPOSITORIES 10MG (DOMPERIDONE)",
+   "ingredient": "domperidone",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第036863號"
+  },
+  {
+   "brand": "\"華興\"愛樂信栓劑125公絲(紅絲菌素) EROCIN SUPPOSITORIES 125MG (ERYTHROMYCIN) \"H.S.\"",
+   "ingredient": "erythromycin",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第037005號"
+  },
+  {
+   "brand": "〝派頓〞甘油栓劑 GLYCERIN SUPPOSITORIES \"PATRON\"",
+   "ingredient": "glycerin (eq to glycerol)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第043250號"
+  },
+  {
+   "brand": "\"永信\"克炎栓劑 INDOMEN SUPPOSITORIES \"YUNG SHIN\"",
+   "ingredient": "indomethacin (eq to indometacin)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第001386號"
+  },
+  {
+   "brand": "\"派頓”炎撒清得栓劑 INTHACID SUPPOSITORIES \"PATRON\"",
+   "ingredient": "indomethacin (eq to indometacin)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第012443號"
+  },
+  {
+   "brand": "痣可妥栓劑 HEMODIN SUPPOSITORIES",
+   "ingredient": "lidocaine hcl＋betamethasone valerate＋phenylephrine hcl",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第018597號"
+  },
+  {
+   "brand": "保能痔栓劑 Borraginol-A Suppositories",
+   "ingredient": "lidocaine＋prednisolone acetate＋allantoin＋tocopherol acetate",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024954號"
+  },
+  {
+   "brand": "千痔療栓劑 ALL RIGHT Hemorrhoidal Suppository",
+   "ingredient": "lidocaine＋zinc oxide＋hydrocortisone acetate＋allantoin",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第023864號"
+  },
+  {
+   "brand": "阿腸克栓劑1公克 Asacol 1g suppositories",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028495號"
+  },
+  {
+   "brand": "頗得斯安栓劑 PENTASA SUPPOSITORIES 1G",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022737號"
+  },
+  {
+   "brand": "能百鎮栓劑５００公絲（那普洛先） NAPOSIN SUPPOSITORIES 500MG (NAPROXEN)",
+   "ingredient": "naproxen",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029222號"
+  },
+  {
+   "brand": "千痔康栓劑 ANTI-GI SUPPOSITORY",
+   "ingredient": "phenylephrine hcl＋bismuth subnitrate (bismuth nitrate basic)＋lidocaine＋chlorhexidine acetate＋glycyrrhetic acid (eq to glycyrrhetinic acid)＋benzocaine (ethyl aminobenzoate)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第012407號"
+  },
+  {
+   "brand": "\"培力\" 宜痔平栓劑 POSULINE SUPPOSITORIES \"P.L.\"",
+   "ingredient": "polycresolsulfonate (policresulen)＋cinchocaine hydrochloride",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第047029號"
+  },
+  {
+   "brand": "痔克妥栓劑 FAKTU SUPPOSITORIES",
+   "ingredient": "polycresolsulfonate (policresulen)＋cinchocaine hydrochloride",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016450號"
+  },
+  {
+   "brand": "益痔康栓劑 ALCOS-ANAL SUPPOSITORIES",
+   "ingredient": "sodium oleate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第043161號"
+  },
+  {
+   "brand": "\"明德\" 痔妥栓劑 JETOO SUPPOSITORIES \"MEIDER\"",
+   "ingredient": "tetracaine hcl＋prednisolone＋tocopherol acetate＋zinc oxide＋benzocaine (ethyl aminobenzoate)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第046258號"
+  },
+  {
+   "brand": "痔福栓劑 PILELIFE SUPPOSITORIES",
+   "ingredient": "tocopherol acetate alpha dl-＋chlorhexidine hcl＋lidocaine＋prednisolone acetate＋aluminum chlorhydroxyallantoinate (alcoxa)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第031918號"
+  },
+  {
+   "brand": "痔莫痛栓劑 HEMOTHOL SUPPOSITORIES",
+   "ingredient": "tocopherol acetate alpha dl-＋hydrocortisone acetate＋allantoin＋chlorhexidine hcl＋zinc oxide＋benzocaine (ethyl aminobenzoate)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第028315號"
+  },
+  {
+   "brand": "喜癒痔栓劑 XYLMOL SUPPOSITORY \"SINPHAR\"",
+   "ingredient": "zinc oxide＋lidocaine＋hydrocortisone acetate＋aluminum acetate",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第022200號"
+  }
+ ]
+}

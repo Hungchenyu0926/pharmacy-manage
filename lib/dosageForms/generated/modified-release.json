@@ -1,0 +1,3299 @@
+{
+ "checkedAt": "2026-12-01",
+ "brands": [
+  {
+   "brand": "戒酒妥333毫克腸溶錠 ALGLUTOL 333 mg Delayed-Release Tablets",
+   "ingredient": "acamprosate calcium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028115號"
+  },
+  {
+   "brand": "艾斯美特 延釋膠囊90毫克 ACEMET RETARD CAPSULES 90MG",
+   "ingredient": "acemetacin",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第046072號"
+  },
+  {
+   "brand": "\"強生\" 欣比腸溶微粒膠囊100毫克 JOHNPIRIN E.M. CAPSULES 100MG \"JOHNSON\"",
+   "ingredient": "acetylsalicylic acid",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第048310號"
+  },
+  {
+   "brand": "\"拜耳\" 阿斯匹林腸溶膜衣錠100毫克 ASPIRIN PROTECT 100",
+   "ingredient": "acetylsalicylic acid",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024025號"
+  },
+  {
+   "brand": "列優治持續性藥效錠10毫克 Lafuzo XL prolonged release tablets 10 mg",
+   "ingredient": "alfuzosin hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第047771號"
+  },
+  {
+   "brand": "扎特持續性藥效錠 XATRAL XL 10MG",
+   "ingredient": "alfuzosin hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022917號"
+  },
+  {
+   "brand": "生達 暢利順 持續性藥效錠 10 毫克 Azosin S.R. Tablets 10 mg“Standard”(Alfuzosin hydrochloride)",
+   "ingredient": "alfuzosin hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049905號"
+  },
+  {
+   "brand": "健得靜持續性藥效錠1.0毫克 GENDERGIN-SR TABLET 1.0MG",
+   "ingredient": "alprazolam",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第044011號"
+  },
+  {
+   "brand": "安寶寧 持續性藥效錠 0.5 毫克 Alpragin S.R. Tablets 0.5 mg",
+   "ingredient": "alprazolam",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049291號"
+  },
+  {
+   "brand": "安寶寧 持續性藥效錠1毫克 Alpragin S.R. Tablets 1mg",
+   "ingredient": "alprazolam",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第048556號"
+  },
+  {
+   "brand": "贊安諾持續性藥效錠０．５毫克 XANAX XR EXTENDED-RELEASE TABLETS 0.5MG",
+   "ingredient": "alprazolam",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第021698號"
+  },
+  {
+   "brand": "\"信東\"痰立消持續藥效膠囊75毫克 Tanlixol S.R. Capsules 75mg",
+   "ingredient": "ambroxol hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第057188號"
+  },
+  {
+   "brand": "“正和”談舒持續性藥效錠 75 毫克 Ambro SR Tablets 75mg“C.H.”",
+   "ingredient": "ambroxol hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第050227號"
+  },
+  {
+   "brand": "“永信”暢痰持續釋放錠75毫克 Axol Sustained Release Tablets 75mg“Yung Shin”",
+   "ingredient": "ambroxol hydrochloride",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第050342號"
+  },
+  {
+   "brand": "樂咳痰舒長效錠 75公絲 LOXOL SR TABLETS 75MG",
+   "ingredient": "ambroxol hydrochloride",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第046386號"
+  },
+  {
+   "brand": "除痰嗽持續性藥效錠 75 毫克 CHUTAN SR Tablets 75mg",
+   "ingredient": "ambroxol hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第052533號"
+  },
+  {
+   "brand": "心挺持續性膠囊 25 毫克 Modup Sustained-Release Capsules 25 mg",
+   "ingredient": "amitriptyline hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第049202號"
+  },
+  {
+   "brand": "\"人人\"氯化銨腸溶錠 AMMONIUM CHLORIDE E.C. TABLETS \"GCPC\"",
+   "ingredient": "ammonium chloride",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第022487號"
+  },
+  {
+   "brand": "\"健康\"氯化銨腸溶錠 AMMONIUM CHLORIDE E.C. TABLETS \"HEALTH\"",
+   "ingredient": "ammonium chloride",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第023870號"
+  },
+  {
+   "brand": "氯化銨腸溶糖衣錠 AMMONIUM CHLORIDE ENTRIC S.C. TABLETS",
+   "ingredient": "ammonium chloride",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "內衛藥製字第002124號"
+  },
+  {
+   "brand": "優妙化腸溶微粒膠囊 PROTASE ENTERIC COATED CAPSULES",
+   "ingredient": "amylase＋pancrelipase＋lipase＋protease",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第046067號"
+  },
+  {
+   "brand": "\"井田\"阿斯匹林腸溶膜衣錠６５０公絲 ASPIRIN E.F.C.TABLETS 650MG \"CHINTENG\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第040687號"
+  },
+  {
+   "brand": "\"人人\"益絡腸溶錠（乙醯水楊酸） ESPARO E.C. TABLETS (ACETYLSALICYLIC ACID) \"GCPC\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第022809號"
+  },
+  {
+   "brand": "\"友聯\" 安心樂腸溶微粒膠囊100毫克 Encinlo E.M. Capsules 100mg \"UELIAN\"",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第048542號"
+  },
+  {
+   "brand": "\"寶齡\"順暢平腸溶膠囊100毫克(阿斯匹林) \"PBF\" (ASPIRIN) ASPLATELET E.C. CAPSULE 100MG",
+   "ingredient": "aspirin",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第041220號"
+  },
+  {
+   "brand": "\"旭能\"阿斯匹林腸溶微粒膠囊100毫克 \"Shiner\" Aspirin Enteric-Microencapsulated Capsules 100mg",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第060844號"
+  },
+  {
+   "brand": "\"明德\" 心舒暢腸溶錠100毫克 Sintan Enteric Coated Tablets 100mg \"Meider\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048339號"
+  },
+  {
+   "brand": "\"瑞士\"伏栓腸溶微粒膠囊100毫克（阿斯匹林） THROMKEY ENTERIC-MICROENCAPSULATED CAPSULES 100MG(ASPIRIN) \"SWISS\"",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第044176號"
+  },
+  {
+   "brand": "\"約克\"都克痛腸溶膜衣錠１６５毫克 DOCODON E.F.C. TABLETS 165MG \"Y.K.\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第041073號"
+  },
+  {
+   "brand": "“信東”安舍寧腸溶微粒膠囊 100 毫克 Acetid Enteric-Microencapsulated Capsules 100mg",
+   "ingredient": "aspirin",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第055018號"
+  },
+  {
+   "brand": "“榮民”保寧腸溶膜衣錠 100 毫克 Cardiopirin Enteric Coated Tablets 100mg (Aspirin)",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049536號"
+  },
+  {
+   "brand": "“瑪科隆”暢血腸溶膜衣錠 81 毫克 Un-impede E.F.C. Tablets 81mg“MACRO”",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第055104號"
+  },
+  {
+   "brand": "”生達”暢血脈腸溶微粒膠囊１００公絲 ASCOTYL ENTERIC-MICROENCAPSULATED CAPSULES 100MG \"STANDARD\"",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043663號"
+  },
+  {
+   "brand": "〝井田〞防血塞腸溶膜衣錠１００公絲 FOSEN EFC TABLETS 100MG \"CHINTENG\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第043142號"
+  },
+  {
+   "brand": "〝優生〞暢心達腸溶微粒膠囊１００毫克（阿斯匹林) ASPA E.M.C. 100MG \"YU SHENG\"(ASPIRIN)",
+   "ingredient": "aspirin",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043309號"
+  },
+  {
+   "brand": "〝溫士頓〞舒寧腸溶微粒膠囊１００毫克（乙醯水楊酸） SULIN ENTERIC-MICROENCAPSULATED CAPSULES 100MG (ASPIRIN) \"WINSTON\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第042934號"
+  },
+  {
+   "brand": "〝衛達〞安必可腸溶微粒膠囊１００毫克（乙醯水楊酸） ASPICORE ENTERIC-MICROENCAPSULATED CAPSULES 100MG\"WETER\"(ASPIRIN)",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第041814號"
+  },
+  {
+   "brand": "伯基腸溶微粒膠囊81毫克 Bokey E.M. Capsules 81mg",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第058290號"
+  },
+  {
+   "brand": "信利 腸溶微粒膠囊１００毫克 SYNLET ENTERIC-MICROENCAPSULATED CAPSULES 100MG",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第044578號"
+  },
+  {
+   "brand": "安心腸溶錠１００公絲（阿斯匹林）〝永勝〞 ANSIN E.C. TABLETS 100MG (ASPIRIN) \"EVEREST\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第042774號"
+  },
+  {
+   "brand": "心絞平腸溶微粒膠囊１００公絲（乙醯水楊酸）〝華興〞 SINLO ENTERIC-MICROENCAPSULATED CAPSULES 100MG (ASPIRIN) \"H.S.\"",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第044016號"
+  },
+  {
+   "brand": "恩達腸溶膜衣錠１００公絲 ANTACHE ENTERIC COATED TABLETS 100MG",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第043254號"
+  },
+  {
+   "brand": "清血順腸溶微粒膠囊 100 毫克 Aspire Enteric-Microencapsulated Capsules 100 mg",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第054985號"
+  },
+  {
+   "brand": "諾比林腸溶膜衣錠 81 毫克 Lopirin Enteric-Coated Tablets 81mg",
+   "ingredient": "aspirin",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第054863號"
+  },
+  {
+   "brand": "醫脈腸溶微粒膠囊81毫克 Ansoorin E.M. Capsules 81mg",
+   "ingredient": "aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第058953號"
+  },
+  {
+   "brand": "防栓塞腸溶微粒膠囊１００公絲（乙醯水楊酸）〝井田〞 FUSEN ENTERIC MICROENCAPSULATED CAPSULES 100MG (ASPIRIN) \"CHINTENG\"",
+   "ingredient": "aspirin",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第042461號"
+  },
+  {
+   "brand": "〝永勝〞安心腸溶微粒膠囊１００毫克（阿斯匹林） ENCINE E.M. CAPSULES 100MG \"EVEREST\"",
+   "ingredient": "aspirin crystal enteric coated",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第041511號"
+  },
+  {
+   "brand": "安心平腸溶微粒膠囊１００毫克（阿斯匹林） ESPIN E.M. CAPSULES 100MG (ASPIRIN)",
+   "ingredient": "aspirin＋aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043664號"
+  },
+  {
+   "brand": "伯基腸溶微粒膠囊１００毫克（乙醯水楊酸） BOKEY ENTERIC-MICROENCAPSULATED CAPSULES 100MG(ASPIRIN)",
+   "ingredient": "aspirin＋aspirin＋aspirin",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第037344號"
+  },
+  {
+   "brand": "“五洲”帕登長效錠 4 毫克 U-Chu Peden Retard Tablets 4 mg",
+   "ingredient": "biperiden hcl",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049373號"
+  },
+  {
+   "brand": "\"井田\" 秘可舒腸溶錠5毫克 MICOSU E.C. TABLETS 5MG (BISACODYL) \"CHINTENG\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第038490號"
+  },
+  {
+   "brand": "\"倍加麗\"便祕藥腸溶糖衣錠 BEAULUCK A",
+   "ingredient": "bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛部藥輸字第026952號"
+  },
+  {
+   "brand": "\"利達\"可順腸溶膜衣錠 COLONLAX E.F.C. TABLETS \"Lita\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047662號"
+  },
+  {
+   "brand": "\"強生\"通便樂腸溶錠 JOHNLAX ENTERIC COATED TABLETS \"JOHNSON\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "內衛藥製字第000261號"
+  },
+  {
+   "brand": "\"新喜\"秘暢腸溶錠（秘可舒） BITON E.C. TABLETS (BISACODYL) \"N.C.P.\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第021561號"
+  },
+  {
+   "brand": "\"明德\" 秘瀉樂腸溶錠 BISADYL E.C. TABLETS \"MEIDER\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第009619號"
+  },
+  {
+   "brand": "\"榮民\" 秘克的腸溶膜衣錠５毫克 Bisacodyl Enteric Film Coated Tablets 5mg \"VPC\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第018949號"
+  },
+  {
+   "brand": "\"福元\"日日通腸溶錠５毫克 ZU ZU TON TABLETS 5MG \"F.Y.\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "內衛藥製字第005001號"
+  },
+  {
+   "brand": "\"絲丹蔻艾立通\" 腸輕鬆腸溶微粒膠囊10公絲 CHINSON E.M. CAPSULES 10MG \"LITON\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第046099號"
+  },
+  {
+   "brand": "\"絲丹蔻艾立通\" 腸輕鬆腸溶微粒膠囊5公絲 CHINSON E.M. CAPSULE 5MG \"LITON\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第046165號"
+  },
+  {
+   "brand": "\"美的\" 便秘腸溶錠 Bisacodyl Enteric-Coated Tablets \"M.D.\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第010127號"
+  },
+  {
+   "brand": "“國嘉”樂導便腸溶錠5毫克（秘可舒） CATHARTINOL E.C. TABLETS 5MG \"KOJAR\"(BISACODYL)",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第041035號"
+  },
+  {
+   "brand": "“大豐”便利腸溶膜衣錠5毫克 Benly Enteric Film Coated Tablets 5mg \"T.F.\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第029883號"
+  },
+  {
+   "brand": "“派頓”腸舒腸溶微粒膠囊 5 毫克 Bisaco E.M. Capsules 5mg”Patron”",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第049246號"
+  },
+  {
+   "brand": "“約克”通樂爽腸溶錠 TONLAXAN ETERIC-COATED TABLETS \"Y.K.\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第022124號"
+  },
+  {
+   "brand": "“陽生”利通腸衣錠（秘可舒） LITON E.C.TABLETS (BISACODYL)\"Y.S.\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第016951號"
+  },
+  {
+   "brand": "〝惠勝〞美樂通腸溶微粒膠囊１０毫克 MELITON E.M. CAPSULES 10MG \"WECAM\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第043910號"
+  },
+  {
+   "brand": "〝惠勝〞美樂通腸溶微粒膠囊５毫克 MELITON E.M. CAPSULES 5MG \"WECAM\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第043901號"
+  },
+  {
+   "brand": "倍適舒祕腸溶糖衣錠 Apex M.D. Bisacodyl Enteric Sugar Coated Tablets",
+   "ingredient": "bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第057324號"
+  },
+  {
+   "brand": "常必順腸溶膜衣錠5毫克 Bisal Enteric Film Coated Tablets 5mg",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛部藥製字第061433號"
+  },
+  {
+   "brand": "樂下錠 LAXATIN ENTERIC F.C. TABLETS",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第020008號"
+  },
+  {
+   "brand": "樂下順便腸溶錠 LAXATIN II ENTERIC F.C. TABLETS",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第012296號"
+  },
+  {
+   "brand": "樂可舒腸溶糖衣錠5毫克 Dulcolax enteric sugar coated tablet 5mg",
+   "ingredient": "bisacodyl",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025696號"
+  },
+  {
+   "brand": "無秘 腸溶糖衣錠 Bisacodyl Enteric Sugar Coated Tablets",
+   "ingredient": "bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第047947號"
+  },
+  {
+   "brand": "秘利腸溶糖衣錠 BIDYL E.S.C. TABLETS",
+   "ingredient": "bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第018696號"
+  },
+  {
+   "brand": "秘可泰腸溶錠 BICOTAN E.C. TABLETS (BISACODYL)",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第019522號"
+  },
+  {
+   "brand": "秘瀉樂腸溶膜衣錠5毫克 BISADYL Enteric Film Coated Tablets 5mg",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第048382號"
+  },
+  {
+   "brand": "秘畢腸衣錠 B.B. ENTERIC COATED TABLETS",
+   "ingredient": "bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第007671號"
+  },
+  {
+   "brand": "秘舒通腸溶錠５毫克（秘可舒） BISATON E.C. TABLETS 5MG (BISACODYL) \"EVEREST\"",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第039970號"
+  },
+  {
+   "brand": "舒下腸溶錠 Shuxia E.C. Tablets",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第049164號"
+  },
+  {
+   "brand": "舒便腸衣錠 SUBEN E.C. TABLETS",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第001151號"
+  },
+  {
+   "brand": "艾立通腸溶微粒膠囊１０公絲 ELITON E.MICROEN CAPSULES 10MG",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第043021號"
+  },
+  {
+   "brand": "艾立通腸溶微粒膠囊５公絲 ELITON E.MICROEN CAPSULES 5MG",
+   "ingredient": "bisacodyl",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第043024號"
+  },
+  {
+   "brand": "順便腸溶錠 SUREMAX ENTERIC-COATED TABLET",
+   "ingredient": "bisacodyl",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第043446號"
+  },
+  {
+   "brand": "\"長安\" 便秘可舒腸溶糖衣錠5毫克 BISACODYL E.S.C.TABLETS 5MG \"C.A\"",
+   "ingredient": "bisacodyl＋bisacodyl＋bisacodyl＋bisacodyl＋bisacodyl＋bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第036371號"
+  },
+  {
+   "brand": "樂通腸溶糖衣錠5毫克 Dolton E.S.C. Tablets 5mg(Bisacodyl)",
+   "ingredient": "bisacodyl＋bisacodyl＋bisacodyl＋bisacodyl＋bisacodyl＋bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "內衛藥製字第011269號"
+  },
+  {
+   "brand": "瀉樂舒 腸溶膜衣錠 Senodyl E.F.C. Tablets",
+   "ingredient": "bisacodyl＋calcium sennosides",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第048521號"
+  },
+  {
+   "brand": "\"黃氏\"疏便腸溶膜衣錠 EXLAX E.C. Tablets“H.S.”",
+   "ingredient": "bisacodyl＋docusate sodium",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第055414號"
+  },
+  {
+   "brand": "卡卡 拉拉腸溶膜衣錠 GaGa LaLa E.F.C. Tablets",
+   "ingredient": "bisacodyl＋sennoside",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第057155號"
+  },
+  {
+   "brand": "拉利通腸溶膜衣錠 Sencody E.F.C. Tablets",
+   "ingredient": "bisacodyl＋sennoside (a+b)",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第057193號"
+  },
+  {
+   "brand": "必舒樂腸溶糖衣錠 PICOSULU E.S.C TABLETS",
+   "ingredient": "bisacodyl＋sennoside a+b(calcium)",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第041730號"
+  },
+  {
+   "brand": "\"回春堂\" 鳳梨酵素腸溶糖衣錠 BROMELAIN ENTERIC S.C. TABLETS \"H.C.T.\"",
+   "ingredient": "bromelain",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第014447號"
+  },
+  {
+   "brand": "\"福元\"鳳梨酵素腸溶錠50毫克 Bromelain E.C. Tablets \"F.Y.\"",
+   "ingredient": "bromelain",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第021449號"
+  },
+  {
+   "brand": "\"長安\"腫能腸溶糖衣錠５０毫克（鳳梨酵素） ZONON E.S.C. TABLETS 50MG (BROMELAIN) \"C.A.\"",
+   "ingredient": "bromelain",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第026728號"
+  },
+  {
+   "brand": "''利達''益腫腸溶錠100毫克（鳳梨酵素） IZAN E.C. TABLETS 100MG (BROMELAIN) \"LITA\"",
+   "ingredient": "bromelain",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第021491號"
+  },
+  {
+   "brand": "每拿炎腸溶糖衣錠（鳳梨酵素） BROMELAIN ENTERIC SUGAR COATED TABLETS \"YUNG CHI\"",
+   "ingredient": "bromelain",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第021815號"
+  },
+  {
+   "brand": "百炎施腸溶錠（鳳梨酵素） BONAS E.S. TABLETS (BROMELAIN)",
+   "ingredient": "bromelain",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第019246號"
+  },
+  {
+   "brand": "\"威勝\"鳳梨酵素腸溶膜衣錠５０毫克 HOMELAIN ENTERIC F.C. TABLETS 50MG \"W.S.\"",
+   "ingredient": "bromelain＋bromelain",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第040163號"
+  },
+  {
+   "brand": "\"長安\"消痔炎腸溶糖衣錠100公絲（鳳梨酵素） SIAGIAN E.S.C. TABLETS \"C.A.\" 100MG (BROMELAIN)",
+   "ingredient": "bromelain＋bromelain＋bromelain＋bromelain＋bromelain＋bromelain",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第028312號"
+  },
+  {
+   "brand": "可帝敏持續性釋放錠9毫克 Cortiment TM MMX TM 9 mg prolonged release tablets",
+   "ingredient": "budesonide",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027006號"
+  },
+  {
+   "brand": "迪坦妥持續性藥效膜衣錠3公絲 DETANTOL R F.C.TABLETS 3MG",
+   "ingredient": "bunazosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023179號"
+  },
+  {
+   "brand": "\"信東\"布憂平持續藥效錠150毫克 Bupion SR Tablets 150mg",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第056782號"
+  },
+  {
+   "brand": "\"應元\"百適存持續性藥效錠300毫克 Bestrim XL 300mg Tablets \"Y.Y.\"",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059790號"
+  },
+  {
+   "brand": "“瑪科隆”復維樂持續性藥效錠 150 毫克 Prewell Sustained-Release Tablets 150mg“Macro”",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第055005號"
+  },
+  {
+   "brand": "〝皇佳〞慮舒妥 持續性藥效膜衣錠150毫克 Buprotrin sustained release F.C. Tablets 150mg 〝Royal〞",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049322號"
+  },
+  {
+   "brand": "倍得舒持續性藥效膜衣錠 150 毫克 Betetrim S.R. film-coated tablets 150mg",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第055534號"
+  },
+  {
+   "brand": "優保平持續性藥效錠150毫克 Eupropion SR Tablets 150mg",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第060831號"
+  },
+  {
+   "brand": "威克倦持續性藥效錠150毫克 Wellbutrin XL 150 mg Tablet “Canada”",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025106號"
+  },
+  {
+   "brand": "威克倦持續性藥效錠300毫克 Wellbutrin XL 300mg Tablets",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025160號"
+  },
+  {
+   "brand": "安與持續性藥效錠150毫克 Anbutrine XL 150mg Tablets",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057963號"
+  },
+  {
+   "brand": "安與持續性藥效錠300毫克 Anbutrine XL 300mg Tablets",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057337號"
+  },
+  {
+   "brand": "必博寧持續性藥效錠 150 毫克 Buporin Sustained-Release Tablets 150MG",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第054977號"
+  },
+  {
+   "brand": "必替憂持續藥效錠 150 毫克 Bupopin SR Tablets 150 mg",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第055284號"
+  },
+  {
+   "brand": "輔寧持續性藥效錠 150 毫克 Funnix SR Tablets 150mg",
+   "ingredient": "bupropion hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049011號"
+  },
+  {
+   "brand": "康纖芙持續性釋放錠 Contrave Extended-Release Tablets",
+   "ingredient": "bupropion hydrochloride＋naltrexone hydrochloride",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028220號"
+  },
+  {
+   "brand": "\"元宙\"順順通腸溶膜衣錠 Bisade E.F.C. Tablets \"Y.C.\"",
+   "ingredient": "calcium sennosides＋bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第056744號"
+  },
+  {
+   "brand": "“汎生”通克婷腸溶膜衣錠 Toncatin E.F.C. tablets“Panbiotic”",
+   "ingredient": "calcium sennosides＋bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第049241號"
+  },
+  {
+   "brand": "\"培力\" 卡馬平長效膜衣錠200毫克(卡巴氮平) CARMAPINE C.R. FILM COATED TABLETS 200MG \"P.L.\" (CARBAMAZEPINE)",
+   "ingredient": "carbamazepine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第046486號"
+  },
+  {
+   "brand": "培力卡馬平長效錠４００公絲（卡巴氮平） CARMAPINE C.R. TABLELS 400MG \"P.L.\" (CARBAMAZEPINE)",
+   "ingredient": "carbamazepine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第041574號"
+  },
+  {
+   "brand": "瑞多寧緩釋膠囊23.75毫克/95毫克 Numient extended-release capsules 23.75mg/95mg",
+   "ingredient": "carbidopa＋levodopa",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060305號"
+  },
+  {
+   "brand": "美特朗持續性膠囊１５毫克 MIKELAN LA CAPSULES 15MG",
+   "ingredient": "carteolol hcl＋carteolol hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021303號"
+  },
+  {
+   "brand": "永康敏鼻緩釋膠囊 Nosetec Sustained-Release Capsules",
+   "ingredient": "cetirizine dihydrochloride (eq to cetirizine 2hcl )＋capsule shell＋pseudoephedrine hcl",
+   "device": "緩釋微粒膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第049263號"
+  },
+  {
+   "brand": "“惠勝”喜可通緩釋微粒膠囊 Ceton S.R.M. Capsules“WECAM”",
+   "ingredient": "cetirizine dihydrochloride (eq to cetirizine 2hcl )＋pseudoephedrine hcl",
+   "device": "緩釋微粒膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第055248號"
+  },
+  {
+   "brand": "驅之益持續性膜衣錠 Setizin-CP SR F.C.Tablets",
+   "ingredient": "cetirizine dihydrochloride (eq to cetirizine 2hcl )＋pseudoephedrine hcl",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047926號"
+  },
+  {
+   "brand": "\"福元\"奇沙通腸溶糖衣錠200毫克 XATONE E.C. TABLETS \"F.Y.\"",
+   "ingredient": "chlorzoxazone",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第004643號"
+  },
+  {
+   "brand": "克得弛腸溶錠２００公絲（氯若沙宗） CHLOZANT E.C. TABLETS 200MG (CHLORZOXAZONE)",
+   "ingredient": "chlorzoxazone",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第028040號"
+  },
+  {
+   "brand": "\"井田\"胰凝乳白酶腸溶錠 CHYMOTRYPSIN E.C. TABLETS \"CHINTENG\"",
+   "ingredient": "chymotrypsin",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第016500號"
+  },
+  {
+   "brand": "祛炎平腸溶錠（胰凝乳蛋白） CHIYUANPIN E.C.TABLETS \"KOJAR\"(CHYMOTRYPSIN)",
+   "ingredient": "chymotrypsin",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第041170號"
+  },
+  {
+   "brand": "喜伏菌 持續性藥效膜衣錠500毫克 Ciflogen S. R. film-coated tablets 500mg",
+   "ingredient": "ciprofloxacin hydrochloride monohydrate( eq to ciprofloxacin hydrochloride h2o)＋ciprofloxacin",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058793號"
+  },
+  {
+   "brand": "\"瑞安\"凱立得持續性藥效錠500毫克 Clarocid XL Tablets 500mg \"PURZER\"",
+   "ingredient": "clarithromycin",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057840號"
+  },
+  {
+   "brand": "克羅利黴素持續性藥效錠 500 毫克 Klarith XL Tablets 500mg",
+   "ingredient": "clarithromycin",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049305號"
+  },
+  {
+   "brand": "開羅理黴素持續性藥效錠500 毫克 KLARICID XL TABLETS 500MG",
+   "ingredient": "clarithromycin",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023078號"
+  },
+  {
+   "brand": "服樂適持續性釋放膜衣錠15毫克 Flexer Extended-Release F.C. Tablets 15mg",
+   "ingredient": "cyclobenzaprine hydrochloride",
+   "device": "持續性釋放膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058755號"
+  },
+  {
+   "brand": "賽可舒肌持續性藥效錠30毫克 Cyclorex Extended-Release Tablets 30mg",
+   "ingredient": "cyclobenzaprine hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059670號"
+  },
+  {
+   "brand": "釋多糖持續性藥效膜衣錠10毫克/1000毫克 Xigduo XR Extended-Release Tablets 10mg/1000mg",
+   "ingredient": "dapagliflozin propanediol monohydrate＋metformin hydrochloride with 0.5% magnesium stearate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027117號"
+  },
+  {
+   "brand": "\"美時\" 抵克特喜持續性釋放錠60公絲 DETOSIV SUSTAINED RELEASE TABLETS 60MG \"LOTUS\"",
+   "ingredient": "dextromethorphan hbr",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第044781號"
+  },
+  {
+   "brand": "咳諾長效膜衣錠 60 毫克 Konax extended-release F.C. Tablets 60 mg",
+   "ingredient": "dextromethorphan hbr",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049059號"
+  },
+  {
+   "brand": "愛舒可羅持續性膜衣錠６０毫克 REGROW SUSTAINED RELEASE F.C. TABLET 60MG",
+   "ingredient": "dextromethorphan hbr",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第042687號"
+  },
+  {
+   "brand": "抑咳平持續性膜衣錠60公絲 DELCOPAN SR F.C.T. 60MG",
+   "ingredient": "dextromethorphan hbr",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第044829號"
+  },
+  {
+   "brand": "\"井田\"達洛汎腸溶膜衣錠25毫克（待克菲那） DICLOFENAC E.F.C. TABLETS 25MG \"CHINTENG\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第024197號"
+  },
+  {
+   "brand": "\"信東\" 莫痛緩釋膜衣錠１００毫克 VOTAN SR F.C. TABLETS 100MG",
+   "ingredient": "diclofenac sodium",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第044478號"
+  },
+  {
+   "brand": "\"健喬\"達克痛腸溶膜衣錠５０毫克（待克菲那） DICLOFENAC SODIUM ENTERIC F.C TABLET 50MG \"Synmosa\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第038989號"
+  },
+  {
+   "brand": "\"優生\" 偉炎腸溶微粒膠囊50毫克 WEREN ENTERIC-MICROENCAPSULATED CAPSULE 50MG \"Yu Sheng\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043328號"
+  },
+  {
+   "brand": "\"利達\" 達克炎腸溶膜衣錠50毫克 DICLOFENAC E.F.C. TABLETS \"Lita\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047281號"
+  },
+  {
+   "brand": "\"十全\" 得克芬腸溶膜衣錠５０毫克（二克氯吩鈉） DICLOFENAC SODIUM ENTERIC F.C. TABLETS \"S.C.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第039718號"
+  },
+  {
+   "brand": "\"友聯\" 服洛腸溶微粒膠囊50毫克 Fenlo E.M. Capsules 50mg \"UELIAN\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第048428號"
+  },
+  {
+   "brand": "\"台裕\"瘻都寧腸溶錠50毫克(待克菲那) LIDONIN E.C. TABLETS 50MG (DICLOFENAC)\"TAI YU\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第029252號"
+  },
+  {
+   "brand": "\"大豐\" 消炎腸溶膜衣錠２５毫克 SHOREN ENTERIC FILM COATED TABLETS 25MG \"T.F.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第030964號"
+  },
+  {
+   "brand": "\"大豐\"消炎腸溶膜衣錠50毫克（待克菲那） SHOREN ENTERIC FILM COATED TABLETS 50MG \"T.F.\"(DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第030967號"
+  },
+  {
+   "brand": "\"惠勝\" 邁炎腸溶微粒膠囊５０毫克 MOGEN ENTERIC-MICROENCAPSULATED CAPSULES 50MG \"WECAM\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第045958號"
+  },
+  {
+   "brand": "\"明大\"痛樂腸溶錠２５毫克（二克氯吩鈉） DICOK E.C. TABLETS 25MG (DICLOFENAC)\"M.T.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第026644號"
+  },
+  {
+   "brand": "\"杏輝 \" 抑疼炎腸溶膜衣錠５０毫克（二克氯吩鈉） VALTAFEN ENTERIC F.C. TABLETS 50MG \"SINPHAR\"(DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第037603號"
+  },
+  {
+   "brand": "\"正和\" 利克痛腸溶膜衣錠50毫克 L.K.T E.C.TABLETS 50MG \"C.H.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第033927號"
+  },
+  {
+   "brand": "\"正和\"利克痛腸溶膜衣錠２５毫克（待克菲那） L.K.T. E.C.TABLETS 25MG \"C.H.\"(DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第041605號"
+  },
+  {
+   "brand": "\"永勝\" 莫得炎腸溶錠５０毫克（待克菲那） VORTAGEN E.C. TABLETS 50MG \"EVEREST\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第036360號"
+  },
+  {
+   "brand": "\"汎生\" 福明腸溶膜衣錠50毫克 FORMIN E.F.C.TABLETS 50MG \"PANBIOTIC\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047278號"
+  },
+  {
+   "brand": "\"瑞士\"痛寧腸溶錠25毫克（待克菲那） PAINSTOP E.C. TABLETS 25MG \"SWISS\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第038868號"
+  },
+  {
+   "brand": "\"瑞安\" 克勞痛腸溶錠50毫克（待克菲那） CLOFEN E.C TABLET 50MG (DICLOFENAC)\"PURZER\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第033545號"
+  },
+  {
+   "brand": "\"瑞安\" 克勞痛腸溶錠２５毫克（待克菲那） CLOFEN E.C TABLET 25MG (DICLOFENAC)\"PURZER\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第033546號"
+  },
+  {
+   "brand": "\"生達\" 必克炎腸溶膜衣錠２５毫克（待克菲那） DIFENA ENTERIC F.C. TABLETS 25MG (DICLOFENAC) \"STANDARD\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第026653號"
+  },
+  {
+   "brand": "\"生達\"必克炎腸溶膜衣錠５０毫克（待克菲那） DIFENA ENTERIC F.C.TAB. 50MG \"STANDARD\"(DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第030917號"
+  },
+  {
+   "brand": "\"羅得\"克炎平腸溶錠５０毫克（二克氯吩鈉） COYENPIN E.C.TABLETS 50MG \"ROOT\" (DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第040685號"
+  },
+  {
+   "brand": "\"華興\" 待可芬腸溶微粒膠囊50毫克（二克氯吩鈉） DICLOFEN ENTERIC-MICRO-ENCAPSULED CAPSULES 50MG (DICLOFENAC SODIUM) \"H.S.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第040686號"
+  },
+  {
+   "brand": "\"華興\" 待可芬腸溶錠５０毫克（待克菲那） DICLOFEN E.C. TABLETS 50MG (DICLOFENAC) \"H.H.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第027034號"
+  },
+  {
+   "brand": "\"衛達\"來克炎腸溶錠50毫克 DICLOREN E.C. TABLETS 50MG \"WEIDAR\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第028017號"
+  },
+  {
+   "brand": "\"西德有機\" 止炎痛緩釋膜衣錠75毫克 FORMAX RETARD SLOW RELEASE FILM-COATING TABLETS 75MG \"SHITEH\"",
+   "ingredient": "diclofenac sodium",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第044951號"
+  },
+  {
+   "brand": "\"西德有機\"止炎痛膠囊５０毫克（待克菲那） FORMAX CAPSULE 50MG \"SHITEH\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第031300號"
+  },
+  {
+   "brand": "\"黃氏\"克痛炎腸溶錠５０毫克（二克氯吩鈉） VOLTON ENTERIC-COATED TABLETS 50MG (DICLOFENAC) \"H.S.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第034898號"
+  },
+  {
+   "brand": "''約克''肌宜樂腸溶膜衣錠50毫克 CHILON E.F.C. TABLETS 50MG \"Y.K\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第037256號"
+  },
+  {
+   "brand": "“陽生”克痛炎腸溶錠（待克菲那） DICLOFENAC E.C. TABLETS \"Y.S.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第024115號"
+  },
+  {
+   "brand": "〝井田〞治酸痛腸溶微粒膠囊50毫克(二克氯吩鈉) SAWTO ENTERIC-MICROENCAPSULATED CAPSULES 50MG (DICLOFENAC SODIUM) \"CHINTENG\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第042855號"
+  },
+  {
+   "brand": "〝井田〞達洛汎腸溶膜衣錠錠50毫克 (待克菲那) DICLOFENAC E.F.C. TABLETS 50MG \"CHINTENG\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第032926號"
+  },
+  {
+   "brand": "〝惠勝〞消炎痛緩釋膜衣錠 75 毫克 \"WECAM\" Ellic Sustained Release F.C. Tablets 75mg",
+   "ingredient": "diclofenac sodium",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第050237號"
+  },
+  {
+   "brand": "〝明德〞速莫炎腸溶錠50毫克 SUMOFEN E.C. TABLETS 50MG (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第029378號"
+  },
+  {
+   "brand": "〝永勝〞麥得炎緩釋膜衣錠７５毫克 MEITIFEN SUSTAINED RELEASE F.C. TABLETS 75MG \"EVEREST\"",
+   "ingredient": "diclofenac sodium",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第044041號"
+  },
+  {
+   "brand": "〝漁人〞諾菲特腸溶微粒膠囊50毫克（二克氯吩鈉） NOFATER CAPSULES 50MG \"FM\"(DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第042618號"
+  },
+  {
+   "brand": "〝瑞士〞痛寧腸溶微粒膠囊５０毫克 PAINSTOP ENTERIC-MICROENCAPSULATED CAPSULE 50MG \"SWISS\" (DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043223號"
+  },
+  {
+   "brand": "〝衛達〞來克炎腸溶微粒膠囊５０毫克 DICLOREN E.M. CAPSULES 50MG \"WEIDAR\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第044282號"
+  },
+  {
+   "brand": "優悅長效膜衣錠１００毫克 EUNAC SR F.C. TABLETS 100MG",
+   "ingredient": "diclofenac sodium",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第043657號"
+  },
+  {
+   "brand": "制酸痛腸溶微粒膠囊 ZUSAWTO E.M. CAPSULES",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043857號"
+  },
+  {
+   "brand": "威鎮腸溶錠50毫克 VETIN E.C. TABLETS 50MG. (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第036927號"
+  },
+  {
+   "brand": "威鎮腸溶錠２５公絲（待克菲那） VETIN E.C. TABLETS 25MG. (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第036926號"
+  },
+  {
+   "brand": "必勝炎腸溶錠５０公絲（二克氯吩鈉） DILTAREN E.C. TABLETS 50MG (DICLOFENAC SODIUM)\"Y.C.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第041833號"
+  },
+  {
+   "brand": "敵炎腸衣錠５０公絲（待克菲那） DIEN E.C. TABLETS 50MG \"S.T.\" (DICLOFENAC)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第029374號"
+  },
+  {
+   "brand": "服他寧７５毫克緩釋膜衣錠 VOLTAREN RETARD 75MG SLOW RELEASE FILM-COATED TABLETS",
+   "ingredient": "diclofenac sodium",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第020895號"
+  },
+  {
+   "brand": "達克炎腸溶糖衣錠５０毫克 Diclofenac E.S.C. Tablets 50mg \"F.Y.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第030557號"
+  },
+  {
+   "brand": "達克芬腸溶膜衣錠２５毫克 DICLOFENAC E.F.C. TABLETS 25MG \"KOJAR\"",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第036099號"
+  },
+  {
+   "brand": "達洛汎持續性膜衣錠１００毫克 DICLOFENAC S.R. F.C. TABLETS",
+   "ingredient": "diclofenac sodium",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第043837號"
+  },
+  {
+   "brand": "達消痛緩釋膜衣錠75毫克 CnTo S.R. F.C. Tablets 75mg",
+   "ingredient": "diclofenac sodium",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第061393號"
+  },
+  {
+   "brand": "非炎腸溶錠７５公絲（二克氯吩鈉） VOREN E.C. TABLETS 75MG (DICLOFENAC SODIUM)",
+   "ingredient": "diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第040363號"
+  },
+  {
+   "brand": "\"利達\" 達克炎腸溶膜衣錠 25 毫克 DICLOFENAC ENTERIC FILM COATED TABLETS 25MG \"Lita\"",
+   "ingredient": "diclofenac sodium＋diclofenac sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047236號"
+  },
+  {
+   "brand": "\"永信\" 非炎腸溶錠（待克菲那） VOREN ENTERIC COATED TABLETS (DICLOFENAC) \"YUNG SHIN\"",
+   "ingredient": "diclofenac sodium＋diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第020333號"
+  },
+  {
+   "brand": "非炎腸溶錠５０毫克（待克菲那） VOREN ENTERIC COATED TABLETS 50MG \"YUNG SHIN\"(Diclofenac)",
+   "ingredient": "diclofenac sodium＋diclofenac sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第025524號"
+  },
+  {
+   "brand": "\"南光\" 能得爽緩釋膠囊90毫克(鹽酸迪太贊) NAKASSER SR CAPSULES 90MG \"N.K.\"(DILTIAZEM HCL)",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第046439號"
+  },
+  {
+   "brand": "* Diltiazem Hydrochloride Extended-Release Capsules, 240mg",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第062061號"
+  },
+  {
+   "brand": "* Diltiazem Hydrochloride Extended-Release Capsules, 300mg",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第062062號"
+  },
+  {
+   "brand": "* Diltiazem Hydrochloride Extended-Release Capsules, 360mg",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第062063號"
+  },
+  {
+   "brand": "保樂康緩釋膠囊１２０公絲 PROGOR CAPSULE 120MG",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023001號"
+  },
+  {
+   "brand": "保樂康緩釋膠囊１８０公絲 PROGOR CAPSULE 180MG",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022997號"
+  },
+  {
+   "brand": "凱帝心徐放錠９０公絲 CARDIZEM RETARD 90MG",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第019885號"
+  },
+  {
+   "brand": "達爾能持續性膠囊120毫克 Diltelan Capsules 120mg",
+   "ingredient": "diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第048128號"
+  },
+  {
+   "brand": "\"南光\" 能得爽 緩釋膠囊 120毫克(鹽酸迪太贊) NAKASSER SR CAPSULES 120MG \"N.K.\" (DILTIAZEM HCL)",
+   "ingredient": "diltiazem hydrochloride＋diltiazem hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第045926號"
+  },
+  {
+   "brand": "\"長安 \" 暈可朗腸溶糖衣錠（敵芬尼朵） EUNCOLON S.C. TABLETS \"C.A.\" (DIPHENIDOL)",
+   "ingredient": "diphenidol hydrochloride (eq to difenidol hcl)",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第021230號"
+  },
+  {
+   "brand": "\"十全\"癲滅腸溶膜衣錠250毫克 Divaprodium E.C. Tablets 250mg \"SC\"",
+   "ingredient": "divalproex sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第056773號"
+  },
+  {
+   "brand": "\"安成\"代弗緒持續性釋放錠 250 毫克 Divoshot Extended-Release Tablets 250 mg \"TWi\"",
+   "ingredient": "divalproex sodium",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057737號"
+  },
+  {
+   "brand": "〝美時〞樂舒平長效緩釋錠 500 毫克 Laxymig ER Tablets 500 mg \"LOTUS\"",
+   "ingredient": "divalproex sodium",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049145號"
+  },
+  {
+   "brand": "安保癲安腸溶膜衣錠 500毫克 Apo-Divalproex Tablets 500mg",
+   "ingredient": "divalproex sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024601號"
+  },
+  {
+   "brand": "安保癲安腸溶錠250毫克 APO-DIVALPROEX 250MG",
+   "ingredient": "divalproex sodium",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024464號"
+  },
+  {
+   "brand": "\"生達\"多沙賓持續性藥效錠4毫克 Dosabin XL Tablets 4mg \"Standard\" (Doxazosin Mesylate)",
+   "ingredient": "doxazosin mesylate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057838號"
+  },
+  {
+   "brand": "列優平持續性藥效錠4毫克 Doros CORS Tablets 4mg",
+   "ingredient": "doxazosin mesylate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第061107號"
+  },
+  {
+   "brand": "可迅持續性藥效錠４毫克 DOXABEN XL TABLETS 4MG",
+   "ingredient": "doxazosin mesylate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023711號"
+  },
+  {
+   "brand": "富必欣持續性藥效錠4毫克 Danxosin CORS Tablets 4mg",
+   "ingredient": "doxazosin mesylate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第061419號"
+  },
+  {
+   "brand": "漢薩心持續性藥效錠4毫克 Haxasin XL Tablets 4mg",
+   "ingredient": "doxazosin mesylate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057929號"
+  },
+  {
+   "brand": "薩多心持續性藥效錠 4 毫克 Xadosin SR F.C. Tablets 4 mg",
+   "ingredient": "doxazosin mesylate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049920號"
+  },
+  {
+   "brand": "\"永吉\"道西林腸溶膠囊100毫克(鹽酸去氧羥四環素) DOXYCLIN ENTERIC COATED CAPSULES 100MG\"YUNG CHI\" (DOXYCYCLINE HYCLATE)",
+   "ingredient": "doxycycline",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第042878號"
+  },
+  {
+   "brand": "\"永信\"多喜黴素腸溶錠 DOXYMYCIN ENTERIC COATED TABLETS \"YUNG SHIN\"",
+   "ingredient": "doxycycline (hcl)",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第019411號"
+  },
+  {
+   "brand": "定憂樂腸溶膠囊30毫克 Duloz 30 (Duloxetine Delayed Release Capsules USP 30mg)",
+   "ingredient": "duloxetine hydrochloride",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028307號"
+  },
+  {
+   "brand": "定憂樂腸溶膠囊60毫克 Duloz 60 (Duloxetine Delayed Release Capsules USP 60mg)",
+   "ingredient": "duloxetine hydrochloride",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028306號"
+  },
+  {
+   "brand": "普憂寧膠囊60毫克 Bupronil Capsules 60mg",
+   "ingredient": "duloxetine hydrochloride",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第060889號"
+  },
+  {
+   "brand": "普樂腸溶膠囊30毫克 DEPULOX 30(Duloxetine Hydrochloride Delayed Release Capsules 30 mg)",
+   "ingredient": "duloxetine hydrochloride",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028653號"
+  },
+  {
+   "brand": "普樂腸溶膠囊60毫克 DEPULOX 60(Duloxetine Hydrochloride Delayed Release Capsules 60 mg)",
+   "ingredient": "duloxetine hydrochloride",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028654號"
+  },
+  {
+   "brand": "\"台裕\"艾適美腸溶錠40毫克 Amipasole Enteric coated Tablets 40mg \"Tai Yu\"",
+   "ingredient": "esomeprazole magnesium dihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059243號"
+  },
+  {
+   "brand": "怡胃適腸溶錠40毫克 Esomepsun 40mg tablets \"SUNYET\"",
+   "ingredient": "esomeprazole magnesium dihydrate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026189號"
+  },
+  {
+   "brand": "吉舒胃腸溶膜衣錠20毫克 Jubium (Esomeprazole Gastro Resistant Tablets 20mg)",
+   "ingredient": "esomeprazole magnesium trihydrate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027148號"
+  },
+  {
+   "brand": "吉舒胃腸溶膜衣錠40毫克 Jubium (Esomeprazole Gastro Resistant Tablets 40mg)",
+   "ingredient": "esomeprazole magnesium trihydrate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027147號"
+  },
+  {
+   "brand": "胃所樂腸溶膜衣錠40毫克 Esomen Enteric-Coated Tablets 40mg (Esomeprazole)",
+   "ingredient": "esomeprazole magnesium trihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058102號"
+  },
+  {
+   "brand": "\"正和\"平痛持續性藥效錠400毫克 Pinton SR Tablets 400mg \"C.H.\"",
+   "ingredient": "etodolac",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057966號"
+  },
+  {
+   "brand": "\"生達\"樂達克定緩釋錠500公絲 ETOLAC XL TABLET 500MG \"STANDARD\"",
+   "ingredient": "etodolac",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第046385號"
+  },
+  {
+   "brand": "樂夠效緩釋錠４００毫克 LACOXA SR TABLETS 400MG",
+   "ingredient": "etodolac",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第045725號"
+  },
+  {
+   "brand": "樂行 緩釋錠400毫克 Losin S.R. Tablets 400mg",
+   "ingredient": "etodolac",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057361號"
+  },
+  {
+   "brand": "易舒炎緩釋錠400毫克 Exen S.R. Tablets 400mg",
+   "ingredient": "etodolac micronized",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057976號"
+  },
+  {
+   "brand": "\"信東\" 菲可平持續釋放膜衣錠５毫克 FELPIN EXTENDED RELEASE TABLETS 5MG 'S.T..\" (FELODIPINE)",
+   "ingredient": "felodipine",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第045392號"
+  },
+  {
+   "brand": "\"十全\" 紛落持續釋放膜衣錠１０公絲 FELOPINE E.R. F.C. TABLET 10MG",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第043931號"
+  },
+  {
+   "brand": "\"惠勝\"費平持續釋放錠５毫克 Fepine E.R. Tablets 5mg \"WECAM\"",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第044575號"
+  },
+  {
+   "brand": "\"生達\"順壓樂持續釋放錠５毫克 FEDIL S.R. TABLETS 5MG \"STANDARD\"",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第044098號"
+  },
+  {
+   "brand": "“永勝”費落持續性藥效錠 2.5 毫克 Felo E.R. Tablets 2.5mg“EVEREST”",
+   "ingredient": "felodipine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049376號"
+  },
+  {
+   "brand": "“永勝”費落持續釋放錠 5 毫克 Felo E.R. F.C. Tablets 5mg“EVEREST”",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第055896號"
+  },
+  {
+   "brand": "〝永勝〞費落持續釋放膜衣錠 10 毫克 Felo E.R. F.C. Tablets 10mg \"EVEREST\"",
+   "ingredient": "felodipine",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第050138號"
+  },
+  {
+   "brand": "普心寧持續性藥效錠１０公絲 PLENDIL EXTENDED RELEASE TABLETS 10MG",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥輸字第017469號"
+  },
+  {
+   "brand": "普心寧持續性藥效錠５公絲 PLENDIL EXTENDED RELEASE TABLETS 5MG",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥輸字第017488號"
+  },
+  {
+   "brand": "菲迪欣 持續性藥效膜衣錠5毫克 FEDISYN E.R. F.C. TABLETS 5 MG",
+   "ingredient": "felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第047536號"
+  },
+  {
+   "brand": "菲洛安 持續性藥效膜衣錠 Feloen Extended-Release Film-coated Tablets",
+   "ingredient": "felodipine＋enalapril maleate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049516號"
+  },
+  {
+   "brand": "\"南光\" 非洛緩釋錠１０公絲 POLO SR TABLETS 10MG \"N.K.\"",
+   "ingredient": "felodipine＋felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第045510號"
+  },
+  {
+   "brand": "紛落持續釋放膜衣錠５毫克 FELOPINE E.R. F.C. TABLETS 5MG",
+   "ingredient": "felodipine＋felodipine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第044468號"
+  },
+  {
+   "brand": "希靈脂緩釋錠80毫克 Fluvastatin XL Film-coated Tablets 80mg",
+   "ingredient": "fluvastatin sodium",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026147號"
+  },
+  {
+   "brand": "益脂可長效緩釋膜衣錠80毫克 LESCOL XL FILM-COATED TABLETS 80MG",
+   "ingredient": "fluvastatin sodium",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023556號"
+  },
+  {
+   "brand": "\"信東\" 安鬱腸溶錠50毫克 ANWU ENTERIC COATED TABLETS 50MG (FLUVOXAMINE MALEATE)",
+   "ingredient": "fluvoxamine maleate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第045437號"
+  },
+  {
+   "brand": "\"南光\" 樂得腸溶錠50公絲 LOTE E.C. TABLETS 50MG \"N.K.\"",
+   "ingredient": "fluvoxamine maleate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第046286號"
+  },
+  {
+   "brand": "\"南光\" 樂得腸溶錠１００公絲 LOTE E.C. TABLETS 100MG \"N.K.\"",
+   "ingredient": "fluvoxamine maleate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第045381號"
+  },
+  {
+   "brand": "羅克霸持續性藥效錠600毫克 Rukobia 600mg prolonged-release tablets",
+   "ingredient": "fostemsavir",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028062號"
+  },
+  {
+   "brand": "利憶靈持續性藥效膠囊8毫克 REMINYL PROLONGED RELEASE CAPSULES 8MG",
+   "ingredient": "galantamine hydrobromide",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024275號"
+  },
+  {
+   "brand": "利憶靈持續性藥效膠囊16毫克 REMINYL PROLONGED RELEASE CAPSULES 16MG",
+   "ingredient": "galantamine hydrobromide＋galantamine hydrobromide",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024274號"
+  },
+  {
+   "brand": "\"信東\"代蜜持續性藥效錠30毫克 Diamin MR Tablets 30mg (Gliclazide)",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第048089號"
+  },
+  {
+   "brand": "\"衛達\" 簡醣 持續性藥效錠 30 毫克 Daycose M.R. Tablets 30 mg \"Weidar\"",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049114號"
+  },
+  {
+   "brand": "利治清持續性藥效錠30毫克 Dicron MR Tablets 30mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第048510號"
+  },
+  {
+   "brand": "刻利糖持續性藥效錠 30 毫克 Glimed MR Tablets 30mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049225號"
+  },
+  {
+   "brand": "固胰康緩釋錠30毫克 Glycon Sustained-Release Tablets 30mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第048307號"
+  },
+  {
+   "brand": "固胰康緩釋錠60毫克 Glycon Sustained-Release Tablets 60mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059396號"
+  },
+  {
+   "brand": "岱蜜克龍持續性藥效錠 60 毫克 Diamicron MR Tablets 60 mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025266號"
+  },
+  {
+   "brand": "岱蜜克龍持續性藥效錠 DIAMICRON MR TABLETS 30MG",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023503號"
+  },
+  {
+   "brand": "欣糖康 持續性藥效錠 30 毫克 Syncon MR Tablets 30 mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第050091號"
+  },
+  {
+   "brand": "泌樂可持續性藥效錠 30 毫克 Glicron MR Tablets 30 mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第050769號"
+  },
+  {
+   "brand": "漢克醣持續性藥效錠 Hanazide MR Tablets",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第047871號"
+  },
+  {
+   "brand": "糖立清 持續釋放錠 30 毫克 Gliclax Sustained Release Tablets 30mg",
+   "ingredient": "gliclazide",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第049466號"
+  },
+  {
+   "brand": "速糖淨 持續性藥效錠 60 毫克 Kludone MR Tablets 60mg",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第055560號"
+  },
+  {
+   "brand": "速糖淨持續性藥效錠30公絲 KLUDONE MR TABLETS 30MG",
+   "ingredient": "gliclazide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第046658號"
+  },
+  {
+   "brand": "\"美時\" 美胰持續性藥效錠30公絲 MEZIDE MR TABLETS 30MG \"LOTUS\"",
+   "ingredient": "gliclazide micronized",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第046070號"
+  },
+  {
+   "brand": "“信東”可利得持續釋放膜衣錠 5 毫克 Glidier Extended Release Tablets 5 mg (Glipizide)",
+   "ingredient": "glipizide",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第050181號"
+  },
+  {
+   "brand": "愛斯可達 祛痰緩釋錠 Quicure Guaphen SR Tablet",
+   "ingredient": "guaiacol glyceryl ether (eq to guaifenesin)",
+   "device": "緩釋錠｜指示藥",
+   "licenseNo": "衛署藥製字第048603號"
+  },
+  {
+   "brand": "理冒化痰持續性藥效錠 600 毫克 Fucole Fuston Extended Release Tablets 600mg",
+   "ingredient": "guaiacol glyceryl ether (eq to guaifenesin)＋guaiacol glyceryl ether (eq to guaifenesin)",
+   "device": "持續性藥效錠｜指示藥",
+   "licenseNo": "衛署藥製字第049717號"
+  },
+  {
+   "brand": "\"生達\" 迅順持續釋放錠1.5毫克 INDAP S.R. TABLETS 1.5MG \"STANDARD\"",
+   "ingredient": "indapamide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第047372號"
+  },
+  {
+   "brand": "\"美時\" 因達脈持續性藥效錠1.5毫克 MILIX SR TABLETS 1.5MG \"LOTUS\"",
+   "ingredient": "indapamide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第046538號"
+  },
+  {
+   "brand": "利脈平持續性藥效膜衣錠 1.5 毫克 Indamide SR F.C. Tablets 1.5mg (Indapamide)",
+   "ingredient": "indapamide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第051388號"
+  },
+  {
+   "brand": "引達平持續性藥效膜衣錠 1.5 毫克 Indapin SR film-coated tablets 1.5 mg",
+   "ingredient": "indapamide",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048705號"
+  },
+  {
+   "brand": "鈉催離持續性藥效膜衣錠１．５毫克 NATRILIX SR FILM-COATED TABLETS 1.5MG",
+   "ingredient": "indapamide",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022387號"
+  },
+  {
+   "brand": "鈉利斯 持續性藥效膜衣錠1.5毫克 Narix SR F.C. Tablets 1.5 mg",
+   "ingredient": "indapamide",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048122號"
+  },
+  {
+   "brand": "\"南光\" 壓利得持續性藥效錠1.5毫克 NAKAMIDE SR TABLETS 1.5MG \"N.K.\"",
+   "ingredient": "indapamide hemihydrate＋indapamide hemihydrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第045955號"
+  },
+  {
+   "brand": "炎得效腸衣錠２５公絲（因多美沙信） INDOCIN E.C. TABLETS 25MG \"CHEN TA\" (INDOMETHACIN)",
+   "ingredient": "indomethacin (eq to indometacin)",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第017351號"
+  },
+  {
+   "brand": "“十全”愛彼脈持續性藥效膜衣錠 60 毫克 Ibimo C.R.F.C. Tablets 60 mg“S.C.”",
+   "ingredient": "isosorbide 5-mononitrate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049514號"
+  },
+  {
+   "brand": "冠欣 持續性藥效錠４０毫克 COXINE SR TABLETS 40MG",
+   "ingredient": "isosorbide 5-mononitrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第044597號"
+  },
+  {
+   "brand": "寬心持續性藥效錠６０公絲 IMDUR CONTROLLED-RELEASE TABLETS 60MG",
+   "ingredient": "isosorbide 5-mononitrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第020554號"
+  },
+  {
+   "brand": "冠欣持續性藥效膜衣錠 60 毫克 Coxine C.R. F.C. Tablets 60 mg",
+   "ingredient": "isosorbide-5-mononitrate ( as diluted isosorbide-5-mononitrate 80%.....75mg)",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049018號"
+  },
+  {
+   "brand": "圓心 持續性藥效錠 60 毫克 Sordur Controlled-Release Tablets 60mg",
+   "ingredient": "isosorbide-5-mononitrate ( as diluted isosorbide-5-mononitrate 80%.....75mg)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049372號"
+  },
+  {
+   "brand": "恩舒率持續性藥效錠 60 毫克 Insure Controlled-release Tablets 60mg",
+   "ingredient": "isosorbide-5-mononitrate ( as diluted isosorbide-5-mononitrate 80%.....75mg)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049522號"
+  },
+  {
+   "brand": "克痛煩緩釋膠囊200毫克 Ketofan S.R. Capsules 200mg",
+   "ingredient": "ketoprofen",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第058173號"
+  },
+  {
+   "brand": "可平痛緩釋膠囊200毫克 Kepinton S.R. Capsules 200mg",
+   "ingredient": "ketoprofen",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第049051號"
+  },
+  {
+   "brand": "“永勝”克多痛腸溶微粒膠囊 10 毫克 Keten E.M.C. 10mg“EVEREST”",
+   "ingredient": "ketorolac tromethamine",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第055232號"
+  },
+  {
+   "brand": "克多炎腸溶微粒膠囊10公絲 KETO ENTERIC-MICROENCAPSULATED CAPSULES 10MG",
+   "ingredient": "ketorolac tromethamine",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第045965號"
+  },
+  {
+   "brand": "痛諾伏腸溶微粒膠囊10毫克 Painoff Enteric - Microencapsulated Capsule 10mg",
+   "ingredient": "ketorolac tromethamine",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第058027號"
+  },
+  {
+   "brand": "\"南光\"撲炎喜腸溶膜衣錠 BROEN-C ENTERIC F.C. TABLETS \"N.K.\"",
+   "ingredient": "l-cysteine＋bromelain",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第039239號"
+  },
+  {
+   "brand": "樂癲活持續釋放膜衣錠100毫克 Lamofree ER Tablets 100mg",
+   "ingredient": "lamotrigine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛部藥製字第058556號"
+  },
+  {
+   "brand": "樂癲活持續釋放膜衣錠25毫克 Lamofree ER Tablets 25mg",
+   "ingredient": "lamotrigine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛部藥製字第058250號"
+  },
+  {
+   "brand": "樂癲活持續釋放膜衣錠50毫克 Lamofree ER Tablets 50mg",
+   "ingredient": "lamotrigine",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛部藥製字第058159號"
+  },
+  {
+   "brand": "來得適胃膠囊15毫克 Zydus Lans DR 15",
+   "ingredient": "lansoprazole",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026128號"
+  },
+  {
+   "brand": "來得適胃膠囊30毫克 Zydus Lans DR 30",
+   "ingredient": "lansoprazole",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025972號"
+  },
+  {
+   "brand": "永勝佳胃膠囊15毫克 Lanpo Capsules 15mg \"EVEREST\"",
+   "ingredient": "lansoprazole",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第048056號"
+  },
+  {
+   "brand": "優活持續釋放膜衣錠 500毫克 UFree ER Tablets 500 mg",
+   "ingredient": "levetiracetam",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第056702號"
+  },
+  {
+   "brand": "意必寧 持續性釋放膜衣錠 750 毫克 Nobelin XR F.C. Tablets 750mg",
+   "ingredient": "levetiracetam",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第056736號"
+  },
+  {
+   "brand": "意必寧(R)持續性釋放膜衣錠500毫克 Nobelin (R) XR F.C. Tablets 500mg",
+   "ingredient": "levetiracetam",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057298號"
+  },
+  {
+   "brand": "\"羅氏\"美道普持續性藥效膠囊100/25毫克 MADOPAR HBS CAPSULES 125MG \"ROCHE\"",
+   "ingredient": "levodopa＋benserazide (hcl)",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第017077號"
+  },
+  {
+   "brand": "瑞多寧緩釋膠囊36.25毫克/145毫克 Numient extended-release capsules 36.25mg/145mg",
+   "ingredient": "levodopa＋carbidopa",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060306號"
+  },
+  {
+   "brand": "瑞多寧緩釋膠囊48.75毫克/195毫克 Numient extended-release capsules 48.75mg/195mg",
+   "ingredient": "levodopa＋carbidopa",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060307號"
+  },
+  {
+   "brand": "瑞多寧緩釋膠囊61.25毫克/245毫克 Numient extended-release capsules 61.25mg/245mg",
+   "ingredient": "levodopa＋carbidopa",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060308號"
+  },
+  {
+   "brand": "金妙化腸溶微粒膠囊 Protase Mild Enteric Coated Capsules",
+   "ingredient": "lipase＋pancrelipase＋amylase＋protease",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第055412號"
+  },
+  {
+   "brand": "莫鼻卡24小時持續性膜衣錠 LoraPseudo 24h SR F.C. Tablets 10/240mg \"CYH\"",
+   "ingredient": "loratadine＋pseudoephedrine sulfate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057170號"
+  },
+  {
+   "brand": "肚比康緩釋微粒膠囊200毫克 Dobecon Sustained Released- Microencapsulated Capsules 200mg",
+   "ingredient": "mebeverine hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第059042號"
+  },
+  {
+   "brand": "美腸順 腸溶錠 400毫克 Mesaclon Enteric Film Coated Tablets 400 mg",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048800號"
+  },
+  {
+   "brand": "阿腸克腸溶錠1600毫克 Asacol 1600 mg modified-release Tablets",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028206號"
+  },
+  {
+   "brand": "阿腸克錠 ASACOL TABLETS",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023232號"
+  },
+  {
+   "brand": "阿腸克錠800毫克 Asacol 800mg gastro-resistant tablets",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024611號"
+  },
+  {
+   "brand": "頗得斯安持續性藥效錠５００公絲 PENTASA PROLONGED-RELEASE TABLETS 500MG",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022342號"
+  },
+  {
+   "brand": "\"信東\"蜜泰持續釋放錠500毫克 Metdia E. R. Tablets 500mg",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛署藥製字第056652號"
+  },
+  {
+   "brand": "\"培力\" 立克醣緩釋錠500毫克 Glucomin X.R. Tablets 500mg \"P.L.\"",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第048484號"
+  },
+  {
+   "brand": "\"正和\" 驅糖樂持續錠500毫克 C.T.L. XR Tablets 500mg \"C.H.\"",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第048130號"
+  },
+  {
+   "brand": "\"瑞士\"固糖平持續性藥效錠750毫克 (二甲二脈) Glucofit ER Tablets 750mg \"SWISS\"",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057217號"
+  },
+  {
+   "brand": "“瑞士”固糖平持續性藥效錠 500 毫克 (二甲二脈) Glucofit ER Tablets 500 mg ”SWISS”",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049457號"
+  },
+  {
+   "brand": "亞胰敏緩釋錠 Andm Extended Release Tablets",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第050119號"
+  },
+  {
+   "brand": "安胰敏緩釋錠 ANSURES EXTENDED RELEASE TABLETS",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第047532號"
+  },
+  {
+   "brand": "抑糖穩緩釋錠1000毫克 Metsafe 1000 ER",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026637號"
+  },
+  {
+   "brand": "新福胰持續性釋放錠500毫克 Metformin Hydrochloride Extended-Release Tablets 500mg",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "持續性釋放錠｜處方藥",
+   "licenseNo": "衛部藥製字第059678號"
+  },
+  {
+   "brand": "豪樂 緩釋錠 750 毫克 Volv Extended-release Tablets 750mg",
+   "ingredient": "metformin hcl (eq to metformin hydrochloride)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第049957號"
+  },
+  {
+   "brand": "\"信東\"東可思長效錠36毫克 Toncus Extended Release Tablets 36mg",
+   "ingredient": "methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059797號"
+  },
+  {
+   "brand": "助思益長效錠 18 毫克 Focuson Extended Release Tablets 18 mg",
+   "ingredient": "methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028912號"
+  },
+  {
+   "brand": "敏專佳長效錠36毫克 Betizine Extended Release Tablets 36mg",
+   "ingredient": "methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第061885號"
+  },
+  {
+   "brand": "益釋寧長效錠18毫克 Comide Extended Release Tablets 18mg",
+   "ingredient": "methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第062046號"
+  },
+  {
+   "brand": "益釋寧長效錠27毫克 Comide Extended Release Tablets 27mg",
+   "ingredient": "methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第062064號"
+  },
+  {
+   "brand": "益釋寧長效錠36毫克 Comide Extended Release Tablets 36mg",
+   "ingredient": "methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第061799號"
+  },
+  {
+   "brand": "利長能持續性藥效膠囊10毫克 RITALIN LA CAPSULES 10MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025332號"
+  },
+  {
+   "brand": "利長能持續性藥效膠囊20毫克 RITALIN LA CAPSULES 20MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025333號"
+  },
+  {
+   "brand": "利長能持續性藥效膠囊40毫克 RITALIN LA CAPSULES 40MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025335號"
+  },
+  {
+   "brand": "助專長效錠18毫克 ADHOOD ER Tablets 18mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059744號"
+  },
+  {
+   "brand": "助專長效錠27毫克 ADHOOD ER Tablets 27mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059417號"
+  },
+  {
+   "brand": "助專長效錠36毫克 ADHOOD ER Tablets 36mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059242號"
+  },
+  {
+   "brand": "助思益長效錠 27 毫克 Focuson Extended Release Tablets 27 mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028719號"
+  },
+  {
+   "brand": "助思益長效錠 36 毫克 Focuson Extended Release Tablets 36 mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028816號"
+  },
+  {
+   "brand": "助思益長效錠 54 毫克 Focuson Extended Release Tablets 54 mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028718號"
+  },
+  {
+   "brand": "思有得持續性藥效膠囊22毫克 Methydur Sustained Release Capsules 22 mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第060165號"
+  },
+  {
+   "brand": "思有得持續性藥效膠囊33毫克 Methydur Sustained Release Capsules 33mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第060152號"
+  },
+  {
+   "brand": "思有得持續性藥效膠囊44毫克 Methydur Sustained Release Capsules 44 mg",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第060153號"
+  },
+  {
+   "brand": "專思達長效錠27毫克 CONCERTA EXTENDED RELEASE TABLETS 27MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023999號"
+  },
+  {
+   "brand": "專思達長效錠36毫克 CONCERTA EXTENDED RELEASE TABLETS 36MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023880號"
+  },
+  {
+   "brand": "專思達長效錠54毫克 CONCERTA EXTENDED RELEASE TABLETS 54MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024229號"
+  },
+  {
+   "brand": "專思達長效錠１８毫克 CONCERTA EXTENDED RELEASE TABLETS 18MG",
+   "ingredient": "methylphenidate hcl＋methylphenidate hcl＋methylphenidate hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023731號"
+  },
+  {
+   "brand": "萊芙蘭持續性藥效錠 25 毫克 Lumeblue prolonged-release tablets 25 mg",
+   "ingredient": "methylthioninium chloride (eq to methylene blue)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029148號"
+  },
+  {
+   "brand": "服樂淨腸溶糖衣錠 FROTIN ENTERIC SUGAR COATED TABLETS",
+   "ingredient": "metronidazole",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第009587號"
+  },
+  {
+   "brand": "泌立寧持續性藥效錠50毫克 Miralin Prolonged-release Tablets 50mg",
+   "ingredient": "mirabegron",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第062112號"
+  },
+  {
+   "brand": "貝坦利持續性藥效錠25毫克 Betmiga Prolonged-release Tablets 25mg",
+   "ingredient": "mirabegron",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026217號"
+  },
+  {
+   "brand": "貝坦利持續性藥效錠50毫克 Betmiga Prolonged-release Tablets 50mg",
+   "ingredient": "mirabegron",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026216號"
+  },
+  {
+   "brand": "〝管制藥品廠〞嗎啡長效膜衣錠30毫克 MORPHINE SULFATE SUSTAINED-RELEASE F.C. TABLETS 30MG \"PPCD\"",
+   "ingredient": "morphine sulfate",
+   "device": "持續性膜衣錠｜限醫師使用",
+   "licenseNo": "衛署藥製字第042534號"
+  },
+  {
+   "brand": "\"寶齡富錦\" 拿百疼長效持續緩釋錠750毫克 (那普洛仙) NAPTON S.R. TABLETS 750MG (NAPROXEN) \"B&F\"",
+   "ingredient": "naproxen",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第033048號"
+  },
+  {
+   "brand": "\"永勝\"拿痛長效持續性藥效錠７５０毫克 NATON-S.R.TABLETS 750 \"EVEREST\"",
+   "ingredient": "naproxen",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第043823號"
+  },
+  {
+   "brand": "\"約克\"拿普仙控釋錠750毫克 NAPROZEN S.R. TABLETS 750MG \"Y.K.\"",
+   "ingredient": "naproxen",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第043154號"
+  },
+  {
+   "brand": "省治痛腸溶膜衣錠５００公絲 SELADIN ENTERIC COATED TABLETS 500MG",
+   "ingredient": "naproxen",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第045090號"
+  },
+  {
+   "brand": "能百鎮持效錠７５０公絲（那普洛仙） NAPOSIN C.R. TABLETS 750MG (NAPROXEN)",
+   "ingredient": "naproxen",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第036105號"
+  },
+  {
+   "brand": "能百鎮腸溶膜衣錠２５０公絲（那普洛辛） NAPOSIN ENTERIC F.C. TABLETS 250(NAPROXEN)",
+   "ingredient": "naproxen",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第040122號"
+  },
+  {
+   "brand": "能百鎮腸溶膜衣錠５００公絲（那普洛辛） NAPOSIN ENTERIC F.C. TABLETS 500MMG (NAPROXEN)",
+   "ingredient": "naproxen",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第040121號"
+  },
+  {
+   "brand": "脂寧定持續釋放膜衣錠500毫克 Nicosyn Extended-Release F.C. Tablets 500mg",
+   "ingredient": "niacin",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059259號"
+  },
+  {
+   "brand": "\"生達\"壓悅達持續性藥效錠30毫克 Adapine S.R.F.C. Tab. 30mg \"Standard\"",
+   "ingredient": "nifedipine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第058075號"
+  },
+  {
+   "brand": "\"皇佳\" 保心律持續性藥效膜衣錠20毫克 NIFEPINE SUSTAINED RELEASE F.C.T 20MG\"ROYAL\"",
+   "ingredient": "nifedipine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第041058號"
+  },
+  {
+   "brand": "尼菲士持續性藥效錠30毫克 Niferos OROS 30mg",
+   "ingredient": "nifedipine (within 24hours nifedipine released by 30mg )",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第060931號"
+  },
+  {
+   "brand": "泰脈紓持續性藥效錠30毫克 Taxopine CORS Tablets 30mg",
+   "ingredient": "nifedipine (within 24hours nifedipine released by 30mg )",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第061056號"
+  },
+  {
+   "brand": "汝路朗腸溶錠 NITROFURANTOIN E.C. TABLETS",
+   "ingredient": "nitrofurantoin",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第010246號"
+  },
+  {
+   "brand": "\"長安\" 伊必仿腸溶糖衣錠１００公絲 EBIFORM S.E.C. TABLETS 100MG (NITROXOLINE)",
+   "ingredient": "nitroxoline",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第028050號"
+  },
+  {
+   "brand": "\"南光\"歐克胃延遲釋放微粒膠囊40毫克 Okwe Delayed Release Microencapsulated Capsule 40 mg \"N.K.\"",
+   "ingredient": "omeprazole",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第043842號"
+  },
+  {
+   "brand": "加胃先腸溶膠囊20毫克 (奧美拉唑) OMP E.C. CAPSULES 20MG (OMPRAZOLE)",
+   "ingredient": "omeprazole",
+   "device": "腸溶膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第045250號"
+  },
+  {
+   "brand": "歐舒碧隆緩釋錠5毫克 Oxbulong SR Tablets 5mg",
+   "ingredient": "oxybutynin chloride (eq to oxibutinina hcl )",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛部藥製字第060167號"
+  },
+  {
+   "brand": "歐舒緩釋錠5毫克 Oxbu Extended-release Tablets 5mg",
+   "ingredient": "oxybutynin chloride (eq to oxibutinina hcl )",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第049153號"
+  },
+  {
+   "brand": "泌停緩釋錠5毫克 Buty Extended-release Tablets 5mg",
+   "ingredient": "oxybutynin chloride (eq to oxibutinina hcl )",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛署藥製字第057414號"
+  },
+  {
+   "brand": "疼始康定10毫克持續藥效錠 OxyContin Controlled-Release Tablets 10 mg",
+   "ingredient": "oxycodone hcl",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026432號"
+  },
+  {
+   "brand": "疼始康定20毫克持續藥效錠 OxyContin Controlled-Release Tablets 20 mg",
+   "ingredient": "oxycodone hcl",
+   "device": "緩釋膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026434號"
+  },
+  {
+   "brand": "佩里波持續性藥效錠3毫克 Pardone Extended-Release Tablets 3mg",
+   "ingredient": "paliperidone",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第060259號"
+  },
+  {
+   "brand": "佩里波持續性藥效錠6毫克 Pardone Extended-Release Tablets 6mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060133號"
+  },
+  {
+   "brand": "佩里波持續性藥效錠9毫克 Pardone Extended-Release Tablets 9mg",
+   "ingredient": "paliperidone",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第060258號"
+  },
+  {
+   "brand": "倍理通持續性藥效錠3毫克 Berydone Extended-Release Tablets 3mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060327號"
+  },
+  {
+   "brand": "倍理通持續性藥效錠6毫克 Berydone Extended-Release Tablets 6mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060328號"
+  },
+  {
+   "brand": "倍理通持續性藥效錠9毫克 Berydone Extended-Release Tablets 9mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060326號"
+  },
+  {
+   "brand": "豪思得持續性藥效錠3毫克 Donvex CORS Tablets 3 mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第061523號"
+  },
+  {
+   "brand": "豪思得持續性藥效錠6毫克 Donvex CORS Tablets 6 mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第061522號"
+  },
+  {
+   "brand": "豪思得持續性藥效錠9毫克 Donvex CORS Tablets 9 mg",
+   "ingredient": "paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第061524號"
+  },
+  {
+   "brand": "思維佳持續性藥效錠 3 毫克 INVEGA Extended Release Tablets 3mg",
+   "ingredient": "paliperidone＋paliperidone",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024732號"
+  },
+  {
+   "brand": "思維佳持續性藥效錠6毫克 INVEGA Extended Release Tablets 6mg",
+   "ingredient": "paliperidone＋paliperidone",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024731號"
+  },
+  {
+   "brand": "思維佳持續性藥效錠9毫克 Invega Extended Release Tablets 9mg",
+   "ingredient": "paliperidone＋paliperidone",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025158號"
+  },
+  {
+   "brand": "卡利消化旺腸溶微粒膠囊 10000 Creon 10000",
+   "ingredient": "pancreatin (pancreas powder)",
+   "device": "腸溶微粒膠囊劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027423號"
+  },
+  {
+   "brand": "卡利消腸溶微粒膠囊 25000 Creon 25000",
+   "ingredient": "pancreatin (pancreas powder)",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027421號"
+  },
+  {
+   "brand": "卡利消腸溶微粒膠囊 40000 Creon 40000",
+   "ingredient": "pancreatin (pancreas powder)",
+   "device": "腸溶微粒膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027422號"
+  },
+  {
+   "brand": "泰可達腸溶膜衣錠40毫克 Tecta 40mg enteric coated tablet",
+   "ingredient": "pantoprazole hemimagnesium monohydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026442號"
+  },
+  {
+   "brand": "〝元宙〞胃思福腸溶膜衣錠 Pantazol Gastro-resistant Tablets \"Y.C.\"",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047534號"
+  },
+  {
+   "brand": "佳樂胃腸溶膜衣錠40毫克 Gastroloc Gastro-resistant Tablets 40mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048190號"
+  },
+  {
+   "brand": "保的胃腸溶膜衣錠20毫克 PO WELL Enteric F.C. Tablets 20mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛部藥製字第061395號"
+  },
+  {
+   "brand": "保衛康治潰樂腸溶膜衣錠40毫克 PANTOLOC GASTRO-RESISTANT TABLETS 40MG",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022139號"
+  },
+  {
+   "brand": "止㿉瘍腸溶膜衣錠40毫克 Pantoprazole 40mg Gastro Resistant Tablet",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026622號"
+  },
+  {
+   "brand": "治胃平腸溶膜衣錠40毫克 Pantopin Gastro-Resistant Tablets, USP 40 mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第062007號"
+  },
+  {
+   "brand": "治逆潰腸溶膜衣錠40毫克 ZHIKUI Gastro-resistant Tablets 40mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057351號"
+  },
+  {
+   "brand": "漢胃保腸溶膜衣錠40毫克 Pantopro Gastro-Resistant Tablets 40mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057790號"
+  },
+  {
+   "brand": "瘍康腸溶膜衣錠40毫克 Panzolec Gastro-Resistant Tablets 40mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059406號"
+  },
+  {
+   "brand": "盼胃好腸溶膜衣錠40毫克 Panho Enteric F.C. Tablets 40mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第056774號"
+  },
+  {
+   "brand": "胃紓喜腸溶膜衣錠20毫克 Wesuxium Enteric F.C. Tablets 20mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛部藥製字第061396號"
+  },
+  {
+   "brand": "速潰樂腸溶膜衣錠40毫克 Pantyl Gastro-resistant Tablets 40mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057974號"
+  },
+  {
+   "brand": "金舒胃得腸溶膜衣錠20毫克 Gisowed Gastro-Resistant Tablets 20mg",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛部藥製字第060598號"
+  },
+  {
+   "brand": "金吉胃福適治逆腸溶膜衣錠 GEVEFOS Gastro-resistant Tablets",
+   "ingredient": "pantoprazole sodium sesquihydrate",
+   "device": "腸溶錠｜指示藥",
+   "licenseNo": "衛部藥製字第060437號"
+  },
+  {
+   "brand": "\"十全\" 盼胃優腸溶膜衣錠40毫克 POZOLA ENTERIC F.C. TABLETS 40MG \"S.C.\"",
+   "ingredient": "pantoprazole sodium sesquihydrate＋pantoprazole sodium sesquihydrate",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第046646號"
+  },
+  {
+   "brand": "克憂果 持續性藥效錠12.5毫克 SEROXAT CR TABLETS 12.5MG",
+   "ingredient": "paroxetine hydrochloride hemihydrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024256號"
+  },
+  {
+   "brand": "憂必若停持續性藥效錠25毫克 OParotin CR Tablets 25mg",
+   "ingredient": "paroxetine hydrochloride hemihydrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第058757號"
+  },
+  {
+   "brand": "\"井田\"循通腸溶膜衣錠１００公絲（配妥西菲林） SIN TONG E.F.C TABLETS 100MG (PENTOXYFYLLINE) \"CHINTENG\"",
+   "ingredient": "pentoxifylline",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第037166號"
+  },
+  {
+   "brand": "\"優生\"循妥斯持續性錠４００公絲（配妥西菲林） PENTOP S.R TABLET 400MG\"YU SHENG\" (PENTOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第041535號"
+  },
+  {
+   "brand": "\"回春堂\"微血舒持續性膜衣錠４００公絲（配妥西菲林） PERILAX SLOW RELEASE F.C.TABLETS 400MG (PENTOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第040812號"
+  },
+  {
+   "brand": "\"國嘉\"治栓腸溶糖衣錠100毫克（配妥西菲林） PENTOSIN E.S.C.TABLETS 100MG (PENTOXIFYLLINE) \"KOJAR\"",
+   "ingredient": "pentoxifylline",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第032000號"
+  },
+  {
+   "brand": "\"正和\"暢循持續性膜衣錠400毫克（配妥西菲林） FYLIN RETARD F.C. TABLETS 400MG \"C.H.\"(PENTOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第041488號"
+  },
+  {
+   "brand": "\"永信\" 克栓腸溶糖衣錠１００公絲（配妥西菲林） THRONE ENTERIC SUGAR COATED TABLETS 100MG \"YUNG SHIN\"(PNETOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "腸溶糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第027011號"
+  },
+  {
+   "brand": "\"美時\"福流持續釋放錠400毫克(配妥西菲林) FORFLOW SUSTAINEDRELEASED TABLETS 400MG (PENTOXIFYLLINE) \"M.S.\"",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第040399號"
+  },
+  {
+   "brand": "\"華興\"血利腸溶錠１００公絲（配妥西菲林） SHERY E.C. TABLETS 100MG (PENTOXIFYLLINE) \"H.S.\"",
+   "ingredient": "pentoxifylline",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第032729號"
+  },
+  {
+   "brand": "克栓 持續性糖衣錠 400毫克 Throne Sustained-release Sugar-Coated Tablets 400mg",
+   "ingredient": "pentoxifylline",
+   "device": "持續性糖衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048575號"
+  },
+  {
+   "brand": "循血敏持續性膜衣錠４００公絲（配妥西菲林） TRENFYLLINE S.R.F.C. TABLETS 400MG (PENTOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第039087號"
+  },
+  {
+   "brand": "怡腦坦持續性膜衣錠４００毫克 Ipentol Controlled-Release F.C. Tablets 400 mg",
+   "ingredient": "pentoxifylline",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第039858號"
+  },
+  {
+   "brand": "排必樂腸溶錠１００公絲（配妥西菲林）〝台灣杏林〞 PAPIROR E.C. TABLETS 100MG (PENTOXYFYLLINE) \"KYORIN\"",
+   "ingredient": "pentoxifylline",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第032723號"
+  },
+  {
+   "brand": "盼福靈持續性膜衣錠400公絲(配妥西菲林) PENPHYLLINE FILM-COATED SUSTAINED-RELEASE TABLETS 400MG (PENTOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第041038號"
+  },
+  {
+   "brand": "血利持續性糖衣錠４００公絲（配妥西菲林） CERETAL S.C. Tablets 400mg \"S.T.\" (PENTOXIFYLLINE)",
+   "ingredient": "pentoxifylline",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第034157號"
+  },
+  {
+   "brand": "黴適樂腸溶膜衣錠100毫克 POSATIF Delayed-release Tablet 100mg",
+   "ingredient": "posaconazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029141號"
+  },
+  {
+   "brand": "舒補鉀持續性藥效錠1500毫克 Const-K Extended-Release Tablets 1500 mg",
+   "ingredient": "potassium chloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060547號"
+  },
+  {
+   "brand": "舒補鉀持續性藥效錠750毫克 Const-K Extended-Release Tablets 750mg",
+   "ingredient": "potassium chloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060560號"
+  },
+  {
+   "brand": "平巴持續性藥效錠0.375毫克 Mixole prolonged-release tablets 0.375 mg",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028538號"
+  },
+  {
+   "brand": "平巴持續性藥效錠0.75毫克 Mixole prolonged-release tablets 0.75 mg",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028539號"
+  },
+  {
+   "brand": "平巴持續性藥效錠1.5毫克 Mixole prolonged-release tablets 1.5mg",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028540號"
+  },
+  {
+   "brand": "樂伯克持續性藥效錠0.375毫克 Mirapex 0.375mg prolonged-release tablets",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025258號"
+  },
+  {
+   "brand": "樂伯克持續性藥效錠0.75毫克 Mirapex 0.75mg prolonged-release tablets",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025253號"
+  },
+  {
+   "brand": "樂伯克持續性藥效錠1.5毫克 Mirapex 1.5mg prolonged-release tablets",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025260號"
+  },
+  {
+   "brand": "立鎮安持續性藥效錠0.375毫克 Zonimide Prolonged Release Tablets 0.375 mg",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028783號"
+  },
+  {
+   "brand": "立鎮安持續性藥效錠0.75毫克 Zonimide Prolonged Release Tablets 0.75 mg",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028797號"
+  },
+  {
+   "brand": "立鎮安持續性藥效錠1.5毫克 Zonimide Prolonged Release Tablets 1.5 mg",
+   "ingredient": "pramipexole ( pramipexole dihydrochloride monohydrate)",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028796號"
+  },
+  {
+   "brand": "心利正緩釋膠囊225毫克 Rytmonorm SR 225mg Capsules",
+   "ingredient": "propafenone hydrochloride",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥輸字第026869號"
+  },
+  {
+   "brand": "心利正緩釋膠囊325毫克 Rytmonorm SR 325mg Capsules",
+   "ingredient": "propafenone hydrochloride",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥輸字第026870號"
+  },
+  {
+   "brand": "心利正緩釋膠囊425毫克 Rytmonorm SR 425mg Capsules",
+   "ingredient": "propafenone hydrochloride",
+   "device": "緩釋膠囊｜處方藥",
+   "licenseNo": "衛部藥輸字第026871號"
+  },
+  {
+   "brand": "\"美時\" 飛得順持續性藥效錠１２０毫克 FEDCEN SUSTAINED RELEASE TABLETS 120MG \"LOTUS\"",
+   "ingredient": "pseudoephedrine hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第045863號"
+  },
+  {
+   "brand": "“永信”鼻悅通持續性藥效膜衣錠 120 毫克 Pealeton Sustained Release F.C. Tablets 120mg“Yung Shin”",
+   "ingredient": "pseudoephedrine hcl",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049760號"
+  },
+  {
+   "brand": "\"十全\" 驅敏持續釋放膜衣錠 Cetipo E.R. F.C. Tablets \"S.C.\"",
+   "ingredient": "pseudoephedrine hcl＋cetirizine dihydrochloride (eq to cetirizine 2hcl )",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048125號"
+  },
+  {
+   "brand": "\"永勝\" 喜洛緩釋微粒膠囊 Hiros S.R.M. Capsules \"EVEREST\"",
+   "ingredient": "pseudoephedrine hcl＋cetirizine dihydrochloride (eq to cetirizine 2hcl )",
+   "device": "緩釋微粒膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第047953號"
+  },
+  {
+   "brand": "汎泰定 12 小時持續性藥效膜衣錠 Vantydin 12 Hour SR F.C. Tablets",
+   "ingredient": "pseudoephedrine hcl＋fexofenadine hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第050424號"
+  },
+  {
+   "brand": "柔他益24小時持續性膜衣錠 Finska-LP 24 Hour SR F.C. Tablets",
+   "ingredient": "pseudoephedrine sulfate＋loratadine",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048072號"
+  },
+  {
+   "brand": "柔他益持續性膜衣錠 FINSKA-LP S.R.F.C. TABLETS",
+   "ingredient": "pseudoephedrine sulfate＋pseudoephedrine sulfate＋loratadine",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第044277號"
+  },
+  {
+   "brand": "特敏福持續性藥效錠 Minlife-P Sustained Release Film Coated Tablets",
+   "ingredient": "pseudoephedrine sulfate＋pseudoephedrine sulfate＋loratadine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第049362號"
+  },
+  {
+   "brand": "莫鼻卡持續性藥效錠 LoraPseudo SR F.C. Tablets 5/120mg \"CYH\"",
+   "ingredient": "pseudoephedrine sulfate＋pseudoephedrine sulfate＋loratadine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第057121號"
+  },
+  {
+   "brand": "\"台裕\"康思寧持續性藥效錠200毫克 Q-pine XR Extended-Release Tablets 200mg \"Tai Yu\"",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058628號"
+  },
+  {
+   "brand": "\"台裕\"康思寧持續性藥效錠300毫克 Q-pine XR Extended-Release Tablets 300mg \"Tai Yu\"",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059066號"
+  },
+  {
+   "brand": "奇普汀持續性藥效錠200毫克 Quetiapine Prolonged-Release Tablets 200mg \"CYH\"",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028697號"
+  },
+  {
+   "brand": "奇普汀持續性藥效錠300毫克 Quetiapine Prolonged-Release Tablets 300mg \"CYH\"",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028698號"
+  },
+  {
+   "brand": "奇普汀持續性藥效錠50毫克 Quetiapine Prolonged-Release Tablets 50mg \"CYH\"",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028699號"
+  },
+  {
+   "brand": "平悠靜持續性藥效錠200毫克 Quetiapine Sandoz Prolonged Release Tablets 200mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027564號"
+  },
+  {
+   "brand": "平悠靜持續性藥效錠50毫克 Quetiapine Sandoz Prolonged Release Tablets 50mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027565號"
+  },
+  {
+   "brand": "思樂康持續性藥效錠 200 毫克 Seroquel XR TM 200 mg Extended-Release Tablets",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024887號"
+  },
+  {
+   "brand": "思樂康持續性藥效錠 300 毫克 Seroquel XR TM 300 mg Extended-Release Tablets",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024886號"
+  },
+  {
+   "brand": "思樂康持續性藥效錠 400 毫克 Seroquel XR TM 400 mg Extended-Release Tablets",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024885號"
+  },
+  {
+   "brand": "思樂康持續性藥效錠 50 毫克 Seroquel XR TM 50 mg Extended-Release Tablets",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025001號"
+  },
+  {
+   "brand": "潰益平持續性藥效膜衣錠200毫克 Quelip XR Tablets 200mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059212號"
+  },
+  {
+   "brand": "美加柔持續性藥效膜衣錠150毫克 Megazon Prolonged-Release Tablets 150mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027053號"
+  },
+  {
+   "brand": "美加柔持續性藥效膜衣錠200毫克 Megazon Prolonged-Release Tablets 200mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027012號"
+  },
+  {
+   "brand": "美加柔持續性藥效膜衣錠300毫克 Megazon Prolonged-Release Tablets 300mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027025號"
+  },
+  {
+   "brand": "美加柔持續性藥效膜衣錠400毫克 Megazon Prolonged-Release Tablets 400mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027013號"
+  },
+  {
+   "brand": "美加柔持續性藥效膜衣錠50毫克 Megazon Prolonged-Release Tablets 50mg",
+   "ingredient": "quetiapine fumarate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027011號"
+  },
+  {
+   "brand": "諾瑞心寧持續性藥效錠 500毫克 Rancad Extended Release Tablets 500mg",
+   "ingredient": "ranolazine",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027827號"
+  },
+  {
+   "brand": "力必平持續性藥效膜衣錠2毫克 Requip PD 2mg Prolonged Release Tablet",
+   "ingredient": "ropinirole hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025118號"
+  },
+  {
+   "brand": "力必平持續性藥效膜衣錠4毫克 Requip PD 4mg Prolonged Release Tablet",
+   "ingredient": "ropinirole hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025119號"
+  },
+  {
+   "brand": "力必平持續性藥效膜衣錠8毫克 Requip PD 8mg Prolonged Release Tablet",
+   "ingredient": "ropinirole hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025120號"
+  },
+  {
+   "brand": "克林樂舒腸衣錠１０絲 KORYNASE E.C. TABLETS 10MG",
+   "ingredient": "seaprose s",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第018648號"
+  },
+  {
+   "brand": "克林樂舒腸衣錠５公絲 KORYNASE E.C. TABLETS 5MG",
+   "ingredient": "seaprose s",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第018649號"
+  },
+  {
+   "brand": "\"中美\" 便通便腸溶膜衣錠 Pantonpan E.C. Tablet \"C.M.\"",
+   "ingredient": "sennoside＋bisacodyl",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第048279號"
+  },
+  {
+   "brand": "日方便秘腸溶糖衣錠 SLIMLACK TABLET",
+   "ingredient": "sennoside＋bisacodyl",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥輸字第025128號"
+  },
+  {
+   "brand": "克林司頓淨腸膠囊 CLINGEST E.C. CAPSULES",
+   "ingredient": "simethicone (active dimethicone)＋charcoal",
+   "device": "腸溶膠囊劑｜指示藥",
+   "licenseNo": "衛署藥製字第041256號"
+  },
+  {
+   "brand": "腹釋寧消化 腸溶糖衣錠 Phazin-P Enteric S.C. Tablets",
+   "ingredient": "simethicone (active dimethicone)＋pancreatin (diastase vera)",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第056651號"
+  },
+  {
+   "brand": "腹釋寧腸溶糖衣錠60毫克 PHAZIN ENTERIC S.C. TABLETS 60 MG",
+   "ingredient": "simethicone (active dimethicone)＋simethicone (active dimethicone)＋simethicone (active dimethicone)",
+   "device": "腸溶糖衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第038018號"
+  },
+  {
+   "brand": "睦體康１８０毫克腸衣錠 MYFORTIC 180MG GASTRO-RESISTANT TABLETS",
+   "ingredient": "sodium mycophenolate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023737號"
+  },
+  {
+   "brand": "睦體康３６０毫克腸衣錠 MYFORTIC 360MG GASTRO-RESISTANT TABLETS",
+   "ingredient": "sodium mycophenolate",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023738號"
+  },
+  {
+   "brand": "\"信東\"止潰腸溶膜衣錠20毫克 Rabe Enteric Film Coated Tablets 20mg",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058203號"
+  },
+  {
+   "brand": "\"元宙\"胃潰樂腸溶膜衣錠 Rabett E.F.C. Tablets \"Y.C.\"",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057359號"
+  },
+  {
+   "brand": "\"十全\"潰之癒腸溶膜衣錠20毫克 E-ulcer Enteric F.C. Tablets 20mg \"S.C.\"",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057782號"
+  },
+  {
+   "brand": "健安胃腸溶膜衣錠20毫克 GenUlcer Enteric F.C. Tablets 20mg",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059648號"
+  },
+  {
+   "brand": "好胃佳寧腸溶膜衣錠20毫克 Raberiet E.C. Tablets 20 mg",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第061527號"
+  },
+  {
+   "brand": "百抑潰腸溶膜衣錠10毫克 Pariet Enteric-Coated Tablets 10 mg",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022781號"
+  },
+  {
+   "brand": "百抑潰腸溶膜衣錠２０毫克 PARIET ENTERIC-COATED TABLETS 20MG",
+   "ingredient": "sodium rabeprazole",
+   "device": "腸溶膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022782號"
+  },
+  {
+   "brand": "\"紐約\"水楊酸鈉腸衣錠 SODIUM SALICYLATE ENTERIC COATED TABLETS \"N.Y",
+   "ingredient": "sodium salicylate",
+   "device": "腸溶膜衣錠｜指示藥",
+   "licenseNo": "衛署藥製字第040708號"
+  },
+  {
+   "brand": "安瑞福 0.5 毫克持續性藥效膠囊 Advagraf 0.5mg Prolonged-release hard capsules",
+   "ingredient": "tacrolimus",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024894號"
+  },
+  {
+   "brand": "安瑞福 1 毫克持續性藥效膠囊 Advagraf 1mg Prolonged-release hard capsules",
+   "ingredient": "tacrolimus",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024896號"
+  },
+  {
+   "brand": "安瑞福 5 毫克持續性藥效膠囊 Advagraf 5mg Prolonged-release hard capsules",
+   "ingredient": "tacrolimus",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024895號"
+  },
+  {
+   "brand": "泰可佰持續性藥效膠囊5毫克 Tacrobell SR Capsules 5mg",
+   "ingredient": "tacrolimus",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028727號"
+  },
+  {
+   "brand": "\"強生\" 易利淨持續釋放膠囊0.2毫克 ELEGANT S.R. CAPSULES 0.2mg \"JOHNSON\"",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第048637號"
+  },
+  {
+   "brand": "\"生達\" 暢利淨持續釋放膠囊0.2公絲 TAMLOSIN S.R. CAPSULES 0.2MG \"STANDARD\"",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第046016號"
+  },
+  {
+   "brand": "“信東”護列淨持續釋放膠囊0.2毫克 Holigin S.R. Capsules 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第050168號"
+  },
+  {
+   "brand": "優那持續釋放膜衣錠 0.2 毫克 Urnal S.R.F.C. Tablets 0.2 mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第049342號"
+  },
+  {
+   "brand": "坦速流欣持續性藥效膜衣錠400微克 Tamsulosin Sandoz 400mcg Prolonged Release Tablets",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028285號"
+  },
+  {
+   "brand": "暢利淨持續性藥效膜衣錠0.4毫克 Tamlosin prolonged release tablets 0.4mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第060574號"
+  },
+  {
+   "brand": "替你坦舒持續釋放膠囊0.2毫克 Tamso SR Capsules 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第047629號"
+  },
+  {
+   "brand": "活路利淨OCAS持續性藥效膜衣錠 0.4毫克 Harnalidge OCAS prolonged release tablets 0.4 mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025413號"
+  },
+  {
+   "brand": "益利舒持續性藥效膜衣錠0.4毫克 Tamokas Prolonged Release Tablets 0.4mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058817號"
+  },
+  {
+   "brand": "舒利暢持續性藥效膜衣錠0.4毫克 Maxflow Prolonged-Release 0.4mg Tablets",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第059633號"
+  },
+  {
+   "brand": "若通持續釋放膠囊0.2毫克 Zotan S.R. Capsules 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第047599號"
+  },
+  {
+   "brand": "速流通持續釋放膠囊0.2毫克 Tamsulosin S.R. Capsules 0.2mg \"CYH\"",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛署藥製字第057206號"
+  },
+  {
+   "brand": "錠愛順暢持續釋放錠 0.4毫克 Tamsulosin Hydrochloride Prolonged release tablets 0.4 mg Alfatam PR",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029013號"
+  },
+  {
+   "brand": "\"友聯\" 麥喘緩釋微粒膠囊125毫克 Mesun S.R.M.C. 125mg \"UELIAN\"",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第047791號"
+  },
+  {
+   "brand": "\"培力\"息喘寧緩釋錠200毫克 Theophy S.R. Tablets 200mg \"P.L.\"",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059776號"
+  },
+  {
+   "brand": "\"培力\"息寧緩釋錠 THEOLIN S.R. TABLETS \"PEI.LI\"",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第044418號"
+  },
+  {
+   "brand": "\"惠勝\" 漠喘緩釋微粒膠囊１２５毫克 NOSMA SUSTAINED-RELEASE MICROSPHERES CAPSULES 125MG \"WECAM\"",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第045539號"
+  },
+  {
+   "brand": "\"永勝\" 喘克緩釋微粒膠囊125毫克 THOIN SUSTAINED-RELEASE MICROSPHERES CAPSULES 125MG \"EVEREST\"",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第044924號"
+  },
+  {
+   "brand": "“惠勝”漠喘緩釋微粒膠囊 250 毫克 NOSMA S.R.M.C. 250MG“WECAM”",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第055021號"
+  },
+  {
+   "brand": "喘克緩釋微粒膠囊２５０毫克〝永勝〞 THOIN S.R.M.C. 250MG \"EVEREST\"",
+   "ingredient": "theophylline anhydrous",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第044689號"
+  },
+  {
+   "brand": "善寧持續性藥效膠囊400公絲 XANTHIUM 400MG CAPSULE",
+   "ingredient": "theophylline monohydrate",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第019567號"
+  },
+  {
+   "brand": "善寧持續性藥效膠囊２００公絲 XANTHIUM 200MG CAPSULES.",
+   "ingredient": "theophylline monohydrate",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第019624號"
+  },
+  {
+   "brand": "傑可普持續性藥效錠22毫克 Jakop Extended-Release Tablets 22 mg",
+   "ingredient": "tofacitinib citrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第062028號"
+  },
+  {
+   "brand": "捷抑炎持續性藥效錠11毫克 Xeljanz XR Extended Release Tablets 11 mg",
+   "ingredient": "tofacitinib citrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027000號"
+  },
+  {
+   "brand": "舒適捷持續性藥效錠11毫克 Jakop Extended-Release Tablets 11 mg",
+   "ingredient": "tofacitinib citrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥製字第062387號"
+  },
+  {
+   "brand": "得舒妥持續性藥效膠囊２毫克 DETRUSITOL SR PROLONGED-RELEASE CAPSULES 2MG",
+   "ingredient": "tolterodine l-tartrate",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023567號"
+  },
+  {
+   "brand": "得舒妥持續性藥效膠囊４毫克 DETRUSITOL SR PROLONGED-RELEASE CAPSULES 4MG",
+   "ingredient": "tolterodine l-tartrate",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023568號"
+  },
+  {
+   "brand": "託樂定持續性藥效膠囊4毫克 ISKREETE 4 Tolterodine Tartrate Extended Release Capsules 4 mg",
+   "ingredient": "tolterodine tartrate",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029113號"
+  },
+  {
+   "brand": "妥偏停持續性釋放膠囊100毫克 Trokendi XR extended-release capsules 100mg",
+   "ingredient": "topiramate",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060266號"
+  },
+  {
+   "brand": "妥偏停持續性釋放膠囊200毫克 Trokendi XR extended-release capsules 200mg",
+   "ingredient": "topiramate",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060267號"
+  },
+  {
+   "brand": "妥偏停持續性釋放膠囊25毫克 Trokendi XR extended-release capsules 25mg",
+   "ingredient": "topiramate",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060264號"
+  },
+  {
+   "brand": "妥偏停持續性釋放膠囊50毫克 Trokendi XR extended-release capsules 50mg",
+   "ingredient": "topiramate",
+   "device": "持續性釋放膠囊｜處方藥",
+   "licenseNo": "衛部藥製字第060265號"
+  },
+  {
+   "brand": "\"五洲\" 妥美度 長效錠100毫克 \"U-CHU\" TRAMADOL RETARD TABLETS 100MG",
+   "ingredient": "tramadol hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第047457號"
+  },
+  {
+   "brand": "\"美時\" 妙而通持續釋放錠１００毫克（鹽酸妥美度） MUACTION SUSTAINED RELEASE TABLETS 100MG \"Lotus\" (TRAMADOL HYDROCHLORIDE)",
+   "ingredient": "tramadol hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥製字第042770號"
+  },
+  {
+   "brand": "保寧 緩釋錠 Wontran ER",
+   "ingredient": "tramadol hcl＋acetaminophen (eq to paracetamol)",
+   "device": "緩釋錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026598號"
+  },
+  {
+   "brand": "銳虎持續性藥效錠15毫克 RINVOQ Extended-Release Tablets 15 mg",
+   "ingredient": "upadacitinib hemihydrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027902號"
+  },
+  {
+   "brand": "銳虎持續性藥效錠30毫克 RINVOQ Extended-Release Tablets 30mg",
+   "ingredient": "upadacitinib hemihydrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028174號"
+  },
+  {
+   "brand": "銳虎持續性藥效錠45毫克 RINVOQ Extended-Release Tablets 45 mg",
+   "ingredient": "upadacitinib hemihydrate",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028428號"
+  },
+  {
+   "brand": "\"瑞安\" 必克癲腸溶錠200毫克 VALPROTINE ENTERIC COATED TABLETS 200MG \"PURZER\"",
+   "ingredient": "valproate sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第045856號"
+  },
+  {
+   "brand": "帝拔癲腸溶錠 200 毫克 DEPAKINE GASTRO-RESISTANT TABLET 200MG",
+   "ingredient": "valproate sodium",
+   "device": "腸溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第014899號"
+  },
+  {
+   "brand": "妥撫癲持續性藥效膜衣錠 500毫克 Vakin Chrono Film Coated Tablets 500 mg",
+   "ingredient": "valproate sodium＋valproic acid",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第048878號"
+  },
+  {
+   "brand": "康癲能軟膠囊500毫克 CONVULEX 500MG CAPSULES",
+   "ingredient": "valproic acid",
+   "device": "腸溶軟膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016998號"
+  },
+  {
+   "brand": "康癲能軟膠囊１５０公絲 Convulex 150mg Capsules",
+   "ingredient": "valproic acid",
+   "device": "腸溶軟膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016904號"
+  },
+  {
+   "brand": "康癲能軟膠囊３００公絲 CONVULEX 300MG CAPSULES",
+   "ingredient": "valproic acid",
+   "device": "腸溶軟膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016898號"
+  },
+  {
+   "brand": "\"信東\"帝帕克持續藥效膜衣錠 300毫克 Dipachro S.R. Film Coated Tablets 300mg",
+   "ingredient": "valproic acid＋sodium valproate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第057264號"
+  },
+  {
+   "brand": "靜癲持續性藥效膜衣錠500毫克 Gitent SR F.C. Tablets 500mg",
+   "ingredient": "valproic acid＋sodium valproate",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛部藥製字第058029號"
+  },
+  {
+   "brand": "\"信東\"帝帕克持續藥效膜衣錠500毫克 DIPACHRO S.R. FILM COATED TABLETS 500MG",
+   "ingredient": "valproic acid＋valproate sodium",
+   "device": "持續釋放膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第046524號"
+  },
+  {
+   "brand": "\"瑞安\"癲必停持續性藥效膜衣錠500毫克 Depatec 500 mg Film.Coated.Tablets\"Purzer\"",
+   "ingredient": "valproic acid＋valproate sodium",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第047553號"
+  },
+  {
+   "brand": "帝拔癲持續性藥效膜衣錠 500 毫克 DEPAKINE CHRONO 500MG FILM COATED TABLETS",
+   "ingredient": "valproic acid＋valproate sodium",
+   "device": "持續性膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第022008號"
+  },
+  {
+   "brand": "\"信東\"心威樂持續釋放膠囊75毫克 Devenlofe S.R. Capsules 75mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第057263號"
+  },
+  {
+   "brand": "“永勝”免煩欣持續性藥效膠囊 75 毫克 Venfaxime S.R. Capsules 75mg“EVEREST”",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第049805號"
+  },
+  {
+   "brand": "康緒平緩釋膠囊 37.5 毫克 Calmdown Sustained-Release Capsules 37.5mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第049958號"
+  },
+  {
+   "brand": "康緒平緩釋膠囊 75 毫克 Calmdown Sustained-Release Capsules 75 mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第048875號"
+  },
+  {
+   "brand": "悅康持續藥效膠囊 37.5 毫克 Easyfor SR Capsules 37.5mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第055417號"
+  },
+  {
+   "brand": "悅康持續藥效膠囊 75 毫克 Easyfor SR Capsules 75mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第049453號"
+  },
+  {
+   "brand": "悅順心持續性藥效膠囊150毫克 FAXILAN 150 (Venlafaxine Extended Release Capsules USP 150 mg)",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029097號"
+  },
+  {
+   "brand": "悅順心持續性藥效膠囊37.5毫克 FAXILAN 37.5 (Venlafaxine Extended Release Capsules USP 37.5 mg)",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029098號"
+  },
+  {
+   "brand": "悅順心持續性藥效膠囊75毫克 FAXILAN 75 (Venlafaxine Extended Release Capsules USP 75 mg)",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029096號"
+  },
+  {
+   "brand": "暉致速悅持續性藥效膠囊150毫克 EFFEXOR XR 150MG CAPSULES",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023570號"
+  },
+  {
+   "brand": "暉致速悅持續性藥效膠囊37.5毫克 Effexor XR 37.5mg Sustained-release Capsules",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024421號"
+  },
+  {
+   "brand": "暉致速悅持續性藥效膠囊７５毫克 EFFEXOR XR 75MG CAPSULES",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023571號"
+  },
+  {
+   "brand": "欣緒平緩釋膠囊75毫克 Newcalm Sustained - Release Capsules 75mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛部藥製字第058333號"
+  },
+  {
+   "brand": "煩清持續性藥效膠囊75毫克 Valosine S.R. capsules 75mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第047644號"
+  },
+  {
+   "brand": "蘿菲思持續性藥效膠囊 75 毫克 Rafax XR Capsules 75 mg",
+   "ingredient": "venlafaxine hydrochloride",
+   "device": "持續性藥效膠囊劑｜處方藥",
+   "licenseNo": "衛署藥製字第049583號"
+  },
+  {
+   "brand": "依心樂徐放膜衣錠２４０公絲（唯律脈必利） CINTSU S.R.F.C. TABLETS 240MG (VERAPAMIL) \"YUNG SHIN\"",
+   "ingredient": "verapamil hcl",
+   "device": "持續性藥效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥製字第037229號"
+  },
+  {
+   "brand": "心舒平持續性膜衣錠２４０毫克 ISOPTIN SR 240MG FILM COATED TABLETS",
+   "ingredient": "verapamil hcl",
+   "device": "持續性藥效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第019953號"
+  }
+ ]
+}

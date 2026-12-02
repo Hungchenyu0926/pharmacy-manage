@@ -218,6 +218,47 @@ label {
   h1, h2, h3, h4 {
     page-break-after: avoid;
   }
+
+  /* ── 特殊劑型民眾衛教單：A4 一頁 ── */
+  .handout {
+    page: handout;
+    border: none !important;
+    padding: 0 !important;
+    max-width: none !important;
+  }
+
+  /* 裝置插圖列印時縮小，不多佔標題列高度 */
+  .handout .handout-img {
+    width: 14mm !important;
+    height: 14mm !important;
+  }
+  .handout .handout-qr {
+    width: 22mm !important;
+    height: 22mm !important;
+  }
+  .handout .handout-qr-row {
+    margin-top: 0.5rem !important;
+  }
+
+  /* 外文字數比中文多，列印時縮小字級與間距以維持一頁（不刪內容） */
+  .handout:not(.handout-zh) .text-lg {
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+  .handout:not(.handout-zh) .text-2xl {
+    font-size: 17pt !important;
+  }
+  .handout:not(.handout-zh) .space-y-2 > * + * {
+    margin-top: 0.2rem !important;
+  }
+  .handout:not(.handout-zh) .mb-5 {
+    margin-bottom: 0.75rem !important;
+  }
+}
+
+@page handout {
+  size: A4;
+  margin: 14mm;
 }
 
 /* 滾動條美化 */

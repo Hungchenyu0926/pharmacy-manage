@@ -34,7 +34,19 @@ const navItems = [
     ),
     label: '用藥安全評估',
   },
+  {
+    href: '/dosage-forms',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M18 2l4 4M17 7l3-3M19 9l-8.7 8.7a1 1 0 0 1-1.4 0l-2.6-2.6a1 1 0 0 1 0-1.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/>
+      </svg>
+    ),
+    label: '特殊劑型衛教',
+  },
 ];
+
+const isActivePath = (pathname: string, href: string) =>
+  href === '/' ? pathname === '/' : pathname.startsWith(href);
 
 export default function Sidebar() {
   const pathname = usePathname();
@@ -60,7 +72,7 @@ export default function Sidebar() {
       {/* 導覽選單 */}
       <nav className="flex-1 px-3 py-4 space-y-1">
         {navItems.map((item) => {
-          const isActive = pathname === item.href;
+          const isActive = isActivePath(pathname, item.href);
           return (
             <Link
               key={item.href}
@@ -96,7 +108,7 @@ export default function Sidebar() {
       </aside>
 
       {/* 手機版 Hamburger */}
-      <div className="lg:hidden fixed top-0 left-0 right-0 z-40 bg-white border-b border-[#e7edf3] px-4 py-3 flex items-center gap-3">
+      <div className="no-print lg:hidden fixed top-0 left-0 right-0 z-40 bg-white border-b border-[#e7edf3] px-4 py-3 flex items-center gap-3">
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="p-1.5 rounded-lg text-[#4e7397] hover:bg-[#f1f5f9]"
@@ -121,10 +133,10 @@ export default function Sidebar() {
 
       {/* 手機版下拉選單 */}
       {mobileOpen && (
-        <div className="lg:hidden fixed top-[52px] left-0 right-0 z-30 bg-white border-b border-[#e7edf3] shadow-lg">
+        <div className="no-print lg:hidden fixed top-[52px] left-0 right-0 z-30 bg-white border-b border-[#e7edf3] shadow-lg">
           <nav className="px-3 py-2 space-y-1">
             {navItems.map((item) => {
-              const isActive = pathname === item.href;
+              const isActive = isActivePath(pathname, item.href);
               return (
                 <Link
                   key={item.href}

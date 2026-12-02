@@ -1,0 +1,430 @@
+import type { DosageForm } from '@/types';
+
+// GLP-1／GIP 類注射筆。各品牌停留秒數、流量檢查時機、漏打規則不同 → 一律寫「依仿單」，不寫單一數字。
+// 品牌依食藥署藥品許可證開放資料（InfoId 36）篩選：未註銷且有效日期未過，查證日 2026-11-30。
+// 未列入：Mounjaro 小瓶（衛部藥輸字第028774–028781號，非筆型）；Mounjaro「注射劑 x mg/0.5 mL」（衛部藥輸字第028463–028468號，
+// 許可證資料未載明裝置型式，待核對包裝）；Rybelsus 口服錠（放第 6 類）；Soliqua 已列在胰島素筆頁。
+// 已註銷：Byetta、Bydureon、Lyxumia、Trulicity 德國廠預充填注射器（衛部菌疫輸字第000982、000983號）。
+
+const glp1Sources = [
+  { label: 'Frid AH, et al. New Insulin Delivery Recommendations. Mayo Clin Proc 2016（FIT 注射技術建議）｜PMID 27594187', url: 'https://pubmed.ncbi.nlm.nih.gov/27594187/' },
+  { label: '中華民國糖尿病衛教學會', url: 'https://www.tade.org.tw/' },
+  { label: '食藥署 西藥許可證及仿單查詢', url: 'https://lmspiq.fda.gov.tw/web/' },
+  { label: '食藥署 藥品許可證開放資料（品牌查證來源）', url: 'https://data.fda.gov.tw/' },
+];
+
+const commonRedFlags = [
+  '持續劇烈腹痛（可能延伸到背部），合併或不合併嘔吐 → 停藥並立即就醫，評估胰臟炎。',
+  '嘔吐、腹瀉嚴重到喝不下水、尿量變少 → 就醫，注意脫水與腎功能。',
+  '同時使用胰島素或磺醯脲類（SU）降血糖藥者，出現低血糖症狀 → 先處置低血糖，再轉介調整劑量。',
+  '脖子摸到腫塊、吞嚥困難、聲音持續沙啞 → 轉介評估。',
+  '計畫懷孕、已懷孕或哺乳 → 轉介醫師評估是否續用。',
+  '要做手術、麻醉或胃鏡前 → 提醒先告知醫師正在使用此類藥物。',
+];
+
+// 衛教單外文（AI 翻譯，待母語人士校對）：兩頁共用的「何時回來問」與「漏打」句
+const askT = {
+  en: [
+    'Severe belly pain that may spread to your back, or vomiting that does not stop',
+    'Diarrhea or vomiting so bad you cannot keep water down',
+    'Dizziness, shaking or cold sweats (possible low blood sugar)',
+    'You are planning a pregnancy, or will have surgery or an endoscopy',
+  ],
+  vi: [
+    'Đau bụng dữ dội, đau lan ra sau lưng, hoặc nôn liên tục',
+    'Tiêu chảy hoặc nôn đến mức không uống được nước',
+    'Chóng mặt, run tay, vã mồ hôi lạnh (có thể bị hạ đường huyết)',
+    'Đang dự định có thai, sắp phẫu thuật hoặc nội soi dạ dày',
+  ],
+  id: [
+    'Sakit perut hebat yang bisa menjalar ke punggung, atau muntah terus-menerus',
+    'Diare atau muntah sampai tidak bisa minum',
+    'Pusing, gemetar, atau keringat dingin (mungkin gula darah rendah)',
+    'Merencanakan kehamilan, akan dioperasi, atau akan endoskopi',
+  ],
+  th: [
+    'ปวดท้องรุนแรง ปวดร้าวไปหลัง หรืออาเจียนไม่หยุด',
+    'ท้องเสียหรืออาเจียนจนดื่มน้ำไม่ได้',
+    'เวียนหัว มือสั่น เหงื่อออก (อาจเป็นน้ำตาลในเลือดต่ำ)',
+    'วางแผนตั้งครรภ์ จะผ่าตัด หรือจะส่องกล้องกระเพาะ',
+  ],
+  tl: [
+    'Matinding sakit ng tiyan na maaaring umabot sa likod, o tuloy-tuloy na pagsusuka',
+    'Pagtatae o pagsusuka hanggang hindi makainom ng tubig',
+    'Pagkahilo, panginginig, o malamig na pawis (maaaring mababa ang blood sugar)',
+    'Nagbabalak magbuntis, o may operasyon o endoscopy',
+  ],
+};
+
+const missedT = {
+  en: 'If you forget a dose, do not inject an extra dose to make up for it. Ask your pharmacist first.',
+  vi: 'Nếu quên tiêm, đừng tự tiêm thêm một liều để bù. Hãy hỏi dược sĩ trước.',
+  id: 'Jika lupa menyuntik, jangan menyuntik dosis tambahan untuk menggantinya. Tanyakan apoteker dulu.',
+  th: 'ถ้าลืมฉีด อย่าฉีดเพิ่มเพื่อชดเชยเอง ให้ถามเภสัชกรก่อน',
+  tl: 'Kapag nakalimutan, huwag mag-inject ng dagdag na dosis para bumawi. Magtanong muna sa parmasyutiko.',
+};
+
+export const glp1MultiDosePen: DosageForm = {
+  slug: 'glp1-multidose-pen',
+  image: '/dosage-forms/glp1-multidose-pen.webp',
+  title: 'GLP-1／GIP 多劑量注射筆',
+  summary: '需要自己裝針頭、轉劑量的腸泌素類注射筆（每日或每週一次）。',
+  status: 'reviewed',
+  version: '2026-11-30',
+  pharmacist: {
+    steps: [
+      '洗手，核對品名、劑量與是「每日」還是「每週」一次；檢查藥液清澈無色、無顆粒。',
+      '新筆第一次使用前，依該品牌仿單做流量檢查（部分品牌只有新筆第一次要做，部分每次注射前都要做）。',
+      '酒精棉擦拭筆端，裝上新針頭，拔除外蓋與內蓋。',
+      '轉到處方劑量；確認劑量視窗。',
+      '注射部位：腹部、大腿前側或上臂後側，每次輪替。',
+      '垂直刺入，按住按鈕直到劑量歸零，依仿單停留數秒後再拔針。',
+      '取下針頭丟入硬質容器，蓋回筆蓋。',
+    ],
+    mistakes: [
+      '把每週一次的藥當成每天打，或每週注射日期不固定。',
+      '漏打後自行補打兩次；各品牌漏打規則不同，應依仿單或詢問藥師。',
+      '剛開始或調高劑量時噁心嘔吐，就自行停藥而沒有回報。',
+      '重複使用針頭、帶著針頭保存筆。',
+      '多劑量筆用完預定次數後，還想轉出剩餘藥量繼續使用。',
+    ],
+    storage: [
+      '未開封：冷藏 2–8°C，不可冷凍；結凍過不可使用。',
+      '開封後：依各品牌仿單室溫或冷藏保存與可使用天數，在筆上寫開封日。',
+      '避免陽光直射與高溫；外出時隨身攜帶、不託運。',
+    ],
+    disposal: [
+      '用過的針頭放入有蓋硬質容器，裝約 8 分滿後封好，帶回醫療院所或有回收服務的藥局。',
+    ],
+    redFlags: commonRedFlags,
+    teachBack: [
+      '說得出自己的藥是每日還是每週一次；每週者說得出固定星期幾。',
+      '知道新筆要不要做流量檢查、怎麼做。',
+      '每次換新針頭。',
+      '按到底並停留到仿單建議的時間。',
+      '知道噁心時少量多餐、吃到不餓就停。',
+      '說得出需要立即就醫的腹痛症狀。',
+    ],
+  },
+  handout: {
+    en: {
+      translation: 'ai',
+      title: 'GLP-1 injection pen (multi-dose pen): how to use',
+      steps: [
+        'Wash your hands. Check the medicine name and whether it is injected every day or once a week.',
+        'Before using a new pen for the first time, do a test flow as your pharmacist showed you.',
+        'Attach a new needle and remove both needle caps.',
+        'Dial the dose your doctor prescribed.',
+        'Inject into the belly, thigh or upper arm. Change the spot each time.',
+        'Insert the needle straight in, press the button all the way down, and hold for the number of seconds your pharmacist told you before pulling it out.',
+        'Unscrew the needle, throw it into a hard plastic bottle, and put the pen cap back on.',
+      ],
+      tips: [
+        'If you inject once a week, use the same day every week. Mark it on a calendar.',
+        missedT.en,
+        'You may feel sick at first: eat smaller meals slowly, stop when you are no longer hungry, and avoid fried food.',
+        'Keep unopened pens in the fridge (not the freezer). Store opened pens as the leaflet says.',
+      ],
+      whenToAsk: askT.en,
+    },
+    vi: {
+      translation: 'ai',
+      title: 'Bút tiêm GLP-1 (bút nhiều liều): cách tiêm',
+      steps: [
+        'Rửa tay. Kiểm tra tên thuốc và xem thuốc tiêm mỗi ngày hay mỗi tuần một lần.',
+        'Trước khi dùng bút mới lần đầu, hãy thử cho thuốc ra theo cách dược sĩ đã hướng dẫn.',
+        'Gắn kim mới, tháo cả hai nắp kim.',
+        'Vặn đúng liều bác sĩ đã kê.',
+        'Tiêm vào bụng, đùi hoặc cánh tay trên. Mỗi lần đổi chỗ tiêm.',
+        'Đâm kim thẳng vào da, ấn hết nút, giữ yên đúng số giây dược sĩ dặn rồi mới rút kim ra.',
+        'Vặn kim ra, bỏ vào chai nhựa cứng, đậy nắp bút lại.',
+      ],
+      tips: [
+        'Nếu tiêm mỗi tuần một lần, hãy tiêm vào cùng một ngày mỗi tuần và đánh dấu trên lịch.',
+        missedT.vi,
+        'Lúc đầu có thể buồn nôn: ăn ít, ăn chậm, ngừng ăn khi hết đói, hạn chế đồ chiên rán.',
+        'Bút chưa mở để trong tủ lạnh (không để ngăn đá). Bút đã mở bảo quản theo tờ hướng dẫn.',
+      ],
+      whenToAsk: askT.vi,
+    },
+    id: {
+      translation: 'ai',
+      title: 'Pena suntik GLP-1 (pena multi-dosis): cara menyuntik',
+      steps: [
+        'Cuci tangan. Periksa nama obat dan apakah disuntik setiap hari atau seminggu sekali.',
+        'Sebelum memakai pena baru untuk pertama kali, lakukan uji keluarnya obat sesuai yang diajarkan apoteker.',
+        'Pasang jarum baru dan lepaskan kedua tutup jarum.',
+        'Putar dosis sesuai resep dokter.',
+        'Suntikkan di perut, paha, atau lengan atas. Ganti lokasi setiap kali menyuntik.',
+        'Tusukkan jarum tegak lurus, tekan tombol sampai habis, tahan sesuai jumlah detik yang dikatakan apoteker, lalu cabut jarum.',
+        'Putar lepas jarum, buang ke botol plastik keras, dan pasang kembali tutup pena.',
+      ],
+      tips: [
+        'Jika disuntik seminggu sekali, lakukan pada hari yang sama setiap minggu dan tandai di kalender.',
+        missedT.id,
+        'Awalnya mungkin mual: makan sedikit-sedikit dan pelan, berhenti saat sudah tidak lapar, kurangi gorengan.',
+        'Pena yang belum dibuka disimpan di kulkas (bukan freezer). Pena yang sudah dibuka disimpan sesuai brosur.',
+      ],
+      whenToAsk: askT.id,
+    },
+    th: {
+      translation: 'ai',
+      title: 'ปากกาฉีดยากลุ่ม GLP-1 (ปากกาหลายครั้ง): วิธีฉีด',
+      steps: [
+        'ล้างมือ ตรวจชื่อยา และดูว่าต้องฉีดทุกวันหรือสัปดาห์ละครั้ง',
+        'ก่อนใช้ปากกาด้ามใหม่ครั้งแรก ให้ทดสอบการไหลของยาตามที่เภสัชกรสอน',
+        'ใส่เข็มใหม่ ถอดฝาครอบเข็มออกทั้งสองชั้น',
+        'หมุนขนาดยาตามที่แพทย์สั่ง',
+        'ฉีดที่หน้าท้อง ต้นขา หรือต้นแขน เปลี่ยนตำแหน่งทุกครั้ง',
+        'แทงเข็มตั้งฉาก กดปุ่มจนสุด ค้างไว้ตามจำนวนวินาทีที่เภสัชกรบอก แล้วจึงดึงเข็มออก',
+        'หมุนถอดเข็ม ทิ้งลงในขวดพลาสติกแข็ง แล้วปิดฝาปากกา',
+      ],
+      tips: [
+        'ถ้าฉีดสัปดาห์ละครั้ง ให้ฉีดวันเดียวกันทุกสัปดาห์ และทำเครื่องหมายในปฏิทิน',
+        missedT.th,
+        'ช่วงแรกอาจคลื่นไส้: กินทีละน้อย กินช้า ๆ หยุดเมื่อหายหิว และลดของทอด',
+        'ปากกาที่ยังไม่เปิด เก็บในตู้เย็น (ห้ามแช่แข็ง) ปากกาที่เปิดแล้ว เก็บตามเอกสารกำกับยา',
+      ],
+      whenToAsk: askT.th,
+    },
+    tl: {
+      translation: 'ai',
+      title: 'GLP-1 injection pen (multi-dose pen): paano gamitin',
+      steps: [
+        'Maghugas ng kamay. Tingnan ang pangalan ng gamot at kung araw-araw o isang beses kada linggo ito ini-inject.',
+        'Bago gamitin ang bagong pen sa unang pagkakataon, subukan munang palabasin ang gamot ayon sa itinuro ng parmasyutiko.',
+        'Ikabit ang bagong karayom at tanggalin ang dalawang takip nito.',
+        'I-dial ang dosis na inireseta ng doktor.',
+        'Mag-inject sa tiyan, hita, o itaas na braso. Magpalit ng puwesto bawat injection.',
+        'Itusok nang diretso ang karayom, pindutin nang buo ang button, at hawakan nang ilang segundo ayon sa sinabi ng parmasyutiko bago hugutin.',
+        'Ikutin para tanggalin ang karayom, itapon sa matigas na plastik na bote, at ibalik ang takip ng pen.',
+      ],
+      tips: [
+        'Kung isang beses kada linggo, mag-inject sa parehong araw bawat linggo at markahan sa kalendaryo.',
+        missedT.tl,
+        'Sa simula maaaring maduwal: kumain nang kaunti at dahan-dahan, huminto kapag hindi na gutom, at iwasan ang pritong pagkain.',
+        'Ilagay sa refrigerator ang hindi pa nabubuksang pen (huwag sa freezer). Itabi ang nabuksang pen ayon sa leaflet.',
+      ],
+      whenToAsk: askT.tl,
+    },
+    zh: {
+      title: '腸泌素注射筆（多劑量筆），這樣打',
+      steps: [
+        '洗手，確認藥名，以及是「每天打」還是「每週打一次」。',
+        '新的一支筆第一次用之前，照藥師教的方法先試一次出藥。',
+        '裝上新針頭，拿掉兩個針蓋。',
+        '轉到醫師開的劑量。',
+        '打在肚子、大腿或上臂，每次換位置。',
+        '針垂直插入，按鈕壓到底，照藥師說的秒數停一下再拔出來。',
+        '針頭轉下來，丟進硬的塑膠瓶，蓋回筆蓋。',
+      ],
+      tips: [
+        '每週打一次的人，固定每週同一天打，可以在月曆上做記號。',
+        '忘記打的時候，不要自己多打一次補回來，先問藥師。',
+        '剛開始可能會噁心：吃少一點、慢慢吃，吃到不餓就停，少吃油炸食物。',
+        '沒開的藥放冰箱，不要放冷凍庫；開過的照說明書保存。',
+      ],
+      whenToAsk: [
+        '肚子劇烈疼痛、痛到背後，或一直吐',
+        '拉肚子或吐到喝不下水',
+        '頭暈、發抖、冒冷汗（可能是低血糖）',
+        '準備懷孕、要開刀或做胃鏡',
+      ],
+    },
+  },
+  brands: [
+    { brand: '胰妥善注射液 Victoza', ingredient: 'liraglutide', device: '每日｜多劑量注射筆', licenseNo: '衛署菌疫輸字第000914號' },
+    { brand: '善纖達注射液 Saxenda', ingredient: 'liraglutide', device: '每日｜多劑量注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001140號' },
+    { brand: '胰妥讚注射劑 Ozempic', ingredient: 'semaglutide', device: '每週｜多劑量注射筆', licenseNo: '衛部菌疫輸字第001107號' },
+    { brand: '胰妥讚注射劑 0.68 毫克/毫升 Ozempic', ingredient: 'semaglutide', device: '每週｜多劑量注射筆', licenseNo: '衛部菌疫輸字第001334號' },
+    { brand: '週纖達諾特筆 Wegovy FlexTouch', ingredient: 'semaglutide', device: '每週｜多劑量注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001225號' },
+    { brand: '週纖達諾特筆 0.5 毫克 Wegovy FlexTouch', ingredient: 'semaglutide', device: '每週｜多劑量注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001226號' },
+    { brand: '週纖達諾特筆 1 毫克 Wegovy FlexTouch', ingredient: 'semaglutide', device: '每週｜多劑量注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001227號' },
+    { brand: '週纖達諾特筆 1.7 毫克 Wegovy FlexTouch', ingredient: 'semaglutide', device: '每週｜多劑量注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001228號' },
+    { brand: '週纖達諾特筆 2.4 毫克 Wegovy FlexTouch', ingredient: 'semaglutide', device: '每週｜多劑量注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001224號' },
+    { brand: '猛健樂筆 2.5 毫克/0.6 毫升 Mounjaro KwikPen', ingredient: 'tirzepatide', device: '每週｜多劑量注射筆', licenseNo: '衛部藥輸字第028800號' },
+    { brand: '猛健樂筆 5 毫克/0.6 毫升 Mounjaro KwikPen', ingredient: 'tirzepatide', device: '每週｜多劑量注射筆', licenseNo: '衛部藥輸字第028801號' },
+    { brand: '猛健樂筆 7.5 毫克/0.6 毫升 Mounjaro KwikPen', ingredient: 'tirzepatide', device: '每週｜多劑量注射筆', licenseNo: '衛部藥輸字第028802號' },
+    { brand: '猛健樂筆 10 毫克/0.6 毫升 Mounjaro KwikPen', ingredient: 'tirzepatide', device: '每週｜多劑量注射筆', licenseNo: '衛部藥輸字第028803號' },
+    { brand: '猛健樂筆 12.5 毫克/0.6 毫升 Mounjaro KwikPen', ingredient: 'tirzepatide', device: '每週｜多劑量注射筆', licenseNo: '衛部藥輸字第028804號' },
+    { brand: '猛健樂筆 15 毫克/0.6 毫升 Mounjaro KwikPen', ingredient: 'tirzepatide', device: '每週｜多劑量注射筆', licenseNo: '衛部藥輸字第028805號' },
+  ],
+  brandsCheckedAt: '2026-11-30',
+  sources: glp1Sources,
+};
+
+export const glp1SingleDosePen: DosageForm = {
+  slug: 'glp1-single-dose-pen',
+  image: '/dosage-forms/glp1-single-dose-pen.webp',
+  title: 'GLP-1 單次使用自動注射筆',
+  summary: '針頭內建、打一次就整支丟棄的每週一次腸泌素類注射筆。',
+  status: 'reviewed',
+  version: '2026-11-30',
+  pharmacist: {
+    steps: [
+      '洗手，核對品名與劑量；檢查藥液清澈、筆身無破損、未過期。',
+      '若從冰箱取出，依仿單決定是否先放室溫回溫。',
+      '選部位：腹部、大腿前側或上臂後側，每週輪替。',
+      '準備好要打時才拔掉底蓋（拔掉後不可再蓋回）。',
+      '筆身垂直、平貼皮膚，依仿單解鎖（部分品牌有解鎖環）。',
+      '按下或壓住啟動，依仿單持續壓住直到注射完成的信號（聲音或視窗變色）後再移開。',
+      '整支筆丟入硬質容器。',
+    ],
+    mistakes: [
+      '提早移開，藥沒有打完。',
+      '拔掉底蓋後擱置或再蓋回。',
+      '把每週一次當成每天打，或注射日期不固定。',
+      '漏打後自行補打；漏打規則依各品牌仿單。',
+      '誤以為筆還能再用第二次。',
+    ],
+    storage: [
+      '冷藏 2–8°C，不可冷凍；結凍過不可使用。',
+      '依各品牌仿單，可短暫室溫保存的天數不同，請在盒上寫取出冷藏的日期。',
+      '避免陽光直射與高溫；外出時隨身攜帶、不託運。',
+    ],
+    disposal: [
+      '用過的整支筆放入有蓋硬質容器，帶回醫療院所或有回收服務的藥局。',
+    ],
+    redFlags: commonRedFlags,
+    teachBack: [
+      '說得出固定每週星期幾注射。',
+      '知道拔掉底蓋就要馬上打。',
+      '示範垂直平貼皮膚、壓住直到完成信號。',
+      '知道用完整支丟棄。',
+      '說得出需要立即就醫的腹痛症狀。',
+    ],
+  },
+  handout: {
+    en: {
+      translation: 'ai',
+      title: 'GLP-1 auto-injector pen (single use): how to use',
+      steps: [
+        'Wash your hands. Check the medicine name and dose, and that the liquid is clear.',
+        'Choose where to inject: belly, thigh or upper arm. Change the spot every week.',
+        'Remove the base cap only when you are ready. Once it is off, inject right away. Do not put it back on.',
+        'Hold the pen straight and flat against your skin, and unlock it as your pharmacist showed you.',
+        'Press the button and keep pressing. Remove the pen only after you hear the sound or see the window change color, so you know the injection is finished.',
+        'Throw the whole pen into a hard plastic bottle.',
+      ],
+      tips: [
+        'Inject on the same day every week. Mark it on a calendar.',
+        missedT.en,
+        'Each pen can be used only once.',
+        'You may feel sick at first: eat smaller meals slowly and stop when you are no longer hungry.',
+      ],
+      whenToAsk: askT.en,
+    },
+    vi: {
+      translation: 'ai',
+      title: 'Bút tiêm GLP-1 tự động (dùng một lần): cách tiêm',
+      steps: [
+        'Rửa tay. Kiểm tra tên thuốc, liều và xem thuốc có trong suốt không.',
+        'Chọn chỗ tiêm: bụng, đùi hoặc cánh tay trên. Mỗi tuần đổi chỗ.',
+        'Chỉ tháo nắp đáy khi đã sẵn sàng. Tháo ra rồi thì tiêm ngay, không đậy lại.',
+        'Đặt bút thẳng, áp sát lên da, mở khóa theo cách dược sĩ đã hướng dẫn.',
+        'Ấn nút và tiếp tục giữ. Chỉ nhấc bút ra khi nghe tiếng hoặc thấy cửa sổ đổi màu, chắc chắn đã tiêm xong.',
+        'Bỏ cả cây bút vào chai nhựa cứng.',
+      ],
+      tips: [
+        'Tiêm vào cùng một ngày mỗi tuần và đánh dấu trên lịch.',
+        missedT.vi,
+        'Mỗi bút chỉ dùng một lần.',
+        'Lúc đầu có thể buồn nôn: ăn ít, ăn chậm, ngừng ăn khi hết đói.',
+      ],
+      whenToAsk: askT.vi,
+    },
+    id: {
+      translation: 'ai',
+      title: 'Pena suntik otomatis GLP-1 (sekali pakai): cara menyuntik',
+      steps: [
+        'Cuci tangan. Periksa nama obat dan dosis, dan pastikan cairannya bening.',
+        'Pilih tempat suntik: perut, paha, atau lengan atas. Ganti lokasi setiap minggu.',
+        'Lepaskan tutup bawah hanya saat sudah siap. Setelah dilepas, langsung suntik dan jangan dipasang lagi.',
+        'Pegang pena tegak dan tempelkan rata di kulit, lalu buka kuncinya sesuai yang diajarkan apoteker.',
+        'Tekan tombol dan terus tahan. Angkat pena hanya setelah terdengar bunyi atau jendela berubah warna, sampai yakin suntikan selesai.',
+        'Buang seluruh pena ke botol plastik keras.',
+      ],
+      tips: [
+        'Suntik pada hari yang sama setiap minggu dan tandai di kalender.',
+        missedT.id,
+        'Setiap pena hanya bisa dipakai satu kali.',
+        'Awalnya mungkin mual: makan sedikit-sedikit dan pelan, berhenti saat sudah tidak lapar.',
+      ],
+      whenToAsk: askT.id,
+    },
+    th: {
+      translation: 'ai',
+      title: 'ปากกาฉีดยาอัตโนมัติกลุ่ม GLP-1 (ใช้ครั้งเดียว): วิธีฉีด',
+      steps: [
+        'ล้างมือ ตรวจชื่อยาและขนาดยา ดูว่ายาใส',
+        'เลือกตำแหน่งฉีด: หน้าท้อง ต้นขา หรือต้นแขน เปลี่ยนตำแหน่งทุกสัปดาห์',
+        'ถอดฝาด้านล่างเมื่อพร้อมเท่านั้น ถอดแล้วต้องฉีดทันที ห้ามปิดกลับ',
+        'ตั้งปากกาตรงและแนบกับผิว ปลดล็อกตามที่เภสัชกรสอน',
+        'กดปุ่มแล้วกดค้างไว้ ยกปากกาออกเมื่อได้ยินเสียงหรือเห็นช่องหน้าต่างเปลี่ยนสี และแน่ใจว่าฉีดเสร็จแล้ว',
+        'ทิ้งปากกาทั้งด้ามลงในขวดพลาสติกแข็ง',
+      ],
+      tips: [
+        'ฉีดวันเดียวกันทุกสัปดาห์ และทำเครื่องหมายในปฏิทิน',
+        missedT.th,
+        'ปากกาแต่ละด้ามใช้ได้ครั้งเดียว',
+        'ช่วงแรกอาจคลื่นไส้: กินทีละน้อย กินช้า ๆ หยุดเมื่อหายหิว',
+      ],
+      whenToAsk: askT.th,
+    },
+    tl: {
+      translation: 'ai',
+      title: 'GLP-1 auto-injector pen (isang gamit lang): paano gamitin',
+      steps: [
+        'Maghugas ng kamay. Tingnan ang pangalan ng gamot at dosis, at tiyaking malinaw ang likido.',
+        'Pumili kung saan mag-iinject: tiyan, hita, o itaas na braso. Magpalit ng puwesto bawat linggo.',
+        'Tanggalin lang ang takip sa ilalim kapag handa na. Kapag natanggal, mag-inject agad at huwag nang ibalik.',
+        'Hawakan ang pen nang diretso at idikit nang pantay sa balat, at i-unlock ayon sa itinuro ng parmasyutiko.',
+        'Pindutin ang button at patuloy na diinan. Alisin lang ang pen kapag may narinig na tunog o nagbago ang kulay ng window, para siguradong tapos na.',
+        'Itapon ang buong pen sa matigas na plastik na bote.',
+      ],
+      tips: [
+        'Mag-inject sa parehong araw bawat linggo at markahan sa kalendaryo.',
+        missedT.tl,
+        'Isang beses lang magagamit ang bawat pen.',
+        'Sa simula maaaring maduwal: kumain nang kaunti at dahan-dahan, huminto kapag hindi na gutom.',
+      ],
+      whenToAsk: askT.tl,
+    },
+    zh: {
+      title: '腸泌素自動注射筆（打一次就丟），這樣打',
+      steps: [
+        '洗手，確認藥名和劑量，看藥水是透明的。',
+        '選好要打的地方：肚子、大腿或上臂，每週換位置。',
+        '準備好再拔掉底蓋，拔了就要打，不能再蓋回去。',
+        '筆垂直、平貼在皮膚上，照藥師教的方法解鎖。',
+        '按下按鈕後繼續壓住，等到聽見聲音或看到視窗變色、確定打完了才拿開。',
+        '整支筆丟進硬的塑膠瓶。',
+      ],
+      tips: [
+        '每週固定同一天打，可以在月曆上做記號。',
+        '忘記打的時候，不要自己多打一次補回來，先問藥師。',
+        '每支筆只能用一次。',
+        '剛開始可能會噁心：吃少一點、慢慢吃，吃到不餓就停。',
+      ],
+      whenToAsk: [
+        '肚子劇烈疼痛、痛到背後，或一直吐',
+        '拉肚子或吐到喝不下水',
+        '頭暈、發抖、冒冷汗（可能是低血糖）',
+        '準備懷孕、要開刀或做胃鏡',
+      ],
+    },
+  },
+  brands: [
+    { brand: '易週糖注射劑 0.75 毫克/0.5 毫升 Trulicity', ingredient: 'dulaglutide', device: '每週｜單次使用自動注射筆', licenseNo: '衛部菌疫輸字第000979號' },
+    { brand: '易週糖注射劑 1.5 毫克/0.5 毫升 Trulicity', ingredient: 'dulaglutide', device: '每週｜單次使用自動注射筆', licenseNo: '衛部菌疫輸字第000978號' },
+    { brand: '易週糖注射劑 3 毫克/0.5 毫升 Trulicity', ingredient: 'dulaglutide', device: '每週｜單次使用自動注射筆', licenseNo: '衛部菌疫輸字第001199號' },
+    { brand: '易週糖注射劑 4.5 毫克/0.5 毫升 Trulicity', ingredient: 'dulaglutide', device: '每週｜單次使用自動注射筆', licenseNo: '衛部菌疫輸字第001200號' },
+    { brand: '週纖達單劑量預充填注射筆 0.25 毫克 Wegovy', ingredient: 'semaglutide', device: '每週｜單劑量預充填注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001219號' },
+    { brand: '週纖達單劑量預充填注射筆 0.5 毫克 Wegovy', ingredient: 'semaglutide', device: '每週｜單劑量預充填注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001220號' },
+    { brand: '週纖達單劑量預充填注射筆 1 毫克 Wegovy', ingredient: 'semaglutide', device: '每週｜單劑量預充填注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001221號' },
+    { brand: '週纖達單劑量預充填注射筆 1.7 毫克 Wegovy', ingredient: 'semaglutide', device: '每週｜單劑量預充填注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001223號' },
+    { brand: '週纖達單劑量預充填注射筆 2.4 毫克 Wegovy', ingredient: 'semaglutide', device: '每週｜單劑量預充填注射筆（體重管理）', licenseNo: '衛部菌疫輸字第001222號' },
+  ],
+  brandsCheckedAt: '2026-11-30',
+  sources: glp1Sources,
+};

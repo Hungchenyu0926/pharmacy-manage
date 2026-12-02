@@ -1,0 +1,2663 @@
+{
+ "checkedAt": "2026-12-01",
+ "brands": [
+  {
+   "brand": "安舒敏眼藥水 Anzomin Eye Drops",
+   "ingredient": "20% chlorhexidine gluconate solution＋tetrahydrozoline hcl＋antazoline phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048471號"
+  },
+  {
+   "brand": "獅之施美露眼藥水 \"Smile A\" Eye-Drops.",
+   "ingredient": "allantoin＋naphazoline hcl＋aspartate potassium l- (eq to potassium l-aspartate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第020997號"
+  },
+  {
+   "brand": "e視界－５０點眼液 BALLADE E 50",
+   "ingredient": "aminocaproic acid epsilon-＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋tocopherol acetate alpha d-＋chlorpheniramine maleate＋neostigmine methylsulfate＋naphazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023384號"
+  },
+  {
+   "brand": "補又晶眼藥水 BUYOKIN PURE GOLD EYE LOTION",
+   "ingredient": "aminocaproic acid epsilon-＋potassium l-aspartate＋dipotassium glycyrrhizinate＋neostigmine methylsulfate＋pyridoxine hydrochloride＋chlorpheniramine maleate＋taurine (eq to 2-aminoethane sulfonic acid)＋cyanocobalamin",
+   "device": "眼用液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028848號"
+  },
+  {
+   "brand": "“聯邦”敏克安眼藥水 Ankemin Eye Drops“Union”",
+   "ingredient": "antazoline hcl＋tetrahydrozoline hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049991號"
+  },
+  {
+   "brand": "樂敦維他眼藥水 V. ROHTO ORIGINAL OPHTHALMIC PREPARATION",
+   "ingredient": "aspartate potassium l- (eq to potassium l-aspartate)＋pyridoxine hcl＋allantoin＋naphazoline hcl＋chlorpheniramine maleate＋neostigmine methylsulfate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023466號"
+  },
+  {
+   "brand": "獅美露保視捷眼藥水 SMILE 40EX EYE DROPS",
+   "ingredient": "aspartate potassium magnesium l- ( eq to magnesium potassium l-aspartate)＋d-alpha-tocopherol acetate＋pyridoxine hydrochloride＋chlorpheniramine maleate＋retinol palmitate＋neostigmine methylsulfate＋tetrahydrozoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025644號"
+  },
+  {
+   "brand": "\"派頓\"好明亮眼藥水 All-in-one eye drop \"Patron\"",
+   "ingredient": "aspartate potassium magnesium l- ( eq to magnesium potassium l-aspartate)＋taurine (eq to 2-aminoethane sulfonic acid)＋neostigmine methylsulfate＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋dl-chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第055971號"
+  },
+  {
+   "brand": "\"五福\" 硫酸阿托品點眼液 0.125% \"WU-FU\" ATROPINE SULPHATE EYE DROPS 0.125%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第046564號"
+  },
+  {
+   "brand": "\"五福\" 硫酸阿托品點眼液 0.25% \"WU-FU\" ATROPINE SULPHATE EYE DROPS 0.25%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第046565號"
+  },
+  {
+   "brand": "\"五福\"樂托品點眼液單支裝0.05% \"Wu Fu\"Latropine Eye Drops 0.05% SDU",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061580號"
+  },
+  {
+   "brand": "\"五福\"硫酸阿托品點眼液0.5% ATROPINE SULPHATE OPHTHALMIC SOLUTION 0.5% \"WU FU\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第032058號"
+  },
+  {
+   "brand": "\"應元\" 安妥眼藥水 0.3% ANTOL EYE DROPS 0.3%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045721號"
+  },
+  {
+   "brand": "\"應元\" 安妥眼藥水0.125% Antol Eye Drops 0.125% \"Y.Y.\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第048268號"
+  },
+  {
+   "brand": "\"應元\"安妥眼藥水1% Antol eye drops 1% \"Y.Y.\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第058327號"
+  },
+  {
+   "brand": "\"杏輝\" 阿托品眼藥水 0.125% ATROPINE EYE DROPS 0.125% \"SINPHAR\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第047473號"
+  },
+  {
+   "brand": "\"杏輝\" 阿托品眼藥水0.3% ATROPINE EYE DROPS 0.3% \"SINPHAR\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046257號"
+  },
+  {
+   "brand": "\"杏輝\"阿托明眼藥水0.01% Atropine Eye Drops 0.01% \"Sinphar\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061537號"
+  },
+  {
+   "brand": "\"麥迪森\" 雅托平眼藥水0.3% Tropine Eye Drops 0.3% \"MEDICINE\" (Atropine sulfate)",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048251號"
+  },
+  {
+   "brand": "“派頓”目欣眼藥水 0.125% Apine Ophthalmic Solution 0.125%“Patron”",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第048812號"
+  },
+  {
+   "brand": "“麥迪森”亞妥明眼藥水 0.025% “AIM” Atropine Eye Drops 0.025%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061879號"
+  },
+  {
+   "brand": "“麥迪森”亞妥明眼藥水0.05% “AIM”Atropine Eye Drops 0.05%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061962號"
+  },
+  {
+   "brand": "〝麥迪森〞亞妥明眼藥水 0.125% Atropine Eye Drops 0.125% 〝MEDICINE〞(Atropine Sulfate)",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第049620號"
+  },
+  {
+   "brand": "〝麥迪森〞雅托平眼藥水 0.125% Tropine Eye Drops 0.125% 〝MEDICINE〞(Atropine Sulfate)",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第052569號"
+  },
+  {
+   "brand": "五福阿托品點眼液２％ ATROPINE SULPHATE OPHTHALMIC SOLUTION 2% \"WU-FU\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第032071號"
+  },
+  {
+   "brand": "善瞳眼藥水0.125% Santone Ophthalmic Solution 0.125%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057970號"
+  },
+  {
+   "brand": "善瞳眼藥水0.3% Santone Ophthalmic Solution 0.3%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058059號"
+  },
+  {
+   "brand": "善瞳眼藥水0.5% Santone Ophthalmic Solution 0.5%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第058058號"
+  },
+  {
+   "brand": "善瞳眼藥水1% Santone Ophthalmic Solution 1%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第058057號"
+  },
+  {
+   "brand": "愛視穩點眼液 0.125% Eyeswii Eye Drops 0.125%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第049030號"
+  },
+  {
+   "brand": "硫酸阿托品點眼液１％ ATROPINE SULPHATE OPHTHALMIC SOLUTION 1% \"WU FU\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第032050號"
+  },
+  {
+   "brand": "舒視平點眼液 0.125% Kintropine Eye Drops 0.125%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第049016號"
+  },
+  {
+   "brand": "舒視平點眼液 0.25% Kintropine Eye Drops 0.25%",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第049186號"
+  },
+  {
+   "brand": "適妥品點眼液（硫酸阿托品） ATROPINE EYE DROPS (ATROPINE SULFATE)\"OASIS\"",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第018848號"
+  },
+  {
+   "brand": "雅托平眼藥水0.5% Tropine Eye Drops 0.5% (Atropine sulfate)",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第058331號"
+  },
+  {
+   "brand": "雅托平眼藥水1.0% Tropine Eye Drops 1.0% (Atropine sulfate)",
+   "ingredient": "atropine sulfate",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第058985號"
+  },
+  {
+   "brand": "\"信東\"硫酸阿托品眼藥水0.01% Atropine Sulfate Eye Drops 0.01% \"TBC\"",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061029號"
+  },
+  {
+   "brand": "\"應元\"安妥眼藥水0.01% Antol Eye Drops 0.01% \"Y.Y.\"",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060862號"
+  },
+  {
+   "brand": "\"應元\"安妥眼藥水0.05% Antol Eye Drops 0.05% \"Y.Y.\"",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061842號"
+  },
+  {
+   "brand": "\"派頓\"亞托平眼藥水0.01% Atropine Ophthalmic Solution 0.01% \"Patron\"",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061138號"
+  },
+  {
+   "brand": "\"派頓\"亞托平眼藥水0.05% Atropine Ophthalmic Solution 0.05% \"Patron\"",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061137號"
+  },
+  {
+   "brand": "\"豐田\"視又明眼藥水 Wellsight Eye Drops \"H.T.\"",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061187號"
+  },
+  {
+   "brand": "善瞳眼藥水0.01% Santone Ophthalmic Solution 0.01%",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061068號"
+  },
+  {
+   "brand": "善瞳眼藥水0.05% Santone Ophthalmic Solution 0.05%",
+   "ingredient": "atropine sulfate monohydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061901號"
+  },
+  {
+   "brand": "\"五福\"樂托品點眼液單支裝0.01% \"Wu Fu\" Latropine Eye Drops 0.01% SDU",
+   "ingredient": "atropine sulfate＋atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061118號"
+  },
+  {
+   "brand": "\"麥迪森\"亞妥明眼藥水0.01% \"AIM\"Atropine Eye Drops 0.01%",
+   "ingredient": "atropine sulfate＋atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059755號"
+  },
+  {
+   "brand": "\"五福\"樂托品點眼液0.01% \"Wu Fu\" Latropine Eye Drops 0.01%",
+   "ingredient": "atropine sulfate＋atropine sulfate＋atropine sulfate＋atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060272號"
+  },
+  {
+   "brand": "\"五福\" 樂托品點眼液0.05% \"Wu Fu\" Latropine Eye Drops 0.05%",
+   "ingredient": "atropine sulfate＋atropine sulfate＋atropine sulfate＋atropine sulfate＋atropine sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060882號"
+  },
+  {
+   "brand": "倍能視耐點眼液 BENOXINATE EYE DROPS \"OASIS\"",
+   "ingredient": "benoxinate hcl",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第018987號"
+  },
+  {
+   "brand": "\"派頓\"派滴兒點眼液 PATEAR EYE LOTIONS \"PATRON\"",
+   "ingredient": "benzalkonium chloride＋potassium chloride＋boric acid＋sodium phosphate monobasic (eq to monosodium phosphate)(eq to sodium dihydrogen phosphate)＋sodium borate decahydrate (borax)＋sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第022473號"
+  },
+  {
+   "brand": "博倫眼用懸液劑 0.6% Besivance (besifloxacin ophthalmic suspension, 0.6%)",
+   "ingredient": "besifloxacin hydrochloride",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025438號"
+  },
+  {
+   "brand": "\"人人\"美佳健眼藥水 BETAGEN OPHTHALMIC SOULTION \"GCPC\"",
+   "ingredient": "betamethasone (sodium phosphate)＋gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第037214號"
+  },
+  {
+   "brand": "\"派頓\"健得隆眼藥水 GENDERON OPHTHALMIC SOLUTION \"PATRON\"",
+   "ingredient": "betamethasone (sodium phosphate)＋gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第034643號"
+  },
+  {
+   "brand": "\"麥迪森\"富適點眼液１毫克/毫升 FUSONE EYE DROPS 1MG/ML \"MEDICINE\" (BETAMETHASONE)",
+   "ingredient": "betamethasone disodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第036654號"
+  },
+  {
+   "brand": "賜眼康點眼液〝溫士頓〞 SENCORT OPHTHALMIC SOLUTION \"WINSTON\"",
+   "ingredient": "betamethasone disodium phosphate＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043619號"
+  },
+  {
+   "brand": "\"麥迪森\"倍特明眼藥水0.1% Betame eye drops 0.1% \"MEDICINE\" (Betamethasone sodium phosphate)",
+   "ingredient": "betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057832號"
+  },
+  {
+   "brand": "倍舒炎滴眼液 Besoen Eye Drops",
+   "ingredient": "betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061094號"
+  },
+  {
+   "brand": "必明舒眼藥水0.1% Bemesone Ophthalmic Solution 0.1%",
+   "ingredient": "betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059681號"
+  },
+  {
+   "brand": "亮眼眼藥水 LAN-YEN EYE DROPS \"YY\"",
+   "ingredient": "betamethasone sodium phosphate＋gentamicin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第038980號"
+  },
+  {
+   "brand": "倍多隆新黴素點眼液 BETAMETHASONE C NEOMYCIN EYE SOLUTION \"C.S.P.\"",
+   "ingredient": "betamethasone sodium phosphate＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第015653號"
+  },
+  {
+   "brand": "欣目益福點眼液 SIMULIFU SOLUTION",
+   "ingredient": "betamethasone sodium phosphate＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第013426號"
+  },
+  {
+   "brand": "特倍眼舒眼藥水 TOBEYESON OPHTHALMIC SOLUTION",
+   "ingredient": "betamethasone sodium phosphate＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第032514號"
+  },
+  {
+   "brand": "\"人人\"益眼滴液 E E N EYE DROPS \"GCPC\"",
+   "ingredient": "betamethasone sodium phosphate＋neomycin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第023587號"
+  },
+  {
+   "brand": "明目坦點眼液0.01% Bimotan Ophthalmic Solution 0.01%",
+   "ingredient": "bimatoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059369號"
+  },
+  {
+   "brand": "明目坦點眼液0.03% Bimotan Ophthalmic Solution 0.03%",
+   "ingredient": "bimatoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059377號"
+  },
+  {
+   "brand": "露明目單支裝眼用液劑0.03% (愛爾蘭廠) LUMIGAN PF Eye Drops",
+   "ingredient": "bimatoprost",
+   "device": "眼用液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026260號"
+  },
+  {
+   "brand": "露明目點眼液劑0.01% LUMIGAN OPHTHALMIC SOLUTION 0.01%",
+   "ingredient": "bimatoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025294號"
+  },
+  {
+   "brand": "\"派頓\" 白治寧眼藥水0.2% BRIMO OPHTHALMIC SOLUTION 0.2% \"PATRON\"",
+   "ingredient": "brimonidine tartrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047314號"
+  },
+  {
+   "brand": "必目寧眼藥水0.15% Brimonin Ophthalmic Solution 0.15%",
+   "ingredient": "brimonidine tartrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061930號"
+  },
+  {
+   "brand": "必目寧眼藥水0.2% Brimonin Ophthalmic Solution 0.2%",
+   "ingredient": "brimonidine tartrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061457號"
+  },
+  {
+   "brand": "愛苜明點眼液0.2% Almonine Ophthalmic Solution 0.2% (Brimonidine)",
+   "ingredient": "brimonidine tartrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第056700號"
+  },
+  {
+   "brand": "艾弗目P無菌眼用液劑 0.15% ALPHAGAN P OPHTHALMIC SOLUTION 0.15%",
+   "ingredient": "brimonidine tartrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023695號"
+  },
+  {
+   "brand": "勝克壓10毫克/2毫克複方點眼液 SIMBRINZA* 10mg/ml + 2mg/ml eye drops, suspension",
+   "ingredient": "brimonidine tartrate＋brinzolamide",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026946號"
+  },
+  {
+   "brand": "康皕庚眼用液劑 COMBIGAN EYE DROPS",
+   "ingredient": "brimonidine tartrate＋timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024294號"
+  },
+  {
+   "brand": "必目寧複方眼藥水 Cobrimonin Ophthalmic Solution",
+   "ingredient": "brimonidine tartrate＋timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061475號"
+  },
+  {
+   "brand": "愛舒壓點眼懸液劑 AZOPT 10MG/ML EYE DROPS,SUSPENSION",
+   "ingredient": "brinzolamide",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022934號"
+  },
+  {
+   "brand": "複方愛舒壓懸浮液 Azarga Eye drops, suspension",
+   "ingredient": "brinzolamide＋timolol maleate",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025115號"
+  },
+  {
+   "brand": "愛爾康縮瞳液 MIOSTAT (INTRAOCULAR CARBACHOL SOLUTION 0.01%)",
+   "ingredient": "carbachol",
+   "device": "眼用液劑｜限醫師使用",
+   "licenseNo": "衛署藥輸字第012714號"
+  },
+  {
+   "brand": "優麗舒保濕型單支裝點眼液 Optive Fusion Lubricant Eye Drops (Unit Dose)",
+   "ingredient": "carboxymethylcellulose sodium (eq to sodium carboxymethylcellulose)＋glycerin (eq to glycerol)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026926號"
+  },
+  {
+   "brand": "\"麥迪森\" 凱特羅眼藥水1% Cartolol Eye drops 1%",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047980號"
+  },
+  {
+   "brand": "\"麥迪森\"凱特羅眼藥水2% Cartolol Eye Drops 2% \"MEDICINE\" (Carteolol HCl)",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057241號"
+  },
+  {
+   "brand": "“派頓”卡狄奧眼藥水 1.0% Catelol Ophthalmic Solution 1.0%“Patron”",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049419號"
+  },
+  {
+   "brand": "可利壓點眼液2% Carleo Eye Drops 2%",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第058021號"
+  },
+  {
+   "brand": "大塚美特朗持續性點眼液 2% Mikelan LA Ophthalmic Solution 2%",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024977號"
+  },
+  {
+   "brand": "欣克朗點眼液1% (鹽酸卡特洛) KARTEOL OPHTHALMIC SOLUTION 1% (CARTEOLOL HCL)",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045062號"
+  },
+  {
+   "brand": "欣克朗點眼液２％(鹽酸卡特洛) KARTEOL OPHTALMIC SOLUTION 2% (CARTEOLOL HCL)",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045101號"
+  },
+  {
+   "brand": "美特朗點眼液２％ ARTEOPTIC 2% OPHTHALMIC SOLUTION",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第015292號"
+  },
+  {
+   "brand": "適眼眼藥水1% CATOL EYE DROPS 1%",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046930號"
+  },
+  {
+   "brand": "適眼眼藥水2% CATOL EYE DROPS 2%",
+   "ingredient": "carteolol hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046931號"
+  },
+  {
+   "brand": "\"健喬\" 氯絲菌素眼藥水０．２５％ CHLORAMPHENICOL OPHTHALMIC SOLUTION 0.25% \"SYNMOSA\"",
+   "ingredient": "chloramphenicol",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第032282號"
+  },
+  {
+   "brand": "\"應元\" 視益眼藥水 0.25% SHOWEN EYE DROPS 0.25% \"Y.Y.\"",
+   "ingredient": "chloramphenicol",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045307號"
+  },
+  {
+   "brand": "”杏輝”氯黴素眼藥水 ０．２５％ CHLORAMPHENICOL 0.25% EYE DROPS \"SINPHAR\"",
+   "ingredient": "chloramphenicol",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第044483號"
+  },
+  {
+   "brand": "氯黴素點眼液 CHLORAMPHENICOL EYE DROPS \"OASIS\"",
+   "ingredient": "chloramphenicol",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第021191號"
+  },
+  {
+   "brand": "\"派頓\" 克滴康 眼藥水 CHLORODECA OPHTHALMIC SOLUTION \"PATRON\"",
+   "ingredient": "chloramphenicol＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第044264號"
+  },
+  {
+   "brand": "新鮮視點眼液 FRESH-EYE OA EYE LOTION",
+   "ingredient": "chlorpheniramine maleate＋aminoethylsulfonic acid＋neostigmine methylsulfate＋cyanocobalamin (vit b12)＋pyridoxine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023214號"
+  },
+  {
+   "brand": "\"中美\" 可愛Ｂ１２眼藥水 LOVELY-B12 EYE LOTION \"C.M.\"",
+   "ingredient": "chlorpheniramine maleate＋cyanocobalamin (vit b12)＋panthenol＋pyridoxine hcl＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第016100號"
+  },
+  {
+   "brand": "\"陽生\"涼爽B12眼藥水 LEASON B12 ophthalmic solution \"YS\"",
+   "ingredient": "chlorpheniramine maleate＋panthenol＋cyanocobalamin (vit b12)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋pyridoxine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060460號"
+  },
+  {
+   "brand": "詩披雅眼藥水 Spear Eye Drop Cool",
+   "ingredient": "chlorpheniramine maleate＋taurine (eq to aminoethyl sulfonic acid )＋neostigmine methylsulfate＋panthenol＋aminocaproic acid epsilon-＋naphazoline hydrochloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025666號"
+  },
+  {
+   "brand": "參天清涼眼藥水 Sante FX Neo",
+   "ingredient": "chlorpheniramine maleate＋taurine (eq to aminoethyl sulfonic acid )＋neostigmine methylsulfate＋tetrahydrozoline hcl＋aspartate potassium l- (eq to potassium l-aspartate)＋aminocaproic acid epsilon-",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025769號"
+  },
+  {
+   "brand": "樂敦勁極酷眼藥水 Rohto Zi Pro Ophthalmic Liquids and Solutions",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋allantoin＋zinc sulfate hydrate＋neostigmine methylsulfate＋pyridoxine hydrochloride＋chlorpheniramine maleate＋tetryzoline hydrochloride (eq to tetrahydrozoline hydrochloride)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028897號"
+  },
+  {
+   "brand": "參天玫瑰亮澤眼藥水 Sante Beauteye",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋chlorpheniramine maleate＋taurine (eq to aminoethyl sulfonic acid )＋cyanocobalamin (vit b12)＋tetrahydrozoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026908號"
+  },
+  {
+   "brand": "睛明露眼藥水 Neo-Chmi Eye lotion",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋cyanocobalamin (vit b12)＋taurine (eq to 2-aminoethane sulfonic acid)＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061570號"
+  },
+  {
+   "brand": "可得朗滴明爽眼藥水 CONDRON-DEMISON EYE DROP",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第022719號"
+  },
+  {
+   "brand": "樂敦養潤眼藥水 V.ROHTO EX OPHTHALMIC SOLUTION",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋dipotassium glycyrrhizinate＋panthenol＋tetrahydrozoline hcl＋chlorpheniramine maleate＋neostigmine methylsulfate＋pyridoxine hcl＋aspartate potassium l- (eq to potassium l-aspartate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023532號"
+  },
+  {
+   "brand": "\"杏輝\"欣吉視點眼液 NEW O-JUST EYE DROPS \"SINPHAR\"",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第039357號"
+  },
+  {
+   "brand": "\"西德有機\" 愛視力點眼液 EYESLLY EYE DROP \"SHITEH\"",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋chlorpheniramine maleate＋tocopherol acetate alpha dl-＋pyridoxine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第033301號"
+  },
+  {
+   "brand": "\"溫士頓\"溫美眼眼藥水 WINMEGEN OPHTHALMIC SOLUTION \"WINSTON\"",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋naphazoline hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第019904號"
+  },
+  {
+   "brand": "立明點眼液 Lemin Eye Drops",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋naphazoline hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第055989號"
+  },
+  {
+   "brand": "醫立明點眼液 Alina Teika Eye Lotion",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋pyridoxine hydrochloride＋cyanocobalamin (vit b12)＋taurine (eq to aminoethyl sulfonic acid )＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025023號"
+  },
+  {
+   "brand": "瑩光眼藥水 SHINE EYE DROPS",
+   "ingredient": "chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋zinc sulfate＋chlorpheniramine maleate＋vitamin a palmitate＋panthenol d- (eq to d-panthenol)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "內衛藥製字第012072號"
+  },
+  {
+   "brand": "宜可利1毫克/1毫升眼用乳劑 Ikervis 1mg/1mL eye drops, emulsion",
+   "ingredient": "ciclosporin",
+   "device": "點眼乳劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027223號"
+  },
+  {
+   "brand": "\"派頓\" 晰普瓏眼藥水 0.3% CIROXIN OPHTHALMIC SOLUTION 0.3% \"PATRON\"",
+   "ingredient": "ciprofloxacin hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045801號"
+  },
+  {
+   "brand": "“應元”西普信眼藥水 0.3% Cipcin Eye Drops 0.3%“Y.Y.”",
+   "ingredient": "ciprofloxacin hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045859號"
+  },
+  {
+   "brand": "倍可洛舒點眼懸液0.05% BYQLOVI Ophthalmic Suspension 0.05%",
+   "ingredient": "clobetasol propionate",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛部藥製字第062373號"
+  },
+  {
+   "brand": "\"應元\" 療敏眼藥水2% Laimin Eye Drops 2% \"Y.Y.\"",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047622號"
+  },
+  {
+   "brand": "\"杏輝\"眸朗明眼藥水 Cromomin Eye Drops \"Sinphar\"",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057329號"
+  },
+  {
+   "brand": "“派頓”克樂敏眼藥水 2% Comolyn Ophthalmic Solution 2%“Patron”",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049351號"
+  },
+  {
+   "brand": "“麥迪森”麥敏眼藥水 2% Cromo Eye Drops 2% (Cromolyn Sodium)“MEDICINE”",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048900號"
+  },
+  {
+   "brand": "信妥單劑量點眼液2% SINTAL SINGLE DOSE UNIT EYE DROPS 2%",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第039964號"
+  },
+  {
+   "brand": "唯敏準眼用液劑 VIVIDRIN EYE DROPS",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第020121號"
+  },
+  {
+   "brand": "悅力舒點眼液 ALLERGO-COMOD EYE DROPS",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023892號"
+  },
+  {
+   "brand": "樂舒敏點眼液 Rosumin Eye Drops",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047990號"
+  },
+  {
+   "brand": "舒敏眼藥水2% Sumin Ophthalmic Solution 2%",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059380號"
+  },
+  {
+   "brand": "\"應元\"舒視B12眼藥水0.02% Soothe B12 eye drops 0.02% \"Y.Y.\"",
+   "ingredient": "cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第058352號"
+  },
+  {
+   "brand": "\"麥迪森\" 眼爽朗眼藥水 Brightest Eye Drops 0.02% (VITAMIN B12) \"MEDICINE\"",
+   "ingredient": "cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第048460號"
+  },
+  {
+   "brand": "散克巴點眼液 SANCOBA OPHTHALMIC SOLUTION",
+   "ingredient": "cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第001973號"
+  },
+  {
+   "brand": "眼爽點眼液 YEN SAN EYE DROPS",
+   "ingredient": "cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第004977號"
+  },
+  {
+   "brand": "睛瑩B12眼藥水 Ginpol B12 Ophthalmic Solution",
+   "ingredient": "cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第057787號"
+  },
+  {
+   "brand": "美視樂點眼液 MEI-SHI-LAO EX EYE DROPS",
+   "ingredient": "cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060913號"
+  },
+  {
+   "brand": "派格（Ｒ）眼藥水 PARK (R) EYE DROPS",
+   "ingredient": "cyanocobalamin (vit b12)＋chlorpheniramine maleate＋panthenol d- (eq to d-panthenol)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋pyridoxine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第029128號"
+  },
+  {
+   "brand": "萬應明眼眼藥水 White Flower Eye Drops",
+   "ingredient": "cyanocobalamin (vit b12)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋dl-chlorpheniramine maleate＋dexpanthenol＋pyridoxine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第057954號"
+  },
+  {
+   "brand": "\"健喬\" 維生素 B12 眼藥水 0.02% VITAMIN B12 EYE DROPS 0.02% (CYANOCOBALAMIN) \"SYNMOSA\"",
+   "ingredient": "cyanocobalamine(1% spray dried)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第047053號"
+  },
+  {
+   "brand": "麗眼達眼用乳劑0.05% RESTASIS OPHTHALMIC EMULSION 0.05%",
+   "ingredient": "cyclosporin",
+   "device": "點眼乳劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024206號"
+  },
+  {
+   "brand": "樂敦舒視齡眼藥水 Rohto Gold 40 Ophthalmic Liquids and Solutions",
+   "ingredient": "d-alpha-tocopherol acetate＋pyridoxine hydrochloride＋neostigmine methylsulfate＋chlorpheniramine maleate＋taurine (eq to 2-aminoethane sulfonic acid)＋potassium l-aspartate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027502號"
+  },
+  {
+   "brand": "視寧點眼液 SERENE OPHTHALMIC SOLUTION",
+   "ingredient": "dexamethasone phosphate (21-beta)＋neomycin (fradiomycin)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043496號"
+  },
+  {
+   "brand": "\"應元\"明美眼藥水 MING MEI EYE DROPS \"Y.Y.\"",
+   "ingredient": "dexamethasone phosphate (21-beta)＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "內衛藥製字第016654號"
+  },
+  {
+   "brand": "\"中美\" 滴佳眼藥水 DECA EYE DROPS \"C.M.\"",
+   "ingredient": "dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第008586號"
+  },
+  {
+   "brand": "\"麥迪森\"得視隆眼藥水0.1% Desalone Eye Drops 0.1% \"MEDICINE\"",
+   "ingredient": "dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057904號"
+  },
+  {
+   "brand": "滴佳爽眼藥水（的剎美剎松） DECASON EYE DROPS \"OASIS\" (DEXAMETHASONE)",
+   "ingredient": "dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第017200號"
+  },
+  {
+   "brand": "\"杏輝\"滴朗眼液 DELONE EYE DROP \"SINPHAR\"",
+   "ingredient": "dexamethasone phosphate (sodium)＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第019915號"
+  },
+  {
+   "brand": "得夏新點眼液 DEXA-GENTAMICIN EYE DROPS",
+   "ingredient": "dexamethasone sodium phosphate＋gentamicin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第019906號"
+  },
+  {
+   "brand": "黛珂莎點眼液 Ducressa 1mg/ml +5mg/ml, eye drops, solution",
+   "ingredient": "dexamethasone sodium phosphate＋levofloxacin hemihydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028371號"
+  },
+  {
+   "brand": "可而爽明點眼液 COLSAMIN EYE DROPS",
+   "ingredient": "dexamethasone sodium phosphate＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第004166號"
+  },
+  {
+   "brand": "利視明眼藥水 LIXAMIN EYE DROPS",
+   "ingredient": "dexamethasone sodium phosphate＋neomycin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "內衛藥製字第012342號"
+  },
+  {
+   "brand": "目施妥點眼液 MAXITROL STERILE OPH SUSPENSION",
+   "ingredient": "dexamethasone＋neomycin (sulfate)＋polymyxin b sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016765號"
+  },
+  {
+   "brand": "\"愛爾康法國廠\"淚然人工淚液點眼液 TEARS NATURALE&reg; FREE EYE DROPS",
+   "ingredient": "dextran 70＋hypromellose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024167號"
+  },
+  {
+   "brand": "“愛爾康”淚然點眼液 TEARS NATURALE",
+   "ingredient": "dextran 70＋hypromellose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第017091號"
+  },
+  {
+   "brand": "\"溫士頓\" 莫痛炎眼藥水０．１％（二克氯吩鈉） VOLEN OPHTHALMIC SOLUTION 0.1% (DICLOFENAC SODIUM)\"WINSTON\"",
+   "ingredient": "diclofenac sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043124號"
+  },
+  {
+   "brand": "良元眼藥水０．１％〝應元〞 LANYUNG EYE DROPS 0.1% \"Y.Y.\"",
+   "ingredient": "diclofenac sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第044245號"
+  },
+  {
+   "brand": "\"應元\" 抑壓眼藥水0.1% Diprine Eye Drops 0.1% \"Y.Y.\"",
+   "ingredient": "dipivefrin hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048362號"
+  },
+  {
+   "brand": "睛晶點眼液 Glitter Eye",
+   "ingredient": "dipotassium glycyrrhizinate＋chlorpheniramine maleate＋naphazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060999號"
+  },
+  {
+   "brand": "參天藍盾眼藥水 Sante PC",
+   "ingredient": "dipotassium glycyrrhizinate＋pyridoxine hcl＋cyanocobalamin (vit b12)＋tetrahydrozoline hcl＋taurine (eq to aminoethyl sulfonic acid )＋neostigmine methylsulfate＋chlorpheniramine maleate＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026852號"
+  },
+  {
+   "brand": "滴舒適點眼液 Diquas Ophthalmic solution",
+   "ingredient": "diquafosol sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027852號"
+  },
+  {
+   "brand": "視安達琪眼藥水 SWAN TOUCH Ophthalmic solutions",
+   "ingredient": "dl-chlorpheniramine maleate＋aspartate potassium magnesium l- ( eq to magnesium potassium l-aspartate)＋neostigmine methylsulfate＋allantoin＋naphazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024505號"
+  },
+  {
+   "brand": "多舒明點眼液2% Dorzomide Ophthalmic Solution 2%",
+   "ingredient": "dorzolamide hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048554號"
+  },
+  {
+   "brand": "得舒適點眼液劑2% Dorzopt Ophthalmic Solution 2%",
+   "ingredient": "dorzolamide hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058555號"
+  },
+  {
+   "brand": "舒露瞳點眼液劑２％ TRUSOPT OPHTHALMIC SOLUTION 2%",
+   "ingredient": "dorzolamide hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022107號"
+  },
+  {
+   "brand": "可多舒明點眼液 Co-Dorzomide Ophthalmic Solution",
+   "ingredient": "dorzolamide hydrochloride＋timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048925號"
+  },
+  {
+   "brand": "\"五福\" 潔聖舒眼液 JANSON WETTING SOLUTION \"WU FU\"",
+   "ingredient": "edetate disodium dihydrate (eq to disodium edetate dihydrate)＋sorbic acid＋boric acid",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第037677號"
+  },
+  {
+   "brand": "益美定眼藥水 Ementin Ophthalmic Solution",
+   "ingredient": "emedastine (as difumarate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057881號"
+  },
+  {
+   "brand": "\"派頓\"好晶光 眼藥水 Beadiest eye drop \"Patron\"",
+   "ingredient": "ephedrine hcl (eq to ephedrine hydrochloride)＋panthenol＋aspartate potassium magnesium l- ( eq to magnesium potassium l-aspartate)＋dl-chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第047554號"
+  },
+  {
+   "brand": "大正明涼點眼液 Iris 40",
+   "ingredient": "flavineadenine dinucleotide sodium＋aminoethylsulfonic acid＋chlorpheniramine maleate＋neostigmine methylsulfate＋tocopherol acetate alpha d-＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024644號"
+  },
+  {
+   "brand": "康愛富點眼液 CON-F EYE DROPS",
+   "ingredient": "flavineadenine dinucleotide sodium＋chondroitin sulfate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第003572號"
+  },
+  {
+   "brand": "樂敦藍視光眼藥水 ROHTO Digi-eye Ophthalmic Liquids and Solutions",
+   "ingredient": "flavineadenine dinucleotide sodium＋taurine (eq to 2-aminoethane sulfonic acid)＋neostigmine methylsulfate＋naphazoline hcl＋pyridoxine hcl＋potassium l-aspartate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027497號"
+  },
+  {
+   "brand": "\"杏輝\"如視點眼液0.02% VISCONE EYE DROPS 0.02% \"SINPHAR\"",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060428號"
+  },
+  {
+   "brand": "\"溫士頓\" 好視多眼用懸浮液１公絲/公撮 FOXONE OPHTHALMIC SUSPENSION 1MG/ML \"WINSTON\"",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第044167號"
+  },
+  {
+   "brand": "“派頓”復爾朗點眼懸液0.2毫克/毫升 FLUORONE OPHTHALMIC SUSPENSION 0.2MG/ML \"PATRON\"",
+   "ingredient": "fluorometholone",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043843號"
+  },
+  {
+   "brand": "“派頓”復爾朗點眼懸液1.0毫克/毫升（膚樂每爽） FLUORONE OPHTHALMIC SUSPENSION 1.0MG/ML \"PATRON\" (FLUOROMETHOLONE)",
+   "ingredient": "fluorometholone",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043589號"
+  },
+  {
+   "brand": "〝杏輝〞如視點眼液0.1％ VISCONE EYE DROPS 0.1% \"SINPHAR\"",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043184號"
+  },
+  {
+   "brand": "好視多眼用懸浮液0.02% FOXONE OPHTHALMIC SUSPENSION 0.02%",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045145號"
+  },
+  {
+   "brand": "富眼能眼藥水０．０２ FLUMETHOLON 0.02",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第006005號"
+  },
+  {
+   "brand": "富眼能眼藥水０．１ FLUMETHOLON 0.1",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第006006號"
+  },
+  {
+   "brand": "福樂目得朗眼用懸液０．０２％（膚樂美爽） FLUOROMETHOLONE OPHTHALMIC SUSPENSION 0.02% \"OASIS\"",
+   "ingredient": "fluorometholone",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第036824號"
+  },
+  {
+   "brand": "福樂目得朗點眼液（膚樂每爽） FLUOROMETHOLONE EYE DROPS \"OASIS\"",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第019937號"
+  },
+  {
+   "brand": "福視容0.1%點眼液 FULONE 0.1% EYE DROPS (FLUOROMETHOLONE)",
+   "ingredient": "fluorometholone",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第034957號"
+  },
+  {
+   "brand": "芙欣點眼懸液0.1% F.S. OPHTHALMIC SUSPENSION 0.1%",
+   "ingredient": "fluorometholone",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第042962號"
+  },
+  {
+   "brand": "護康視懸濁點眼液 0.02% FLUCASON OPHTHALMIC SUSPENSION 0.02% (FLUOROMETHOLONE)",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046103號"
+  },
+  {
+   "brand": "護康視懸濁點眼液 0.1% FLUCASON OPHTHALMIC SUSPENSION 0.1% (FLUOROMETHOLONE)",
+   "ingredient": "fluorometholone",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045809號"
+  },
+  {
+   "brand": "舒眼康眼用懸浮液 Fluzocon Eye Drops",
+   "ingredient": "fluorometholone＋tetrahydrozoline hcl",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049530號"
+  },
+  {
+   "brand": "眼科用臨得隆複合液 EYE RINDERON-A SOLUTION",
+   "ingredient": "fradiomycin sulfate (eq to neomycin sulfate)＋betamethasone disodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第004975號"
+  },
+  {
+   "brand": "\"派頓\" 睛爽眼藥水 １０公絲／公撮 SHINSOX VISCOUS EYE DROP 10MG/ML \"PATRON\"",
+   "ingredient": "fusidic acid",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第044164號"
+  },
+  {
+   "brand": "\"人人\"見大黴素眼藥水 GENTAMICIN EYE DROPS \"GCPC\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第017279號"
+  },
+  {
+   "brand": "\"杏輝\"見大黴素點眼液 GENTAMICIN EYE DROPS \"SINPHAR\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第022198號"
+  },
+  {
+   "brand": "\"麥迪森\"健特適點眼液３毫克/毫升 GENTAX EYE DROPS 3MG/ML \"MEDICINE\" (GENTAMICIN)",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第036576號"
+  },
+  {
+   "brand": "”應元”見明眼藥水 GEMIN EYE DROPS \"Y.Y.\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043764號"
+  },
+  {
+   "brand": "健他明欣眼藥水（見大黴素） GENTAMYCIN OPHTHALMIC SOLUTION \"C.M.\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第020967號"
+  },
+  {
+   "brand": "抗耐黴素點眼液 GENTAMICIN EYE DROPS \"OASIS\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第012973號"
+  },
+  {
+   "brand": "茲泰新眼藥水（硫酸紫菌素） GENTOCIN OPHTHALMIC SOLUTION (GENTAMYCIN SULFATE) \"SHITEH\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第023441號"
+  },
+  {
+   "brand": "\"溫士頓\"佳必得點眼液 GARABETA EYE DROPS \"WINSTON\"",
+   "ingredient": "gentamicin (as sulfate)＋betamethasone (disodium phosphate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第029760號"
+  },
+  {
+   "brand": "\"三友\"睛寧眼藥水 EYECALM EYE DROPS \"Sun You\"",
+   "ingredient": "gentamicin (as sulfate)＋betamethasone (sodium phosphate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第036416號"
+  },
+  {
+   "brand": "\"杏輝\"怡視點眼液 LENSPURE EYE DROPS \"SINPHAR\"",
+   "ingredient": "gentamicin (as sulfate)＋betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第034011號"
+  },
+  {
+   "brand": "\"永信\"佳爽眼藥水 JOYSUN EYE DROPS \"YUNG SHIN\"",
+   "ingredient": "gentamicin (as sulfate)＋betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第038238號"
+  },
+  {
+   "brand": "\"五福\" 見達眼藥水（紫菌素）３毫克/毫升 GENTAMYCIN OPHTHALMIC SOLUTION 3MG/ML \"WU-FU\"",
+   "ingredient": "gentamicin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第034070號"
+  },
+  {
+   "brand": "漸得明眼藥水 0.3% (硫酸紫菌素) GENDERMIN OPH. SOLUTION 0.3% (GENTAMICIN SULFATE)",
+   "ingredient": "gentamicin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047117號"
+  },
+  {
+   "brand": "優麗舒保濕型點眼液 Optive Fusion TM Lubricant Eye Drops",
+   "ingredient": "glycerin (eq to glycerol)＋carboxymethylcellulose sodium (eq to sodium carboxymethylcellulose)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026567號"
+  },
+  {
+   "brand": "“新一點靈”水潤人工淚液 She-Jun Artificial Tears “New I-Ten-Rin”",
+   "ingredient": "glycerin (eq to glycerol)＋dextran 70",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第048752號"
+  },
+  {
+   "brand": "獅美露雪漾眼藥水 SMILE WHITEYE",
+   "ingredient": "glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋panthenol＋chlorpheniramine maleate＋tetrahydrozoline hcl＋potassium l-aspartate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027633號"
+  },
+  {
+   "brand": "明康眼藥水（賜法每卓唑） MIN KON EYE SOLUTION (SULFAMETHOXAZOLE)",
+   "ingredient": "glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第031025號"
+  },
+  {
+   "brand": "參天極滴潤睛眼藥水 Sante Medical 12",
+   "ingredient": "glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋zinc sulfate hydrate＋taurine (eq to 2-aminoethane sulfonic acid)＋potassium l-aspartate＋aminocaproic acid epsilon-＋tetrahydrozoline hcl＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋panthenol＋cyanocobalamin (vit b12)＋neostigmine methylsulfate＋chlorpheniramine maleate＋pyridoxine hydrochloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027929號"
+  },
+  {
+   "brand": "可敵炎點眼液 CORTIGEN EYE-DROPS",
+   "ingredient": "hydrocortisone acetate＋gentamicin (as sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第014024號"
+  },
+  {
+   "brand": "\"派頓\"欣可爽點眼液 NEOCOSON EYE DROPS \"PATRON\"",
+   "ingredient": "hydrocortisone acetate＋neomycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第009010號"
+  },
+  {
+   "brand": "明晶點眼液 MADEYE OPHTHALMIC SUSPENSION \"C.M.\"",
+   "ingredient": "hydrocortisone acetate＋neomycin (sulfate)",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第005117號"
+  },
+  {
+   "brand": "\"應元\"潤眼眼藥水(人工淚液) Relieve Eye Drops (artificial tears) \"Y.Y.\"",
+   "ingredient": "hydroxypropyl methylcellulose (eq to hpmc)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第059284號"
+  },
+  {
+   "brand": "\"五福\"益視點眼液 \"Wu-Fu\" Yes Eye Drops",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060417號"
+  },
+  {
+   "brand": "\"愛特淚\"單劑量眼用滴劑0.32% Ｗ/Ｖ ARTELAC SINGLE DOSE UNIT EYE DROPS",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023228號"
+  },
+  {
+   "brand": "\"派頓\"點亮點眼液 TEN-NON EYE DROPS \"PATRON\"",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第043540號"
+  },
+  {
+   "brand": "愛特淚點眼液 ARTELAC EYE DROPS",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第020735號"
+  },
+  {
+   "brand": "明漾人工淚液點眼液 Min Young Lubricant Eye Drops",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第049750號"
+  },
+  {
+   "brand": "麗克舒人工淚液點眼液 LACRISOL EYE-DROPS",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)＋benzalkonium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024266號"
+  },
+  {
+   "brand": "\"信東\" 人工淚液 NATURAL TEARS",
+   "ingredient": "hydroxypropylmethylcellulose(eq to hypromellose)(hpmc)＋sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第036633號"
+  },
+  {
+   "brand": "博士倫愛滴淚單支裝點眼液 Artelac SDU, eye drops",
+   "ingredient": "hypromellose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026131號"
+  },
+  {
+   "brand": "博士倫愛特淚點眼液 Artelac, eye drops",
+   "ingredient": "hypromellose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026161號"
+  },
+  {
+   "brand": "眼/停點眼液 0.1% IDODINE OPHTHALMIC SOLUTION 0.1%",
+   "ingredient": "idoxuridine",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第038193號"
+  },
+  {
+   "brand": "\"派頓\" 克多樂眼藥水 0.5% Ketoro Ophthalmic Solution 0.5% \"Patron\"",
+   "ingredient": "ketorolac tromethamine",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049328號"
+  },
+  {
+   "brand": "克炎多樂點眼液 0.5% Kirtolac Ophthalmic Solution 0.5%",
+   "ingredient": "ketorolac tromethamine",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048992號"
+  },
+  {
+   "brand": "可特樂點眼液 Ketolaku Ophthalmic solution",
+   "ingredient": "ketorolac tromethamine",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061872號"
+  },
+  {
+   "brand": "舒腫眼藥水 0.5% KELAC OPHTHALMIC SOLUTION 0.5%",
+   "ingredient": "ketorolac tromethamine",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046223號"
+  },
+  {
+   "brand": "“派頓”多蒂芬眼藥水 0.025% Totifen Ophthalmic Solution 0.025% ”Patron”",
+   "ingredient": "ketotifen fumarate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048927號"
+  },
+  {
+   "brand": "景克敏點眼液0.25毫克/毫升 Kinzaten Ophthalmic Solution 0.25mg/ml (Ketotifen)",
+   "ingredient": "ketotifen fumarate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057143號"
+  },
+  {
+   "brand": "凱迪芬眼藥水0.025% Kedifen Eye Drops 0.025%",
+   "ingredient": "ketotifen hydrogen fumarate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060876號"
+  },
+  {
+   "brand": "\"日東\"拉坦素眼藥水 Latan Eye Drops \"Nitto\"",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028173號"
+  },
+  {
+   "brand": "博士倫博舒坦眼用液劑0.005% Latanoprost Ophthalmic Solution 0.005%",
+   "ingredient": "latanoprost",
+   "device": "無菌眼用液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025856號"
+  },
+  {
+   "brand": "樂坦諾點眼液 Latano Santen Eye Drops",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028400號"
+  },
+  {
+   "brand": "樂波坦眼藥水 Lanprotan 50ug/ml (0.005%)",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058791號"
+  },
+  {
+   "brand": "法爾坦眼藥水 Phartan Eye Drops",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028893號"
+  },
+  {
+   "brand": "舒而坦 眼藥水 XALATAN 50µg/ml (0.005%)",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022540號"
+  },
+  {
+   "brand": "諾舒坦眼藥水0.005% \"KYORIN\" LATANOPROST Ophthalmic Solution 0.005% \"KYORIN\"",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028016號"
+  },
+  {
+   "brand": "隆波特眼藥水 0.005% LANOPROST OPHTHALMIC SOLUTION 0.005% (LATANOPROST)",
+   "ingredient": "latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047521號"
+  },
+  {
+   "brand": "博士倫凡視達眼用液劑 Vyzulta 0.024%, solution",
+   "ingredient": "latanoprostene bunod",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027825號"
+  },
+  {
+   "brand": "絡可坦點眼液 Rocklatan 0.05 mg/ml + 0.2 mg/ml, eye drops, solution",
+   "ingredient": "latanoprost＋netarsudil mesylate",
+   "device": "眼用液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029166號"
+  },
+  {
+   "brand": "富而坦眼藥水 Latimo Eye Drops",
+   "ingredient": "latanoprost＋timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028596號"
+  },
+  {
+   "brand": "可樂必妥眼藥水 Cravit ophthalmic solution",
+   "ingredient": "levofloxacin",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024398號"
+  },
+  {
+   "brand": "樂福星眼藥水0.5% Lefoxin Eye Drops 0.5%",
+   "ingredient": "levofloxacin hemihydrate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061011號"
+  },
+  {
+   "brand": "舒淚點眼液 5% Hydravue Ophthalmic Solution 5%",
+   "ingredient": "lifitegrast",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第062099號"
+  },
+  {
+   "brand": "\"派頓\" 瀝目睛眼藥水3毫克/毫升 Mexin Ophthalmic Solution 0.3% \"Patron\"",
+   "ingredient": "lomefloxacin hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048314號"
+  },
+  {
+   "brand": "\"博士倫\"宜而明眼用懸浮液0.2% Alrex Ophthalmic Suspension 0.2%",
+   "ingredient": "loteprednol etabonate",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024587號"
+  },
+  {
+   "brand": "隆特明眼用懸浮液0.5% Lotemax Ophthalmic Suspension 0.5%",
+   "ingredient": "loteprednol etabonate",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024397號"
+  },
+  {
+   "brand": "凱舒諾人工淚液 Cationorm, ophthalmic emulsion",
+   "ingredient": "mineral oil light (eq to light mineral oil)＋mineral oil",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027403號"
+  },
+  {
+   "brand": "威爾眸點眼液 0.5% VIGAMOX OPHTHALMIC SOLUTION 0.5%",
+   "ingredient": "moxifloxacin hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024011號"
+  },
+  {
+   "brand": "默菌殺點眼液 Micromox Eye Drops (Moxifloxacin Ophthalmic Solution USP 0.5% w/v)",
+   "ingredient": "moxifloxacin hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028362號"
+  },
+  {
+   "brand": "\"派頓\"舒明點眼液 SUMINE EYE DROPS \"PATRON\"",
+   "ingredient": "naphazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第043543號"
+  },
+  {
+   "brand": "牛津艾露比眼藥水 EYE-RUBY ROSE Eye Drops",
+   "ingredient": "naphazoline hcl＋chlorpheniramine maleate＋cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024871號"
+  },
+  {
+   "brand": "可恩點眼液 CON-N EYE-DROPS",
+   "ingredient": "naphazoline hcl＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第003994號"
+  },
+  {
+   "brand": "\"派頓\" 晶潤 眼藥水 Kirakira eye drop \"Patron\"",
+   "ingredient": "naphazoline hcl＋vitamin a＋taurine (eq to 2-aminoethane sulfonic acid)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第022515號"
+  },
+  {
+   "brand": "睛亮點眼液 Eyes Clean Eye Lotion",
+   "ingredient": "naphazoline hydrochloride＋aminocaproic acid epsilon-＋chlorpheniramine maleate＋taurine (eq to aminoethyl sulfonic acid )＋neostigmine methylsulfate＋panthenol",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025668號"
+  },
+  {
+   "brand": "碧露眼藥水 Marineeye-A Eye Lotion",
+   "ingredient": "naphazoline hydrochloride＋chlorpheniramine maleate＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "眼用液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061569號"
+  },
+  {
+   "brand": "日岩艾眼舒眼藥水 NITIGAN EYE RUBY EYE DROPS",
+   "ingredient": "naphazoline hydrochloride＋cyanocobalamin (vit b12)＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025638號"
+  },
+  {
+   "brand": "視安眼藥水 SWAN EYE DROPS",
+   "ingredient": "naphazoline hydrochloride＋taurine (eq to 2-aminoethane sulfonic acid)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025097號"
+  },
+  {
+   "brand": "拿必樂點眼液 NARPINA EYE DROPS",
+   "ingredient": "naphazoline nitrate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第003941號"
+  },
+  {
+   "brand": "黴大清眼用懸浮液５％ NATACYN 5% OPHTHALMIC SUSPENSION",
+   "ingredient": "natamycin",
+   "device": "眼用懸浮液｜處方藥",
+   "licenseNo": "衛署藥輸字第016894號"
+  },
+  {
+   "brand": "倍能邁新點眼液 BENEMYCIN EYE DROPS \"OASIS\"",
+   "ingredient": "neomycin (sulfate)＋betamethasone (sodium phosphate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第023531號"
+  },
+  {
+   "brand": "\"派頓\"晶寧眼藥水 GENELIN OPHTHALMIC SOLUTION \"PATRON\"",
+   "ingredient": "neomycin (sulfate)＋betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043679號"
+  },
+  {
+   "brand": "\"美西\" 寧得朗點眼液 RINTERON OPHTHALMIC SOLUTION \"MAY SEE\"",
+   "ingredient": "neomycin (sulfate)＋betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第017454號"
+  },
+  {
+   "brand": "\"派頓\"派敏鬆眼藥水 PAMESONE OPHTHALMIC SOLUTION \"PATRON\"",
+   "ingredient": "neomycin (sulfate)＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第014321號"
+  },
+  {
+   "brand": "\"聯邦\"力確新黴素點眼液 DECANEOMYCIN OPHTHALMIC SOLUTION",
+   "ingredient": "neomycin (sulfate)＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第010376號"
+  },
+  {
+   "brand": "滴可舒眼藥水 DECASON EYE DROPS",
+   "ingredient": "neomycin (sulfate)＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第016303號"
+  },
+  {
+   "brand": "白金眼藥水 PLATINUM EYE SOLUTION \"H.S.C.\"",
+   "ingredient": "neomycin (sulfate)＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第015277號"
+  },
+  {
+   "brand": "康體邁新點眼液 CODEMYCIN EYE DROPS",
+   "ingredient": "neomycin (sulfate)＋hydrocortisone acetate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第005521號"
+  },
+  {
+   "brand": "視可定眼用懸浮液 ZENICORTINE OPHTHALMIC SUSPENSION \"WINSTON\"",
+   "ingredient": "neomycin (sulfate)＋hydrocortisone acetate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第031008號"
+  },
+  {
+   "brand": "嘉黴露眼藥水 CAMESOL EYE-DROPS",
+   "ingredient": "neomycin (sulfate)＋prednisolone phosphate sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第010170號"
+  },
+  {
+   "brand": "\"中菱\"必佳恩點眼液 Beca-N Eye Drops \"C.R.\"",
+   "ingredient": "neomycin sulfate＋betamethasone sodium phosphate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058636號"
+  },
+  {
+   "brand": "吉麗康眼藥水 DENECIN EYE DROPS",
+   "ingredient": "neomycin sulfate＋dexamethasone phosphate (sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第037287號"
+  },
+  {
+   "brand": "得視欣點眼液 Dextracin Eye drops",
+   "ingredient": "neomycin sulfate＋dexamethasone sodium phosphate",
+   "device": "眼用液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026129號"
+  },
+  {
+   "brand": "\"台灣塩野義\"硫酸甲酯新斯狄明點眼液０．０１％ NEOSTIGMINE METHYLSULFATE OPHTHALMIC SOLUTION (O.N.S.D.) 0.01%",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第029343號"
+  },
+  {
+   "brand": "\"杏輝\" 舒明視眼藥水 Sightclear Eye Drops \"Sinphar\"",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048005號"
+  },
+  {
+   "brand": "寧舒通點眼液 0.005% Sitromin Eye Drops 0.005%",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048965號"
+  },
+  {
+   "brand": "寧舒通點眼液 0.01% Sitromin Eye Drops 0.01%",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048999號"
+  },
+  {
+   "brand": "愛視明點眼液（硫酸甲酯新斯狄明） EYESMIN EYE DROPS (NEOSTIGMINE METHYLSULFATE) \"OASIS\"",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第023150號"
+  },
+  {
+   "brand": "舒視明點眼液 Sussmine Ophthalmic Solution",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048061號"
+  },
+  {
+   "brand": "視明眼藥水 ０．０１％ SHOWMIN EYE DROPS 0.01%",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043642號"
+  },
+  {
+   "brand": "護眼眼藥水 0.01% EYEHELP EYE DROPS 0.01%",
+   "ingredient": "neostigmine methylsulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046990號"
+  },
+  {
+   "brand": "參天維視眼藥水 Sante DE U plus E α",
+   "ingredient": "neostigmine methylsulfate＋chlorpheniramine maleate＋d-alpha-tocopherol acetate＋cyanocobalamin (vit b12)＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025767號"
+  },
+  {
+   "brand": "參天潤澤眼藥水 Soft Santear Hitomi Stretch",
+   "ingredient": "neostigmine methylsulfate＋cyanocobalamin (vit b12)＋pyridoxine hydrochloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026904號"
+  },
+  {
+   "brand": "水潤澤眼藥水 Moisture Eye Drops",
+   "ingredient": "neostigmine methylsulfate＋cyanocobalamin (vit b12)＋pyridoxine hydrochloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061517號"
+  },
+  {
+   "brand": "以利視點眼懸液劑0.3% ILEVRO 3 mg/mL Eye Drops, Suspension",
+   "ingredient": "nepafenac",
+   "device": "無菌眼耳鼻用液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026743號"
+  },
+  {
+   "brand": "納衛視點眼懸液劑 0.1% Nevanac Ophthalmic suspension 0.1%",
+   "ingredient": "nepafenac",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024795號"
+  },
+  {
+   "brand": "\"應元\" 樂富眼藥水0.3% NORFU EYE DROPS 0.3%",
+   "ingredient": "norfloxacin (baccidal)",
+   "device": "眼用液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045037號"
+  },
+  {
+   "brand": "\"杏輝\"能視眼藥水0.3% Norcin Eye Drops 0.3% \"Sinphar\"",
+   "ingredient": "norfloxacin (baccidal)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048581號"
+  },
+  {
+   "brand": "\"派頓\" 護睛眼藥水3.0公絲/公撮 (諾弗酒欣) FLOXIN OPHTHALMIC SOLUTION 3.0MG/ML \"PATRON\" (Norfloxacin)",
+   "ingredient": "norfloxacin (baccidal)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043747號"
+  },
+  {
+   "brand": "“麥迪森”拿普欣眼藥水 0.3 % Nofoxin Eye Drops 0.3% “MEDICINE”(Norfloxacin)",
+   "ingredient": "norfloxacin (baccidal)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049368號"
+  },
+  {
+   "brand": "諾杏點眼液 0.3% NORFOCIN EYE DROPS 0.3%",
+   "ingredient": "norfloxacin (baccidal)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045650號"
+  },
+  {
+   "brand": "點特靈單劑量點眼液 BAXICIN SINGLE DOSE UNIT EYE DROPS",
+   "ingredient": "norfloxacin (baccidal)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第037924號"
+  },
+  {
+   "brand": "\"麥迪森\"歐普欣眼藥水0.3% Ofoxin Eye Drops 0.3% \"MEDICINE\"",
+   "ingredient": "ofloxacin",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058229號"
+  },
+  {
+   "brand": "歐芙必妥眼藥水 OFLOVID OPHTHALMIC SOLUTION",
+   "ingredient": "ofloxacin",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021354號"
+  },
+  {
+   "brand": "愛特敏點眼液0.1% PATANOL 1MG/ML EYE DROPS SOLUTION",
+   "ingredient": "olopatadine",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024264號"
+  },
+  {
+   "brand": "歐祿盼點眼液0.1% OLOPAN EYE DROPS",
+   "ingredient": "olopatadine hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026759號"
+  },
+  {
+   "brand": "愛倍力(單支裝)點眼液0.002% Eybelis-s ophthalmic solution 0.002%",
+   "ingredient": "omidenepag isopropyl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028623號"
+  },
+  {
+   "brand": "愛倍力點眼液 0.002% EYBELIS ophthalmic solution 0.002%",
+   "ingredient": "omidenepag isopropyl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027906號"
+  },
+  {
+   "brand": "\"麥迪森\" 益視明眼藥水 0.05% Oxybupro Eye Drops 0.05% \"MEDICINE\" (Oxybuprocaine HCl)",
+   "ingredient": "oxybuprocaine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048440號"
+  },
+  {
+   "brand": "配藥視點眼液0.4% Benoxil Ophthalmic Solution 0.4%",
+   "ingredient": "oxybuprocaine hcl",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥輸字第027404號"
+  },
+  {
+   "brand": "能克淚明 LACRIMIN OPHTHALMIC SOLUTION",
+   "ingredient": "oxybuprocaine hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第004405號"
+  },
+  {
+   "brand": "\"人人\"清眼點眼液０．２５毫克/毫升（異每達佐林） CHE E OPHTHALMIC SOLUTION 0.25MG/ML (OXYMETAZOLINE) \"GCPC\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038601號"
+  },
+  {
+   "brand": "\"派頓\"舒適優眼藥水 O.D. EYE DROPS \"PATRON\"",
+   "ingredient": "panthenol＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋potassium chloride＋cyanocobalamin (vit b12)＋chlorpheniramine maleate＋pyridoxine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第009061號"
+  },
+  {
+   "brand": "參天金潤修護眼藥水 Sante 40 Gold",
+   "ingredient": "panthenol＋d-alpha-tocopherol acetate＋chlorpheniramine maleate＋neostigmine methylsulfate＋taurine (eq to aminoethyl sulfonic acid )＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026970號"
+  },
+  {
+   "brand": "參天維生素溫和眼藥水 Sante 40 Plus",
+   "ingredient": "panthenol＋taurine (eq to 2-aminoethane sulfonic acid)＋chlorpheniramine maleate＋neostigmine methylsulfate＋pyridoxine hydrochloride＋dl-alpha-tocopheryl acetate＋aminocaproic acid epsilon-",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027549號"
+  },
+  {
+   "brand": "炎即爽眼藥水 ALEGYSAL OPHTHALMIC SOLUTION",
+   "ingredient": "pemirolast potassium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023521號"
+  },
+  {
+   "brand": "內視新點眼液５％ NEOSINICIN EYE DROPS 5% \"OASIS\"",
+   "ingredient": "phenylephrine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第007973號"
+  },
+  {
+   "brand": "非尼乙非林點眼液１０％（鹽酸去甲 麻黃 ） PHENYLEPRINE HYDROCHLORIDE OPHTHALMIC SOLUTION 10% \"WU FU\"",
+   "ingredient": "phenylephrine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第030859號"
+  },
+  {
+   "brand": "非尼乙非林點眼液５％（鹽酸去甲羥麻黃鹼） \"WU FU\" PHENYLEPHRINE HYDROCHLORIDE OPHTHALMIC SOLUTION 5%",
+   "ingredient": "phenylephrine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第030857號"
+  },
+  {
+   "brand": "\"人人\"眼用滴劑 GENUINE EYE DROP",
+   "ingredient": "phenylephrine hcl＋chlorobutanol (trichlorisobutylic alcohol)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "內衛藥製字第010694號"
+  },
+  {
+   "brand": "每瞳令－普益點眼液 MYDRIN-P",
+   "ingredient": "phenylephrine hcl＋tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥輸字第005728號"
+  },
+  {
+   "brand": "\"五福\" 鹽酸毛果芸香鹼眼藥水２％ PILOCARPINE HCL OPHTHALMIC SOLUTION 2% \"WU-FU\"",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第026468號"
+  },
+  {
+   "brand": "\"五福\"毛果芸香鹼眼藥水1% PILOCARPINE OPHTHALMIC SOLUTION 1% \"WU-FU\"",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第026604號"
+  },
+  {
+   "brand": "\"健喬\" 芸香眼藥水１％（毛果芸香生僉） PILOCARPINE OPHTHALMIC SOLUTION 1% \"Synmosa\"",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第032284號"
+  },
+  {
+   "brand": "\"健喬\" 芸香眼藥水２％（毛果芸香生僉） PILOCARPINE OPHTHALMIC SOLUTION 2% \"SYNMOSA\"",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第032283號"
+  },
+  {
+   "brand": "\"綠洲\"綠賜明點眼液１％（毛果芸香碱） PILOCARPINE EYE DROPS 1% \"OASIS\"",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第038111號"
+  },
+  {
+   "brand": "\"綠洲\"綠賜明點眼液２％（毛果芸香碱） PILOCARPINE EYE DROPS 2% \"OASIS\"",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第038113號"
+  },
+  {
+   "brand": "愛舒特開明眼藥水２％ ISOPTO CARPINE 2%",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016483號"
+  },
+  {
+   "brand": "綠賜明點眼液４％ PILOCARPINE EYE DROPS 4%",
+   "ingredient": "pilocarpine hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第004001號"
+  },
+  {
+   "brand": "\"派頓\"百麗欣點眼懸液0.005% Pirexine Ophthalmic Suspension 0.005% \"Patron\"",
+   "ingredient": "pirfenoxone (eq to catalin)( eq to pirenoxine)",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058959號"
+  },
+  {
+   "brand": "柯寧優尼點眼懸液 KARY UNI OPHTHALMIC SUSPENSION",
+   "ingredient": "pirfenoxone (eq to catalin)( eq to pirenoxine)",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021628號"
+  },
+  {
+   "brand": "“愛爾康法國廠”視舒坦單支裝人工淚液點眼液 Systane Ultra Unit Dose Lubricant Eye Drops",
+   "ingredient": "polyethylene glycol 400＋propylene glycol",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025042號"
+  },
+  {
+   "brand": "視舒坦人工淚液點眼液 SYSTANE ULTRA LUBRICANT EYE DROPS",
+   "ingredient": "polyethylene glycol 400＋propylene glycol (eq to 1,2-dihydroxypropane)(eq to 1,2-propanediol)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024065號"
+  },
+  {
+   "brand": "優麗舒加強型單支裝眼用乳劑 Optive Advanced Lubricant Eye Drops (Unit Dose Vials)",
+   "ingredient": "polysorbate 80＋glycerin (eq to glycerol)＋carboxymethylcellulose sodium (eq to sodium carboxymethylcellulose)",
+   "device": "點眼乳劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026529號"
+  },
+  {
+   "brand": "海滴人工淚液 1.4% Hi tears 1.4%(polyvinyl alcohol)",
+   "ingredient": "polyvinyl alcohol",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第055938號"
+  },
+  {
+   "brand": "\"派頓\"滴潤人工淚液 Mult-Moisturizing Tears \"Patron\"",
+   "ingredient": "potassium chloride＋sodium carbonate anhydrous＋sodium chloride＋sodium phosphate dibasic (eq to disod. hydrogen phosphate) (eq to disodium phosphate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第057227號"
+  },
+  {
+   "brand": "樂敦溫和保濕人工淚液 ROHTO C CUBE OPHTHALMIC PREPARATION",
+   "ingredient": "potassium chloride＋sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023553號"
+  },
+  {
+   "brand": "麥迪森人工淚液 AIM ARTIFICIAL TEARS",
+   "ingredient": "potassium chloride＋sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038990號"
+  },
+  {
+   "brand": "樂敦藍視光極禦眼藥水 Rohto Digi-Eye EX Ophthalmic Liquids and Solutions",
+   "ingredient": "potassium l-aspartate＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋zinc sulfate hydrate＋cyanocobalamin＋tetryzoline hydrochloride (eq to tetrahydrozoline hydrochloride)＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026530號"
+  },
+  {
+   "brand": "獅美露康德目耀眼藥水 SMILE CONTACT PURE EYE DROPS",
+   "ingredient": "potassium l-aspartate＋sodium chloride＋taurine (eq to aminoethyl sulfonic acid )＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025545號"
+  },
+  {
+   "brand": "\"信東\" 舒眼人工淚液 FRESH TEARS",
+   "ingredient": "povidone (eq to polyvinyl pyrrolidone)( eq to pvp ) ( eq to polyvidone)(eq to polyvinylpyrrolidone)＋polyvinyl alcohol",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第036634號"
+  },
+  {
+   "brand": "景視康點眼液 0.125% (磷酸鈉培尼皮質醇) KINGCORT OPH. SOL. 0.125% (PREDNISOLONE SODIUM PHOSPHATE)",
+   "ingredient": "prednisolone (phosphate sodium)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045731號"
+  },
+  {
+   "brand": "倍力特眼用懸浮液１％ 1% PRED FORTE OPHTHALMIC SUSPENSION",
+   "ingredient": "prednisolone acetate",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第018654號"
+  },
+  {
+   "brand": "復眼康眼藥水 1 % Prednicone Ophthalmic Suspension 1 %",
+   "ingredient": "prednisolone acetate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049561號"
+  },
+  {
+   "brand": "景視康點眼液１% (磷酸鈉塔尼皮質醇) PREDILONE OPH. SOL 1% (PREDNISOLONE SODIUM PHOSPHATE)",
+   "ingredient": "prednisolone phosphate sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045676號"
+  },
+  {
+   "brand": "黴露霜眼藥水 MYROSONE OPHTHALMIC SOLUTION",
+   "ingredient": "prednisolone phosphate sodium＋neomycin sulfate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第029005號"
+  },
+  {
+   "brand": "明晶可寧點眼劑 MINCHINCOLIN EYE LOTION",
+   "ingredient": "procaine hcl＋zinc sulfate＋homosulfamine＋taurine (eq to 2-aminoethane sulfonic acid)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "內衛藥製字第015192號"
+  },
+  {
+   "brand": "\"愛爾康\" 愛爾卡因0.5 ％點眼液 ALCAINE 0.5%",
+   "ingredient": "proparacaine hcl",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥輸字第016492號"
+  },
+  {
+   "brand": "五福普洛拍拉卡因眼藥水５公絲/公撮 PROPARACAINE HYDROCHLORIDE OPH. SOL'N 5MG/ML",
+   "ingredient": "proparacaine hcl",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第035595號"
+  },
+  {
+   "brand": "視舒坦倍潤濕人工淚液點眼液 Systane Balance Lubricant Eye Drops",
+   "ingredient": "propylene glycol",
+   "device": "點眼乳劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026183號"
+  },
+  {
+   "brand": "\"愛爾康\"視舒坦康復力人工淚液點眼液 Systane Complete Lubricant Eye Drops",
+   "ingredient": "propylene glycol (eq to 1,2-dihydroxypropane)(eq to 1,2-propanediol)",
+   "device": "點眼乳劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028267號"
+  },
+  {
+   "brand": "視舒坦玻尿酸人工淚液點眼液 SYSTANE Hydration Lubricant Eye Drops",
+   "ingredient": "propylene glycol＋polyethylene glycol 400＋hyaluronate sodium ( eq to sodium hyaluronate )",
+   "device": "無菌眼用液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027112號"
+  },
+  {
+   "brand": "獅美露活視捷眼藥水 SMILE40 PREMIUM",
+   "ingredient": "pyridoxine hcl＋aminocaproic acid epsilon-＋potassium l-aspartate＋taurine (eq to 2-aminoethane sulfonic acid)＋tocopherol acetate alpha d-＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋neostigmine methylsulfate＋retinol palmitate＋chlorpheniramine maleate＋tetrahydrozoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027573號"
+  },
+  {
+   "brand": "參天維生素涼感眼藥水 Sante 40 cool",
+   "ingredient": "pyridoxine hcl＋aminocaproic acid epsilon-＋taurine (eq to 2-aminoethane sulfonic acid)＋tocopherol acetate alpha d-＋panthenol＋chlorpheniramine maleate＋neostigmine methylsulfate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027587號"
+  },
+  {
+   "brand": "迪多眼藥水 DI-DOLPHIN EYE LOTION \"C.M.\"",
+   "ingredient": "pyridoxine hcl＋chlorpheniramine maleate＋allantoin＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第033673號"
+  },
+  {
+   "brand": "新一點靈Ｂ１２眼藥水 NEW 1-TEN-RIN B12",
+   "ingredient": "pyridoxine hcl＋chlorpheniramine maleate＋cyanocobalamin (vit b12)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋panthenol",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "內衛藥製字第016863號"
+  },
+  {
+   "brand": "\"應元 \" 益眼乙１２眼藥水 EI YEN B12 EYE DROPS \"Y.Y.\"",
+   "ingredient": "pyridoxine hcl＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋chlorpheniramine maleate＋cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第001114號"
+  },
+  {
+   "brand": "\"三友\"舒目眼藥水 Smooth Eye Drops \"Sun You\"",
+   "ingredient": "pyridoxine hcl＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋allantoin＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第041642號"
+  },
+  {
+   "brand": "舒麗爽眼藥水 Shiny Eye Drops",
+   "ingredient": "pyridoxine hcl＋pantothenyl alcohol d-＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋chlorpheniramine maleate＋cyanocobalamin (vit b12)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "內衛藥製字第001905號"
+  },
+  {
+   "brand": "碧佳眼藥水 PEJA EYE SOLUTION \"C.S.P.\"",
+   "ingredient": "pyridoxine hcl＋taurine (eq to 2-aminoethane sulfonic acid)＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋boric acid＋panthenol＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第017849號"
+  },
+  {
+   "brand": "\"派頓\"眼晶眼藥水 ENGENE EYE DROPS \"PATRON\"",
+   "ingredient": "pyridoxine hcl＋taurine (eq to 2-aminoethane sulfonic acid)＋flavineadenine dinucleotide sodium＋glycyrrhizinate dipotassium (eq to dipotassium glycyrrhizinate)＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第020694號"
+  },
+  {
+   "brand": "樂敦視涵維他點眼液 ROHTO C Cube Plus Vita Fresh Ophthalmic Liquids and Solutions",
+   "ingredient": "pyridoxine hydrochloride＋chlorpheniramine maleate＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027670號"
+  },
+  {
+   "brand": "參天沁涼眼藥水 Sante FX V Plus",
+   "ingredient": "pyridoxine hydrochloride＋chlorpheniramine maleate＋neostigmine methylsulfate＋taurine (eq to aminoethyl sulfonic acid )＋tetryzoline hydrochloride (eq to tetrahydrozoline hydrochloride)＋potassium l-aspartate＋aminocaproic acid epsilon-",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026773號"
+  },
+  {
+   "brand": "樂敦藍視光高效眼藥水 Rohto Digi-Eye Vita Ophthalmic Liquids and Solutions",
+   "ingredient": "pyridoxine hydrochloride＋d-alpha-tocopherol acetate＋neostigmine methylsulfate＋taurine (eq to aminoethyl sulfonic acid )＋chlorpheniramine maleate＋allantoin＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋potassium l-aspartate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第029004號"
+  },
+  {
+   "brand": "樂敦視涵點眼液-水潤型 Rohto C Cube Aqua Ophthalmic Liquid and Solution",
+   "ingredient": "sodium bicarbonate ( eq to sodium hydrogen carbonate)＋sodium chloride＋calcium chloride hydrate＋potassium chloride＋hypromellose＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026905號"
+  },
+  {
+   "brand": "\"杏輝\"旺滴點眼液 ONE TEAR EYE DROPS \"SINPHAR\"",
+   "ingredient": "sodium carbonate anhydrous＋sodium phosphate dibasic heptahydrate＋potassium chloride＋boric acid＋sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038508號"
+  },
+  {
+   "brand": "麗眼舒單支裝人工淚液點眼液 0.5% REFRESH PLUS LUBRICANT EYE DROPS",
+   "ingredient": "sodium carboxymethyl cellulose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023834號"
+  },
+  {
+   "brand": "麗眼舒巧滴瓶點眼液0.5% REFRESH TEARS LUBRICANT EYE DROPS (CARBOXYMETHYLCELLULOSE SODIUM)0.5%",
+   "ingredient": "sodium carboxymethyl cellulose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第022362號"
+  },
+  {
+   "brand": "麗眼護單支裝人工淚液點眼液1% CELLUVISC LUBRICANT EYE DROPS",
+   "ingredient": "sodium carboxymethyl cellulose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023814號"
+  },
+  {
+   "brand": "新一點靈玻潤人工淚液 Boren Artificial Tears \"New I-Ten-Rin\"",
+   "ingredient": "sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061054號"
+  },
+  {
+   "brand": "樂敦乾眼保濕人工淚液 Rohto Dry Eye Relief Artificial Tears",
+   "ingredient": "sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第062141號"
+  },
+  {
+   "brand": "玻漾人工淚液 Per-young eye drops",
+   "ingredient": "sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第059673號"
+  },
+  {
+   "brand": "睛凝人工淚液 Ginring Hydrogel Eye Drops",
+   "ingredient": "sodium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061047號"
+  },
+  {
+   "brand": "獅美露睛漾眼藥水 SMILE BRIGHTEYE",
+   "ingredient": "sodium chloride＋aminoethylsulfonic acid＋aspartate potassium l- (eq to potassium l-aspartate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023513號"
+  },
+  {
+   "brand": "樂敦妮婕心漾點眼液 Rohto Lycee Contact Ophthalmic Preparation",
+   "ingredient": "sodium chloride＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋potassium chloride＋sodium bicarbonate ( eq to sodium hydrogen carbonate)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026524號"
+  },
+  {
+   "brand": "樂敦乾眼修護眼藥水 Rohto Dryaid EX Ophthalmic Liquids and Solutions",
+   "ingredient": "sodium chloride＋hydroxyethylcellulose＋potassium chloride＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027697號"
+  },
+  {
+   "brand": "樂敦乾眼修護人工淚液 Namida Rohto Dry Eye a Ophthalmic Preparation",
+   "ingredient": "sodium chloride＋magnesium sulfate hydrate＋potassium chloride＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋calcium chloride hydrate＋hypromellose",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026371號"
+  },
+  {
+   "brand": "參天柔潤人工淚液點眼液 Soft Santear",
+   "ingredient": "sodium chloride＋potassium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027589號"
+  },
+  {
+   "brand": "新鮮視人工淚液 Fresh-Eye DE",
+   "ingredient": "sodium chloride＋potassium chloride",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027369號"
+  },
+  {
+   "brand": "視麗兒點眼液 SELEAR EYE DROPS",
+   "ingredient": "sodium chloride＋sodium phosphate monobasic (eq to monosodium phosphate)(eq to sodium dihydrogen phosphate)＋boric acid＋potassium chloride＋sodium carbonate anhydrous",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第004068號"
+  },
+  {
+   "brand": "\"應元\" 仕隆眼藥水 4% SUZOLE EYE DROPS \"Y.Y.\"",
+   "ingredient": "sulfamethoxazole",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045146號"
+  },
+  {
+   "brand": "“杏輝”孟克杏點眼液４０毫克/毫升（美坐磺胺） MORCASIN OPHTHALMIC SOLUTION 40MG/ML \"SINPHAR\" (SULFAMETHOXAZOLE)",
+   "ingredient": "sulfamethoxazole",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第039345號"
+  },
+  {
+   "brand": "止膿敏點眼液 SINOMIN OPHTHALMIC SOLUTION",
+   "ingredient": "sulfamethoxazole",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045960號"
+  },
+  {
+   "brand": "“麥迪森”舒美佐眼藥水 4% Sulmezole Eye Drops 4%“MEDICINE”(Sulfamethoxazole Sodium)",
+   "ingredient": "sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第055277號"
+  },
+  {
+   "brand": "信柔點眼液 4% SINZOLE OPHTHALMIC SOLUTION 4%",
+   "ingredient": "sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第036694號"
+  },
+  {
+   "brand": "景明眼藥水（賜法每卓唑） KINGMIN OPHTHALMIC SOLUTION (SULFAMETHOXAZOLE)",
+   "ingredient": "sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第020441號"
+  },
+  {
+   "brand": "眼光眼藥水 YEN KUANG EYE DROPS",
+   "ingredient": "sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第000015號"
+  },
+  {
+   "brand": "適樂明點眼液 SULOMIN EYE DROPS",
+   "ingredient": "sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第003968號"
+  },
+  {
+   "brand": "沙龍眼藥水 SUPER SALOON EYE LOTION",
+   "ingredient": "sulfamethoxazole sodium＋tetrahydrozoline hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "內衛藥製字第007755號"
+  },
+  {
+   "brand": "泰福羅坦(單支裝)眼藥水0.0015% TAFLOTAN-S ophthalmic solution",
+   "ingredient": "tafluprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026615號"
+  },
+  {
+   "brand": "泰福羅坦眼藥水 Taflotan ophthalmic solution",
+   "ingredient": "tafluprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025377號"
+  },
+  {
+   "brand": "玫瑰潤澤眼藥水 Rose Shining Eye Drops",
+   "ingredient": "taurine (eq to 2-aminoethane sulfonic acid)＋cyanocobalamin (vit b12)＋tetryzoline hydrochloride (eq to tetrahydrozoline hydrochloride)",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第062386號"
+  },
+  {
+   "brand": "第一眼藥水 DAIICHI EYE-LOTION COOL",
+   "ingredient": "taurine (eq to 2-aminoethane sulfonic acid)＋naphazoline hcl＋chlorpheniramine maleate＋allantoin＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第018605號"
+  },
+  {
+   "brand": "點卡因點眼液 DE-CAIN EYE DROPS",
+   "ingredient": "tetracaine hcl",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第004887號"
+  },
+  {
+   "brand": "維視明眼藥水 0.05% VISMIN EYE DROPS 0.05%",
+   "ingredient": "tetrahydrozoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第039577號"
+  },
+  {
+   "brand": "“應元”傑敏眼藥水 Dellergy Eye Drops“Y.Y.”",
+   "ingredient": "tetrahydrozoline hcl＋antazoline hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第055909號"
+  },
+  {
+   "brand": "可舒炎眼藥水 Curzolan Eye Drops",
+   "ingredient": "tetrahydrozoline hcl＋antazoline hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049334號"
+  },
+  {
+   "brand": "愛力舒視明點眼液 IRIS AG COOL",
+   "ingredient": "tetrahydrozoline hcl＋chlorpheniramine maleate＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋taurine (eq to 2-aminoethane sulfonic acid)＋dipotassium glycyrrhizinate＋pyridoxine hcl＋aminocaproic acid epsilon-",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025973號"
+  },
+  {
+   "brand": "“派頓”復舒寧眼藥水 Flozolin Ophthalmic Solution ”Patron”",
+   "ingredient": "tetrahydrozoline hcl＋fluorometholone",
+   "device": "點眼懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049095號"
+  },
+  {
+   "brand": "樂敦妮婕眼藥水 Rohto Lycee Ophthalmic Preparation",
+   "ingredient": "tetrahydrozoline hcl＋pyridoxine hydrochloride＋chlorpheniramine maleate＋cyanocobalamin (vit b12)＋potassium l-aspartate＋zinc sulfate hydrate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025827號"
+  },
+  {
+   "brand": "善得明眼藥水 SALUTE OPHTHALMIC SOLUTION",
+   "ingredient": "tetrahydrozoline hcl＋sulfamethoxazole",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046899號"
+  },
+  {
+   "brand": "“杏輝”舒明麗眼藥水 Sinlin Ophthalmic Solution“Sinphar”",
+   "ingredient": "tetrahydrozoline hcl＋sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第050092號"
+  },
+  {
+   "brand": "“派頓”沙芬眼藥水 Safin Ophthalmic Solution”Patron”",
+   "ingredient": "tetrahydrozoline hcl＋sulfamethoxazole sodium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049209號"
+  },
+  {
+   "brand": "睛釆眼藥水 Ginza Eye Drops",
+   "ingredient": "tetryzoline hydrochloride (eq to tetrahydrozoline hydrochloride)＋antazoline hcl",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058779號"
+  },
+  {
+   "brand": "\"杏輝\"滴青點眼液５毫克/毫升（第莫洛） DELOLOL OPHTHALMIC SOLUTION 5MG/ML \"SINPHAR\" (TIMOLOL)",
+   "ingredient": "timolol (as maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第038663號"
+  },
+  {
+   "brand": "\"五福\" 滴目露眼藥水０．５％（第莫洛） TIMOLOL OPHTHALMIC SOLUTION 0.5% \"WU-FU\"",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第032135號"
+  },
+  {
+   "brand": "〝麥迪森〞克壓眼藥水 0.5% Timolol Eye Drops 0.5% 〝MEDICINE〞(Timolol)",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049908號"
+  },
+  {
+   "brand": "利明健眼藥水０．２５％（第莫洛） HIMITAN OPHTHALMIC SOLUTION 0.25%(TIMOLOL)",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第033075號"
+  },
+  {
+   "brand": "滴目露眼藥水０．２５％（第莫洛） TIMOLOL OPHTHALMIC SOLUTION 0.25% \"WU-FU\"",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第032136號"
+  },
+  {
+   "brand": "滴莫點眼液5毫克/毫升 TIMOL OPHTHALMIC SOLUTION 5MG/ML",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第042870號"
+  },
+  {
+   "brand": "眼明眼藥水 0.25% ANME EYE DROPS 0.25%",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第039034號"
+  },
+  {
+   "brand": "眼明眼藥水 0.5% ANME EYE DROPS 0.5%",
+   "ingredient": "timolol (maleate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第039033號"
+  },
+  {
+   "brand": "\"麥迪森\" 克壓眼藥水0.25% Timolol Eye Drops 0.25% \"MEDICINE\" (Timolol)",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048195號"
+  },
+  {
+   "brand": "“派頓”壓解眼藥水 0.25% Tilol Ophthalmic Solution 0.25% ”Patron”",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049277號"
+  },
+  {
+   "brand": "“派頓”壓解眼藥水 0.5% Tilol Ophthalmic Solution 0.5% ”Patron”",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049284號"
+  },
+  {
+   "brand": "提目洛點眼液０．５％ TIMOLOL-POS EYE DROPS 0.5%",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021269號"
+  },
+  {
+   "brand": "明眸0.25%點眼液 Comalol 0.25% Ophthalmic Solution",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058342號"
+  },
+  {
+   "brand": "滴明眼藥水０．２５％ TIMIN EYE DROPS 0.25%",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043912號"
+  },
+  {
+   "brand": "滴明眼藥水０．５％ TIMIN EYE DROPS 0.5%",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043667號"
+  },
+  {
+   "brand": "滴樂0.5%點眼液 Tillo 0.5% Ophthalmic Solution",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058319號"
+  },
+  {
+   "brand": "滴萌0.25%點眼液 Timal Ophthalmic Solution 0.25%",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059294號"
+  },
+  {
+   "brand": "滴萌0.5%點眼液 Timal Ophthalmic Solution 0.5%",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059293號"
+  },
+  {
+   "brand": "青眼露滅菌眼藥水０．５％ TIMOPTOL OPHTHALMIC SOLUTION 0.5%",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第019259號"
+  },
+  {
+   "brand": "青眼露長效型０．５％點眼液劑 TIMOPTOL XE 0.5% OPHTHALMIC SOLUTION",
+   "ingredient": "timolol maleate",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021545號"
+  },
+  {
+   "brand": "安視眼藥水 Ansee Ophthalmic Solution",
+   "ingredient": "timolol maleate＋dorzolamide hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060271號"
+  },
+  {
+   "brand": "康舒目(單支裝) 點眼液劑 Cosopt-S Ophthalmic Solution",
+   "ingredient": "timolol maleate＋dorzolamide hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025410號"
+  },
+  {
+   "brand": "康舒目點眼液劑 COSOPT OPHTHALMIC SOLUTION",
+   "ingredient": "timolol maleate＋dorzolamide hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023337號"
+  },
+  {
+   "brand": "複方舒而坦 眼藥水 XALACOM EYE DROPS",
+   "ingredient": "timolol maleate＋latanoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023537號"
+  },
+  {
+   "brand": "複方泰福羅坦(單支裝)眼藥水 TAPCOM-S ophthalmic solution",
+   "ingredient": "timolol maleate＋tafluprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026770號"
+  },
+  {
+   "brand": "複方舒壓坦點眼液 DUOTRAV eye drops, solution",
+   "ingredient": "timolol＋travoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024766號"
+  },
+  {
+   "brand": "\"五福\" 特視眼藥水（泰百黴素）３毫克/毫升 TOBRAMYCIN OPHTHALMIC SOLUTION 3MG/ML \"WU-FU\"",
+   "ingredient": "tobramycin",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第034071號"
+  },
+  {
+   "brand": "“麥迪森”特百欣眼藥水 0.3% Tobacin Eye Drops 0.3%“MEDICINE”(Tobramycin)",
+   "ingredient": "tobramycin",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第055260號"
+  },
+  {
+   "brand": "百福眼藥水0.3% BIOMICIN OPHTHALMIC SOLUTION 0.3%",
+   "ingredient": "tobramycin",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第042823號"
+  },
+  {
+   "brand": "\"應元\" 康明眼藥水 0.3% KAMIN EYE DROPS 0.3% \"Y.Y.\"",
+   "ingredient": "tobramycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045293號"
+  },
+  {
+   "brand": "\"派頓\"多安欣眼藥水 ０．３％ TOCIN OPHTHALMIC SOLUTION 0.3% \"PATRON\"",
+   "ingredient": "tobramycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第044208號"
+  },
+  {
+   "brand": "\"瑞安\" 麗明眼藥水３公絲/公撮（泰百黴素） CLEO EYE DROP 3MG/ML (TOBRAMYCIN) \"PURZER\"",
+   "ingredient": "tobramycin (sulfate)",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第033968號"
+  },
+  {
+   "brand": "參天極滴晰睛眼藥水 Sante Medical Active",
+   "ingredient": "tocopherol acetate alpha d-＋aminocaproic acid epsilon-＋potassium l-aspartate＋chondroitin sulfate sodium (eq to sodium chondroitin sulfate )＋taurine (eq to 2-aminoethane sulfonic acid)＋retinol palmitate＋neostigmine methylsulfate＋chlorpheniramine maleate＋tetrahydrozoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027567號"
+  },
+  {
+   "brand": "全平坦點眼液0.004% Traptan Ophthalmic Solution 0.004%",
+   "ingredient": "travoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059689號"
+  },
+  {
+   "brand": "易舒壓點眼液 0.003% IZBA 30 ug/ml Eye Drops, Solution",
+   "ingredient": "travoprost",
+   "device": "無菌眼用液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026678號"
+  },
+  {
+   "brand": "舒波特眼藥水0.004% Travonoprost Ophthalmic Solution 0.004%",
+   "ingredient": "travoprost",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059687號"
+  },
+  {
+   "brand": "\"五福\"特必邁眼藥水10毫克/毫升(挫匹卡邁) TROPICAMIDE OPHTHALMIC SOLUTION 10MG/ML \"WU-FU\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第035600號"
+  },
+  {
+   "brand": "\"杏輝\"露光眼藥水１０毫克/毫升（挫匹卡邁） Sintropic Ophthalmic Solution 10mg/Ml \"Snphar\"(Tropicamide)",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第061858號"
+  },
+  {
+   "brand": "\"杏輝\"露光點眼液５毫克/毫升（挫匹卡邁） SINTROPIC OPHTHALMIC SOLUTION 5MG/ML \"SINPHAR\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第037866號"
+  },
+  {
+   "brand": "\"派頓\"瞳必康眼藥水 １．０％ TROPICAN OPHTHALMIC SOLUTION 1.0% \"PATRON\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第044503號"
+  },
+  {
+   "brand": "\"溫士頓\" 視必康點眼液 SUBICAN OPHTHALMIC SOLUTION \"WINSTON\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第047398號"
+  },
+  {
+   "brand": "\"麥迪森\" 眼亮眼藥水0.5% BETTER EYE DROPS 0.5% (TROPICAMIDE)",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第047291號"
+  },
+  {
+   "brand": "“應元”必康眼藥水0.5% Picon Eye Drops 0.5% “Y.Y.”",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043601號"
+  },
+  {
+   "brand": "“派頓”瞳必康眼藥水 0.5% Tropican Ophthalmic Solution 0.5%“Patron”",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048793號"
+  },
+  {
+   "brand": "樂視明點眼液 LOSEMIN EYE DROPS \"OASIS\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第007715號"
+  },
+  {
+   "brand": "每瞳令－明點眼液 MYDRIN-M",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥輸字第007107號"
+  },
+  {
+   "brand": "特必邁眼藥水０．５％（挫匹卡邁） TROPICAMIDE OPHTHALMIC SOLUTION 0.5% \"WU FU\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第029244號"
+  },
+  {
+   "brand": "特必邁眼藥水４公絲/公撮（挫匹卡邁） TROPICAMIDE OPHTHALMIC SOLUTION 4MG/ML \"WU-FU\"",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第035597號"
+  },
+  {
+   "brand": "眼亮佳眼藥水0.5% Beter-free Eye Drops 0.5% (Tropicamide)",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第059053號"
+  },
+  {
+   "brand": "通得明眼藥水 0.5% Topimide Ophthalmic Solution 0.5% (Tropicamide)",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第047641號"
+  },
+  {
+   "brand": "通得明眼藥水1% Topimide Ophthalmic Solution 1% (Topicamide)",
+   "ingredient": "tropicamide",
+   "device": "點眼液劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第048431號"
+  },
+  {
+   "brand": "睫舒瞳眼藥水 Tropica-P",
+   "ingredient": "tropicamide＋phenylephrine hydrochloride",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061886號"
+  },
+  {
+   "brand": "明亮眼藥水 MEI-LIAN EYE SOLUTION",
+   "ingredient": "zinc sulfate 7h2o＋taurine (eq to 2-aminoethane sulfonic acid)＋chlorpheniramine maleate＋neostigmine methylsulfate＋vitamin a＋chondroitin sulfuric acid (sodium)＋aspartate potassium magnesium",
+   "device": "點眼液劑｜處方藥",
+   "licenseNo": "衛署藥製字第027479號"
+  },
+  {
+   "brand": "新一點靈晶靚點眼液 \"New I-Ten-Rin\" Twinkle eye drops",
+   "ingredient": "zinc sulfate heptahydrate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061051號"
+  },
+  {
+   "brand": "樂敦勁眼藥水 Rohto Zi b Ophthalmic Liquids and Solutions",
+   "ingredient": "zinc sulfate hydrate＋potassium l-aspartate＋tetrahydrozoline hcl＋pyridoxine hydrochloride＋neostigmine methylsulfate＋chlorpheniramine maleate",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025660號"
+  },
+  {
+   "brand": "\"派頓\"保麗晶眼藥水 Pro-flash eye drop \"Patron\"",
+   "ingredient": "zinc sulfate＋aspartate potassium magnesium l- ( eq to magnesium potassium l-aspartate)＋allantoin＋neostigmine methylsulfate＋naphazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第022488號"
+  },
+  {
+   "brand": "\"派頓\"保滴明點眼液 PATEARMINE EYE DROPS \"PATRON\"",
+   "ingredient": "zinc sulfate＋naphazoline hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第043457號"
+  },
+  {
+   "brand": "舒敏明眼藥水 SUMINM EYE LOTION \"C.M.\"",
+   "ingredient": "zinc sulfate＋taurine (eq to 2-aminoethane sulfonic acid)＋mafenide (homosulfamine)＋procaine hcl",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第027760號"
+  },
+  {
+   "brand": "達靈眼藥水 DAR-LING EYE DROPS",
+   "ingredient": "zinc sulfate＋vitamin a＋chlorpheniramine maleate＋aspartate potassium l- (eq to potassium l-aspartate)＋aspartate magnesium l-",
+   "device": "點眼液劑｜指示藥",
+   "licenseNo": "衛署藥製字第032714號"
+  }
+ ]
+}

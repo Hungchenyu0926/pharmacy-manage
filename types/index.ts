@@ -82,6 +82,55 @@ export interface DrugCheckResult {
   disclaimer: string;
 }
 
+// ===== 特殊劑型衛教 =====
+export interface DosageBrand {
+  brand: string;          // 中英文品名（依許可證）
+  ingredient: string;     // 成分
+  device: string;         // 裝置／劑型類型
+  licenseNo: string;      // 許可證字號
+}
+
+export interface DosageForm {
+  slug: string;
+  title: string;
+  summary: string;
+  status: 'draft' | 'reviewed';   // 草稿／藥師已審核
+  version: string;                 // 內容版本日期 YYYY-MM-DD
+  image?: string;                  // 裝置插圖（public 底下路徑，AI 生成原創圖）
+  references?: { label: string; org: string; file: string }[];             // 醫院衛教單張 PDF（藥師參考）
+  videos?: { label: string; url: string; lang: string; source: string }[]; // 操作衛教影片
+  pharmacist: {
+    steps: string[];
+    mistakes: string[];
+    storage: string[];
+    disposal: string[];
+    redFlags: string[];
+    teachBack: string[];
+  };
+  // 民眾衛教單：zh 必填；其他語言可缺（缺的語言不顯示在切換選單）
+  handout: { zh: HandoutText } & Partial<Record<Exclude<HandoutLang, 'zh'>, HandoutText>>;
+  brands: DosageBrand[];
+  brandsCheckedAt: string;         // TFDA 查證日期，空字串＝尚未查證
+  sources: { label: string; url: string }[];
+}
+
+export type HandoutLang = 'zh' | 'en' | 'vi' | 'id' | 'th' | 'tl';
+
+export interface HandoutText {
+  title: string;
+  steps: string[];
+  tips: string[];
+  whenToAsk: string[];
+  translation?: 'ai' | 'reviewed';  // 非中文：AI 翻譯／母語人士已校對
+}
+
+export interface DosageCategory {
+  slug: string;
+  title: string;
+  desc: string;
+  forms: DosageForm[];             // 空陣列＝準備中
+}
+
 // ===== API 回應格式 =====
 export interface ApiResponse<T> {
   success: boolean;

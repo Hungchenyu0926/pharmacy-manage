@@ -1,0 +1,419 @@
+{
+ "checkedAt": "2026-12-01",
+ "brands": [
+  {
+   "brand": "芬司得陰道栓劑 FEMSTAT VAGINAL SUPPOSITORY",
+   "ingredient": "butoconazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第032378號"
+  },
+  {
+   "brand": "克路淨栓劑 CHLOTIN VAGINAL SUPPOSITORIES \"YUNG SHIN\"",
+   "ingredient": "carbarsone＋benzethonium chloride＋chloramphenicol",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029726號"
+  },
+  {
+   "brand": "\"寶齡\" 可麗達陰道乳膏 CLINDA VAGINAL CREAM \"PBF\"",
+   "ingredient": "clindamycin",
+   "device": "陰道用乳膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第046139號"
+  },
+  {
+   "brand": "\"大豐\"樂樂陰道錠100毫克 Lo-Lo Vaginal Tablets 100mg \"T.F.\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥製字第060478號"
+  },
+  {
+   "brand": "\"大豐\"樂樂陰道錠200毫克 Lo-Lo Vaginal Tablets 200mg \"T.F.\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥製字第060477號"
+  },
+  {
+   "brand": "\"榮民\" 克黴樂陰道錠500毫克（克氯黴唑） CLOMAZOLE VAGINAL TABLETS 500MG (CLOTRIMAZOLE) \"VPP\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第040974號"
+  },
+  {
+   "brand": "\"永信\"淨沒黴陰道錠100毫克 Clinbeauty Vaginal Tablets 100mg \"Yung Shin\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥製字第060255號"
+  },
+  {
+   "brand": "\"汎生\"克催瑪汝陰道錠５００毫克（克催瑪汝） CLOTRIMAZOLE VAG. TAB. (CLOTRIMAZOLE) \"PANBIOTIC\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第032267號"
+  },
+  {
+   "brand": "\"瑞士\"康得淨膣錠100毫克（克催瑪汝） KANEZIN VAGINAL TABLETS 100MG \"SWISS\" (CLOTRIMAZOLE)",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第026234號"
+  },
+  {
+   "brand": "\"皇佳\" 婦淨喜陰道錠２００公絲（克摧瑪汝） FASTIN VAGINAL TABLETS 200MG (CLOTRIMAZOLE)",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第026563號"
+  },
+  {
+   "brand": "\"約克\"婦可淨膣錠１００毫克 FUCODINE VAGINAL TABLETS 100MG \"Y.K.\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第024730號"
+  },
+  {
+   "brand": "\"衛達\"可挫黴陰道栓劑200毫克 Clotrimax Vaginal Suppositories 200mg \"Weidar\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道栓劑｜處方藥",
+   "licenseNo": "衛部藥製字第061572號"
+  },
+  {
+   "brand": "〝瑞安〞袪黴陰道錠100毫克（克催瑪汝） CAMAZOLE VAGINAL TABLET 100MG (CLOTRIMAZOLE) \"PURZER\"",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第035169號"
+  },
+  {
+   "brand": "允消淨沒黴陰道錠500毫克 Winsolve Clinbeauty Vaginal Tablets 500mg",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜指示藥",
+   "licenseNo": "衛部藥製字第060150號"
+  },
+  {
+   "brand": "克黴樂陰道錠100毫克 CLOMAZOLE VAGINAL TABLETS 100MG",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第023169號"
+  },
+  {
+   "brand": "卡黴速停陰道錠５００毫克 CANESTEN 1 VAGINAL TABLETS",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜指示藥",
+   "licenseNo": "衛署藥輸字第017335號"
+  },
+  {
+   "brand": "潔諾速陰道錠500毫克 GYNOX VAGINAL TABLETS 500MG",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第047280號"
+  },
+  {
+   "brand": "黴可治陰道錠100毫克 Mikizol Vaginal Tablets 100mg",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥製字第059001號"
+  },
+  {
+   "brand": "黴可治陰道錠500毫克 Mikizol Vaginal Tablets 500mg",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜指示藥",
+   "licenseNo": "衛部藥製字第059899號"
+  },
+  {
+   "brand": "黴可清陰道錠200毫克(克催瑪汝) MEKECIN Vaginal Tablets 200mg (Clotrimazole)",
+   "ingredient": "clotrimazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第057859號"
+  },
+  {
+   "brand": "普力馬林陰道乳膏 PREMARIN VAGINAL CREAM",
+   "ingredient": "conjugated estrogen (ce) concentrate",
+   "device": "陰道用乳膏劑｜處方藥",
+   "licenseNo": "衛署藥輸字第019489號"
+  },
+  {
+   "brand": "茵若颯陰道栓劑 INTRAROSA Pessary",
+   "ingredient": "dehydroepiandrosterone sodium (sodium prasterone)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028205號"
+  },
+  {
+   "brand": "服密淨陰道錠 Fluomizin Vaginal Tablets",
+   "ingredient": "dequalinium chloride",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027702號"
+  },
+  {
+   "brand": "普洛舒定－益二型陰道錠 PROSTIN E2 VAGINAL TABLETS",
+   "ingredient": "dinoprostone",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥輸字第018215號"
+  },
+  {
+   "brand": "\"回春堂\"美可能陰道栓劑（亦可那挫） ECORIN VAGINAL SUPPOSITORY \"H.C.T.\" (ECONAZOLE)",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第023796號"
+  },
+  {
+   "brand": "\"培力\"益汝栓劑５０毫克 ECOVAL SUPPOSITORY 50MG \"P.L.\"",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第030538號"
+  },
+  {
+   "brand": "\"培力\"美汝栓劑１５０毫克（亦可那挫） ECOVALE SUPPOSITORIES 150 MG \"P.L.\" (ECONAZOLE)",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第038013號"
+  },
+  {
+   "brand": "\"大豐\"抗黴菌陰道栓劑150毫克 Fungicidon Vaginal Suppositories 150mg \"T.F.\"",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029213號"
+  },
+  {
+   "brand": "\"歐業\"宜克治陰道栓劑（亦可那挫） ECONAZOLE VAGINAL SUPPOSITORIES \"O.Y.\"",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第023664號"
+  },
+  {
+   "brand": "\"生達\"速樂陰道栓劑150毫克（亦可那挫） STAZOL VAG. SUPP. 150MG \"STANDARD\"(ECONAZOLE)",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第031976號"
+  },
+  {
+   "brand": "\"衛達\" 易樂潔陰道錠１５０毫克 ECOZOL VAGINAL TABLETS 150MG \"WEIDAR\" (ECONAZOLE)",
+   "ingredient": "econazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第028615號"
+  },
+  {
+   "brand": "剋黴栓劑１５０毫克（亦可那挫） ECONAZOLE NITRATE SUPPOSITORIES 150MG \"YUNG SHIN\"",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第025682號"
+  },
+  {
+   "brand": "惠皮安陰道栓劑１５０公絲（亦可那挫） PHEPIX VAGINAL SUPPOSITORY 150MG (ECONAZOLE)",
+   "ingredient": "econazole nitrate",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第025967號"
+  },
+  {
+   "brand": "益康娜陰道栓劑１５０毫克（亦可那挫） EKONA VAGINAL SUP. (ECONAZOLE)",
+   "ingredient": "econazole nitrate",
+   "device": "陰道栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第029755號"
+  },
+  {
+   "brand": "歐適達陰道栓劑０．５公絲 OVESTIN VAGINAL SUPPOSITORIES 0.5MG",
+   "ingredient": "estriol",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥輸字第019327號"
+  },
+  {
+   "brand": "薇詩婷陰道錠 Esvatin Vaginal Tablets",
+   "ingredient": "estriol",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥製字第059868號"
+  },
+  {
+   "brand": "\"黃氏\"培美爾陰道乳膏 Premare Vaginal Cream \"H.S.\"",
+   "ingredient": "estrogens conjugated",
+   "device": "陰道用乳膏劑｜處方藥",
+   "licenseNo": "衛部藥製字第060503號"
+  },
+  {
+   "brand": "\"派頓\"勝碘陰道栓劑２００毫克（普威隆碘） SAINT-IODINE VAGINAL SUPPOSITORIES 200MG \"PATRON\" (POVIDONE-IODINE)",
+   "ingredient": "iodine (povidone)",
+   "device": "栓劑｜指示藥",
+   "licenseNo": "衛署藥製字第027233號"
+  },
+  {
+   "brand": "\"一成\"婦樂淨陰道錠100毫克 Isoconazole Nitrate Vaginal Tablets 100mg \"SUC\"",
+   "ingredient": "isoconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥製字第059757號"
+  },
+  {
+   "brand": "\"瑞安\" 愛膚健陰道錠100毫克（艾索那挫） ISOGEN VAG. TABLET 100MG (ISOCONAZOLE) \"PURZER\"",
+   "ingredient": "isoconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第034061號"
+  },
+  {
+   "brand": "婦淨陰道錠１００公絲〝華興〞 LICOMILE VAGINAL TABLETS 100MG (ISOCONAZOLE) \"H.S.\"",
+   "ingredient": "isoconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第043459號"
+  },
+  {
+   "brand": "柔潔陰道錠１００公絲〝應元〞 ZOLGEN VAGINAL TABLETS 100MG \"Y.Y.\"",
+   "ingredient": "isoconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第044039號"
+  },
+  {
+   "brand": "安可治陰道栓劑 ALBOTHYL VAGINAL SUPPOSITORIES (OVULES)",
+   "ingredient": "meta-cresolsulfonic acid (policresulen)",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016229號"
+  },
+  {
+   "brand": "\"中美\" 愛潔栓劑 TRICHAZOL SUPPOSITORIES \"C.M.\"",
+   "ingredient": "metronidazole",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第006507號"
+  },
+  {
+   "brand": "\"嘉林\"脫利可膣錠 TRICO VAGINAL TABLETS\"C.L\"",
+   "ingredient": "metronidazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第018786號"
+  },
+  {
+   "brand": "\"大豐\" 滅菌佳得陰道栓劑500毫克 METROCIDE VAGINAL SUPPOSITORIES 500MG \"T.F.\"",
+   "ingredient": "metronidazole",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第042629號"
+  },
+  {
+   "brand": "\"應元\" 柔康陰道用凝膠0.75% ZOCON VAGINAL GEL 0.75%\"Y.Y\"",
+   "ingredient": "metronidazole",
+   "device": "陰道用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第046183號"
+  },
+  {
+   "brand": "\"華興\" 膣潔陰道錠５００公絲（硝基甲嘧唑乙醇） VAZOLE VAGINAL TABLETS 500MG \"H.S.\"",
+   "ingredient": "metronidazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第043899號"
+  },
+  {
+   "brand": "\"華興\"膣潔陰道錠250公絲(硝基甲嘧唑乙醇) VAZOLE VAGINAL TABLETS 250MG (METRONIDAZOLE)\"H.S.\"",
+   "ingredient": "metronidazole",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第032885號"
+  },
+  {
+   "brand": "“大豐”滅菌佳得陰道栓劑250毫克 Metrocide Vaginal Suppositories 250mg \"T.F.\"",
+   "ingredient": "metronidazole",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第013722號"
+  },
+  {
+   "brand": "婦美寧陰道用凝膠0.75% Formenin Vaginal Gel 0.75%",
+   "ingredient": "metronidazole",
+   "device": "陰道用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第047833號"
+  },
+  {
+   "brand": "服樂淨栓劑 FROTIN SUPPOSITORIES",
+   "ingredient": "metronidazole",
+   "device": "栓劑｜處方藥",
+   "licenseNo": "內衛藥製字第000847號"
+  },
+  {
+   "brand": "素女潔陰道用凝膠 SUTROL GEL-VAGINAL",
+   "ingredient": "metronidazole",
+   "device": "陰道用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第045386號"
+  },
+  {
+   "brand": "\"十全\"抗黴陰道錠100毫克（邁可那挫） ANTIFUNGAL VAGINAL TABLETS 100MG \"S.C.\" (MICONAZOLE)",
+   "ingredient": "miconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第025217號"
+  },
+  {
+   "brand": "\"強生\" 柔芬 陰道錠100毫克 JOPHUN VAGINAL TABLETS 100MG \"JOHNSON\"",
+   "ingredient": "miconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第048441號"
+  },
+  {
+   "brand": "\"永信\"無黴陰道錠（邁可那挫） ANTIFUNGAL VAGINAL TABLETS (MICONAZOLE) \"YUNG SHIN\"",
+   "ingredient": "miconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第020295號"
+  },
+  {
+   "brand": "\"長安\"淨黴黴陰道錠 CleanM.M.VAGINAL TABLETS 100MG (MICONAZOLE)”C.A.”",
+   "ingredient": "miconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第026501號"
+  },
+  {
+   "brand": "可寧陰道錠１００公絲（邁可那挫） GYNOMYCODERIN VAGINAL TABLETS 100MG (MICONAZOE NITRATE)",
+   "ingredient": "miconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第028341號"
+  },
+  {
+   "brand": "\"永信\"寧司泰定陰道錠 NYSTATIN VAGINAL TABLETS \"YUNG SHIN\"",
+   "ingredient": "nystatin",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第014596號"
+  },
+  {
+   "brand": "婦可安陰道錠10萬單位(耐絲菌素) FUKEAN Vaginal Tablets 100,000units (Nystatin)",
+   "ingredient": "nystatin",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第057924號"
+  },
+  {
+   "brand": "“培力”保理寧陰道栓劑 Polinin vaginal suppositories“P.L.”",
+   "ingredient": "polycresolsulfonate (policresulen)",
+   "device": "陰道栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第055238號"
+  },
+  {
+   "brand": "婦保淨陰道栓劑 FUBODYL Vaginal Suppositories",
+   "ingredient": "polycresolsulfonate (policresulen)",
+   "device": "陰道栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第047875號"
+  },
+  {
+   "brand": "艾娣陰道栓劑 ATYL Vaginal suppositories",
+   "ingredient": "polycresolsulfonate (policresulen)",
+   "device": "陰道栓劑｜處方藥",
+   "licenseNo": "衛署藥製字第047893號"
+  },
+  {
+   "brand": "好孕到8%陰道凝膠 Sopregnant 8% Vaginal Gel",
+   "ingredient": "progesterone",
+   "device": "陰道用凝膠劑｜處方藥",
+   "licenseNo": "衛部藥製字第061796號"
+  },
+  {
+   "brand": "希可捷陰道栓劑400毫克 CYCLOGEST 400mg PESSARIES",
+   "ingredient": "progesterone",
+   "device": "陰道栓劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028470號"
+  },
+  {
+   "brand": "快孕隆8%陰道凝膠 CRINONE 8% PROGESTERONE VAGINAL GEL",
+   "ingredient": "progesterone",
+   "device": "陰道用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024078號"
+  },
+  {
+   "brand": "普捷生8%陰道凝膠 Progeson 8% Progesterone Vaginal Gel",
+   "ingredient": "progesterone",
+   "device": "陰道用凝膠劑｜處方藥",
+   "licenseNo": "衛部藥製字第060521號"
+  },
+  {
+   "brand": "安度孕陰道錠100毫克 Endometrin 100mg vaginal tablet",
+   "ingredient": "progesterone micronized",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026784號"
+  },
+  {
+   "brand": "達來陰道錠 ZALAIN VAGINAL TABLET",
+   "ingredient": "sertaconazole nitrate",
+   "device": "陰道錠｜處方藥",
+   "licenseNo": "衛署藥製字第044451號"
+  }
+ ]
+}

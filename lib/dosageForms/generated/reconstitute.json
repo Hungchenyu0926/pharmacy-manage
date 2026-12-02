@@ -1,0 +1,335 @@
+{
+ "checkedAt": "2026-12-01",
+ "brands": [
+  {
+   "brand": "安美西林 懸液用粉５０公絲/公撮〝汎生〞 AMOXICILLIN POWDER FOR ORAL SUSPENSION 50MG/ML \"PANBIOTIC\"",
+   "ingredient": "amoxicillin",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第043471號"
+  },
+  {
+   "brand": "必百欣口服糖漿用粉劑 31.25 公絲／公撮 ANBICYN POWDER FOR SYRUP 31.25MG/ML",
+   "ingredient": "amoxicillin (as trihydate)＋clavulanic acid",
+   "device": "糖漿用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第045379號"
+  },
+  {
+   "brand": "\"永豐\"萬博黴素懸液用粉（安莫西林） AMOLIN POWDER FOR ORAL SUSPENSION (AMOXICILLIN)",
+   "ingredient": "amoxicillin (trihydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第036160號"
+  },
+  {
+   "brand": "優克黴素懸液用顆粒２５０公絲/５公撮（安莫西林） GEMOX GRANULES FOR ORAL SUSPENSION 250MG/5ML (AMOXICILLINE) \"GENTLE\"",
+   "ingredient": "amoxicillin (trihydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第030574號"
+  },
+  {
+   "brand": "施黴素口服懸浮液用粉 SUPERCILLIN POWDER FOR ORAL SUSPENSION \"VPP\"",
+   "ingredient": "amoxicillin (trihydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第018098號"
+  },
+  {
+   "brand": "安蒙西林口服懸液用粉劑２５公絲/公撮（三水合安莫西林） AMOXICILLIN POWDER FOR ORAL SUSPENSION 25MG/ML (AMOXICILLIN TRIHYDRATE)",
+   "ingredient": "amoxicillin trihydrate",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第044169號"
+  },
+  {
+   "brand": "萬博黴懸液用粉５０公絲/公撮（安莫西林） AMOLIN POWDER FOR ORAL SUSPENSION 50MG/ML (AMOXICILLIN)",
+   "ingredient": "amoxicillin trihydrate",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第041628號"
+  },
+  {
+   "brand": "諾快寧 口服懸液用粉劑 312.5毫克/ 5毫升 CURAM POWDER FOR ORAL SUSPENSION 312.5MG/5ML",
+   "ingredient": "amoxicillin trihydrate＋clavulanate potassium",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022931號"
+  },
+  {
+   "brand": "雙合黴素糖漿用粉劑 ３１．２５公絲/公撮 SOONMELT POWDER FOR SYRUP 31.25MG/ML",
+   "ingredient": "amoxicillin＋clavulanic acid",
+   "device": "糖漿用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第044123號"
+  },
+  {
+   "brand": "雙合黴素糖漿用粉劑62.5公絲/公撮 SOONMELT POWDER FOR SYRUP 62.5MG/ML",
+   "ingredient": "amoxicillin＋clavulanic acid",
+   "device": "糖漿用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第044034號"
+  },
+  {
+   "brand": "安比西林口服懸浮液用粉 AMPICILLIN POWDER FOR ORAL SUSPENSION \"VPP\"",
+   "ingredient": "ampicillin (trihydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第013198號"
+  },
+  {
+   "brand": "釋磷善口服懸液用粉劑 Nophos powder for oral suspension",
+   "ingredient": "anhydrous sevelamer carbonate",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛部藥製字第058967號"
+  },
+  {
+   "brand": "磷減樂口服懸液用粉劑 Renvela powder for oral suspension",
+   "ingredient": "anhydrous sevelamer carbonate＋anhydrous sevelamer carbonate",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025733號"
+  },
+  {
+   "brand": "菌巴達懸液用粉 47.78 毫克/公克 Azithrom Powder for Oral Suspension",
+   "ingredient": "azithromycin dihydrate",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第055554號"
+  },
+  {
+   "brand": "日舒懸液用粉47.78毫克/公克 ZITHROMAX POWDER FOR ORAL SUSPENSION",
+   "ingredient": "azithromycin dihydrate＋azithromycin (as dihydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021830號"
+  },
+  {
+   "brand": "潰康友懸液用顆粒１公克/１．０２公克（斯克拉非） SUCA GRANULE FOR SUSPENSION 1GM/1.02GM(SUCRALFATE)",
+   "ingredient": "basic aluminum sucrose sulfate (sucralfate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第036041號"
+  },
+  {
+   "brand": "\"優良\"喀清糖漿用顆粒（鹽酸溴克辛） COUGHXIN DRY SYRUP (BROMHEXINE HYDROCHLORIDE)",
+   "ingredient": "bromhexine hcl",
+   "device": "糖漿用顆粒劑｜指示藥",
+   "licenseNo": "衛署藥製字第027929號"
+  },
+  {
+   "brand": "佳菲黴素懸液用顆粒２５０公絲/公克（西華克樂） KERFENMYCIN GRANULES FOR ORAL SUSPENSION 250MG/GM (CEFACLOR)",
+   "ingredient": "cefaclor",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第039048號"
+  },
+  {
+   "brand": "\"信東\" 賜福糖漿用顆粒２５公絲/公撮（西華克樂） CERO GRANULES FOR SYRUP 25MG/ML \"S.T.\" (CEFACLOR)",
+   "ingredient": "cefaclor (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第036575號"
+  },
+  {
+   "brand": "\"信東\" 賜福糖漿用顆粒５０公絲/公撮（西華克樂） CERO GRANULES FOR SYRUP 50MG/ML \"S.T.\" (CEFACLOR)",
+   "ingredient": "cefaclor (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第036574號"
+  },
+  {
+   "brand": "\"優良\"優可黴素口服懸液用顆粒７５毫克/毫升(頭孢可若) U-CLOR FOR ORAL SUSPENSION 75MG/ML \"U-LIANG\"",
+   "ingredient": "cefaclor (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第043984號"
+  },
+  {
+   "brand": "賜福樂素口服懸液用顆粒25毫克/毫升 CEFACLOR FOR ORAL SUSPENSION 25MG/ML \"SCB\"",
+   "ingredient": "cefaclor (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第040659號"
+  },
+  {
+   "brand": "\"優良\"優克黴素口服懸液用粉劑125毫克/5毫升（西華卓西） UCEFA FOR ORAL SUSPENSION 125MG/5ML (CEFADROXIL)\"U.L.\"",
+   "ingredient": "cefadroxil (monohydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第026986號"
+  },
+  {
+   "brand": "\"優良\"優克黴素口服懸液用粉劑２５０毫克/５毫升（西華卓西） UCEFA FOR ORAL SUSPENSION 250MG/5ML (CEFADROXIL)",
+   "ingredient": "cefadroxil (monohydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第026629號"
+  },
+  {
+   "brand": "\"永信\"多福黴素糖漿用顆粒（西華卓西） CEFADROXIL GRANULE FOR SYRUP \"YUNG SHIN\"",
+   "ingredient": "cefadroxil (monohydrate)",
+   "device": "糖漿用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第030965號"
+  },
+  {
+   "brand": "賜福力欣糖漿用顆粒 CEPHALEXIN GRANULES FOR SYRUP \"S.T.\"",
+   "ingredient": "cephalexin",
+   "device": "糖漿用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第015659號"
+  },
+  {
+   "brand": "\"優良\"優力黴素口服懸液用顆粒（賜福力欣） ULEXIN FOR ORAL SUSPENSION (CEPHALEXIN)",
+   "ingredient": "cephalexin (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第017280號"
+  },
+  {
+   "brand": "\"優良\"優力黴素口服懸濁液用顆粒２５０毫克（賜福力欣） ULEX FOR ORAL SUSPENSION 250MG (CEPHALEXINE)",
+   "ingredient": "cephalexin (monohydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第021619號"
+  },
+  {
+   "brand": "信立克糖漿用顆粒２５０公絲（賜福力欣）〝信東〞 SINLEX GRANULES FOR DRY SYRUP 250MG \"S.T.\"",
+   "ingredient": "cephalexin (monohydrate)",
+   "device": "糖漿用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第034946號"
+  },
+  {
+   "brand": "樂法勝口服懸液用顆粒２５０公絲/５公撮（賜福力欣） LOFAXIN GRANULES FOR ORAL SUSPENSION 250MG/5ML (CEPHALEXIN) \"GENTLE\"",
+   "ingredient": "cephalexin (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第030575號"
+  },
+  {
+   "brand": "\"優良\"優力黴素口服懸液用粉劑５００毫克（賜福力欣） ULEXIN FOR ORAL SUSPENSION 500MG (CEPHALEXIN)",
+   "ingredient": "cephalexin monohydrate",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第031142號"
+  },
+  {
+   "brand": "\"政德\" 力復懸液用顆粒５０公絲/公撮（西華定） TOPCEF GRANULES FOR ORAL SUSPENSION 50MG/ML (CEPHRADINE)",
+   "ingredient": "cephradine (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第038848號"
+  },
+  {
+   "brand": "\"汎生\" 施保叮 懸液用顆粒２５０毫克/5毫升 PODIN FOR ORAL SUSPENSION 250MG/5ML \"PANBIOTIC\"",
+   "ingredient": "cephradine (monohydrate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第043655號"
+  },
+  {
+   "brand": "\"生達\" 賜華定懸液用粉５００毫克/５毫升（西華定） CEFADIN SUSPENSION 500MG/5ML \"STANDARD\"(CEPHRADINE)",
+   "ingredient": "cephradine (monohydrate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第032269號"
+  },
+  {
+   "brand": "康胃寧懸浮液40毫克/毫升 GASTRIN ORAL SUSPENSION 40MG/ML",
+   "ingredient": "cimetidine",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第039435號"
+  },
+  {
+   "brand": "安滅菌糖漿用粉劑457毫克/5毫升 AUGMENTIN SYRUP 457MG/5ML",
+   "ingredient": "clavulanate potassium＋amoxicillin (trihydrate)",
+   "device": "糖漿用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022447號"
+  },
+  {
+   "brand": "安滅菌糖漿用粉劑 AUGMENTIN FOR SYRUP",
+   "ingredient": "clavulanic acid＋amoxicillin",
+   "device": "糖漿用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第018433號"
+  },
+  {
+   "brand": "\"優良\"安清敏糖漿用顆粒（塞浦希） ANTISEMIN DRY SYRUP (CYPROHEPTADINE)",
+   "ingredient": "cyproheptadine hcl",
+   "device": "糖漿用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第021731號"
+  },
+  {
+   "brand": "舒腹寧 口服懸液用粉劑 SMECTA, powder for oral suspension",
+   "ingredient": "dioctahedral smectite＋dioctahedral smectite",
+   "device": "口服懸液用粉劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028172號"
+  },
+  {
+   "brand": "舒腹達口服懸液用粉劑 SMECTA, POWDER FOR ORAL SUSPENSION",
+   "ingredient": "dioctahedral smectite＋dioctahedral smectite",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023349號"
+  },
+  {
+   "brand": "\"紐約\" 紅黴素乾甜乳 R-MYCIN DRY SYRUP",
+   "ingredient": "erythromycin (estolate)",
+   "device": "糖漿用顆粒劑｜處方藥",
+   "licenseNo": "內衛藥製字第012960號"
+  },
+  {
+   "brand": "安利黴素懸濁用顆粒 ERYMYCIN GRANULES FOR SUSPENSION",
+   "ingredient": "erythromycin (estolate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "內衛藥製字第000938號"
+  },
+  {
+   "brand": "毅力黴素口服懸浮液用粉（紅絲菌素月桂硫酸醯） ERYMYCIN (ERYTHROMYCIN ESTOLATE) FOR ORAL SUSPENSION \"VPP\"",
+   "ingredient": "erythromycin (estolate)",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第028982號"
+  },
+  {
+   "brand": "雅黴素乾糖漿 ERYMYCIN DRY SYRUP",
+   "ingredient": "erythromycin (estolate)",
+   "device": "糖漿用粉劑｜處方藥",
+   "licenseNo": "內衛藥製字第008234號"
+  },
+  {
+   "brand": "紅安素懸浮液用顆粒（紅絲菌素乙基琥珀酸醯） ERYSROCIN GRANULES FOR ORAL SUSPENSION (ERYTHROMYCIN ETHYLSUCCINATE)",
+   "ingredient": "erythromycin (ethylsuccinate)",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第021101號"
+  },
+  {
+   "brand": "整你腸糖漿用顆粒 ZENRYZAN DRY SYRUP \"SENTAI\"",
+   "ingredient": "ethacridine lactate monohydrate (acrinol)＋berberine tannate",
+   "device": "糖漿用顆粒劑｜指示藥",
+   "licenseNo": "衛署藥製字第027295號"
+  },
+  {
+   "brand": "復抑諾懸液用粉40毫克/毫升 Fluzole powder for oral suspension 40mg/ml",
+   "ingredient": "fluconazole",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛部藥製字第060217號"
+  },
+  {
+   "brand": "\"國嘉\"寶淨口服懸液用粉劑10g BowLax 10g \"Kojar\"",
+   "ingredient": "macrogol 4000＋macrogol 4000",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛部藥製字第060864號"
+  },
+  {
+   "brand": "滅菌靈懸液用粉劑１０萬單位/毫升（耐絲菌素） MYCOSTATIN FOR ORAL SUSPENSION 100,000 UNITS/ML (NYSTATIN)",
+   "ingredient": "nystatin",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥製字第034904號"
+  },
+  {
+   "brand": "速剋流口服懸液用粉劑 Oseltamivir Phosphate for Oral Suspension-Lupin",
+   "ingredient": "oseltamivir phosphate",
+   "device": "懸液用粉劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027893號"
+  },
+  {
+   "brand": "腹樂疏口服懸液用粉劑 FORLAX 10G",
+   "ingredient": "polyethylene glycol 4000",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023462號"
+  },
+  {
+   "brand": "利控鉀口服懸液用粉劑10克 LOKELMA 10g Powder for Oral Suspension",
+   "ingredient": "sodium zirconium cyclosilicate",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028711號"
+  },
+  {
+   "brand": "利控鉀口服懸液用粉劑5克 LOKELMA 5g Powder for Oral Suspension",
+   "ingredient": "sodium zirconium cyclosilicate",
+   "device": "口服懸液用粉劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028710號"
+  },
+  {
+   "brand": "吉安克懸液用顆粒２００公絲/公克（喜黴素） THIANCOL GRANULES FOR ORAL SUSPENSION 200MG/GM(THIAMPHENICOL)",
+   "ingredient": "thiamphenicol",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第041385號"
+  },
+  {
+   "brand": "\"晟德\" 樂黴素懸濁液用顆粒 Leucomycin Granules for Suspension “Center”",
+   "ingredient": "triacetyl leucomycin",
+   "device": "懸液用顆粒劑｜處方藥",
+   "licenseNo": "衛署藥製字第044930號"
+  }
+ ]
+}
