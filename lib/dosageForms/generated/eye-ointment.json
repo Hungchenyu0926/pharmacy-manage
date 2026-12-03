@@ -1,0 +1,281 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "力克眼用軟膏 Devirus Ophthalmic Ointment",
+   "ingredient": "acyclovir",
+   "device": "眼用軟膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第049558號"
+  },
+  {
+   "brand": "迪威樂（艾賽可威）眼藥膏３％ DEVIRO OPHTHALMIC OINTMENT 3% (ACYCLOVIR)",
+   "ingredient": "acyclovir",
+   "device": "眼用軟膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第033738號"
+  },
+  {
+   "brand": "適妥品眼藥膏 ATROPINE EYE OINTMENT",
+   "ingredient": "atropine sulfate",
+   "device": "點眼膏劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第003948號"
+  },
+  {
+   "brand": "\"人人\"桿菌素眼軟膏 BACITRACIN OPHTHALMIC OINTMENT \"GCPC\"",
+   "ingredient": "bacitracin",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "內衛藥製字第009649號"
+  },
+  {
+   "brand": "點多好眼藥膏 NEOSONE OPHTHALMIC OINTMENT",
+   "ingredient": "betamethasone sodium phosphate＋neomycin (sulfate)",
+   "device": "眼用軟膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第009486號"
+  },
+  {
+   "brand": "博士倫愛特淚單劑量點眼凝膠 Artelac Lipid EDO Eye Drops",
+   "ingredient": "carbomer (carbopol 980 nf)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025922號"
+  },
+  {
+   "brand": "博士倫愛特淚眼用凝膠 ARTELAC NIGHTTIME EYE GEL",
+   "ingredient": "carbomer (carbopol 980 nf)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025921號"
+  },
+  {
+   "brand": "博士倫維帝斯眼用凝膠 Vidisic, eye gel",
+   "ingredient": "carbomer (carbopol 980 nf)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026273號"
+  },
+  {
+   "brand": "淚保舒眼用凝膠 Liposic eye gel",
+   "ingredient": "carbomer (carboxypolymethylene)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024330號"
+  },
+  {
+   "brand": "睛潤眼用凝膠 Ginsol Gel (Sterile Ophthalmic Gel)",
+   "ingredient": "carbomer (carboxypolymethylene)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第049459號"
+  },
+  {
+   "brand": "睛瑩眼用凝膠 Ginpol Gel",
+   "ingredient": "carbomer (carboxypolymethylene)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第048473號"
+  },
+  {
+   "brand": "維蒂斯眼用凝膠 Vidisic Gel",
+   "ingredient": "carbomer (carboxypolymethylene)",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021277號"
+  },
+  {
+   "brand": "卡特斯眼用凝膠 0.2% Vicemer Eye Gel 0.2%(Carbomer)",
+   "ingredient": "carbomer 940",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第055951號"
+  },
+  {
+   "brand": "\"綠洲\" 氯黴素眼藥膏 CHLORAMPHENICOL OPHTHALMIC OINTMENT",
+   "ingredient": "chloramphenicol",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第004490號"
+  },
+  {
+   "brand": "可利明眼藥膏1%(氯絲菌素) CHLORLYMIN OPHTHALMIC OINTMENT 1% (CHLORAMPHENICOL)",
+   "ingredient": "chloramphenicol",
+   "device": "眼用軟膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第046069號"
+  },
+  {
+   "brand": "\"聯邦\"氯四環素眼藥膏 CHLORTETRACYCLINE OINTMENT (OPHTHALMIC) \"UNION\"",
+   "ingredient": "chlortetracycline hcl",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第005592號"
+  },
+  {
+   "brand": "得舒捷眼用凝膠劑 DEXAGEL EYE DROPS",
+   "ingredient": "dexamethasone sodium phosphate",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023681號"
+  },
+  {
+   "brand": "舒可明眼用凝膠 Shucoming Eye Gel",
+   "ingredient": "dexamethasone sodium phosphate",
+   "device": "眼用凝膠劑｜處方藥",
+   "licenseNo": "衛署藥製字第054971號"
+  },
+  {
+   "brand": "可而爽明眼藥膏 COLSAMIN EYE OINTMENT",
+   "ingredient": "dexamethasone sodium phosphate＋neomycin (sulfate)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第006187號"
+  },
+  {
+   "brand": "可必妥眼藥膏 Cotobra Ophthalmic Ointment",
+   "ingredient": "dexamethasone＋tobramycin",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛部藥製字第059013號"
+  },
+  {
+   "brand": "點而明眼用凝膠劑 CORNEREGEL",
+   "ingredient": "dexpanthenol",
+   "device": "眼用凝膠劑｜指示藥",
+   "licenseNo": "衛署藥輸字第021271號"
+  },
+  {
+   "brand": "紅力素眼藥膏 Erythrocin Ophthalmic Ointment",
+   "ingredient": "erythromycin",
+   "device": "眼用軟膏劑｜處方藥",
+   "licenseNo": "衛部藥製字第059880號"
+  },
+  {
+   "brand": "紅黴素眼藥膏 ERYTHROMYCIN EYE OINTMENT",
+   "ingredient": "erythromycin (lactobionate)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第003871號"
+  },
+  {
+   "brand": "\"健喬\" 紅黴素眼藥膏 0.5% ERYTHROMYCIN OPHTHALMIC OINTMENT 0.5% \"SYNMOSA\"",
+   "ingredient": "erythromycin base",
+   "device": "眼用軟膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第047370號"
+  },
+  {
+   "brand": "艾目明眼藥膏 OPTIGENT EYE OINTMENT",
+   "ingredient": "gentamicin",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024376號"
+  },
+  {
+   "brand": "\"人人\"紫菌素眼用軟膏３公絲/公克 GENTAMYCIN OPHTH. OINTMENT 3MG/GM \"GCPC\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第025128號"
+  },
+  {
+   "brand": "抗耐黴素眼藥膏 GENTAMICIN OPHTHALMIC OINTMENT \"OASIS\"",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第011838號"
+  },
+  {
+   "brand": "漸得明眼藥膏 3 毫克/公克(硫酸紫菌素) GENDERMIN OPHTHALMIC OINTMENT 3MG/GM (GENTAMICIN SULFATE)",
+   "ingredient": "gentamicin (as sulfate)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第047124號"
+  },
+  {
+   "brand": "可氯松眼藥膏 CHLORSON EYE OINTMENT \"OASIS\"",
+   "ingredient": "hydrocortisone acetate＋chloramphenicol",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第022920號"
+  },
+  {
+   "brand": "“愛爾康比利時廠”淚膜眼藥膏 DURATEARS STERILE OPH OINT",
+   "ingredient": "mineral oil",
+   "device": "點眼膏劑｜指示藥",
+   "licenseNo": "衛署藥輸字第017121號"
+  },
+  {
+   "brand": "溫舒眼潤眼油 Wins-Eye Sterile Ophthalmic Oil",
+   "ingredient": "mineral oil＋mineral oil",
+   "device": "點眼膏劑｜指示藥",
+   "licenseNo": "衛署藥製字第057303號"
+  },
+  {
+   "brand": "\"溫士頓\" 比達爽眼用軟膏 BETASON-N EYE OINTMENT \"WINSTON\"",
+   "ingredient": "neomycin (sulfate)＋betamethasone",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第010478號"
+  },
+  {
+   "brand": "倍能邁新眼藥膏 BENEMYCIN EYE OINTMENT \"OASIS\"",
+   "ingredient": "neomycin (sulfate)＋betamethasone sodium phosphate",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第012393號"
+  },
+  {
+   "brand": "新比達爽眼用軟膏 NEO-BETASON EYE OINTMENT",
+   "ingredient": "neomycin (sulfate)＋betamethasone sodium phosphate",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第004974號"
+  },
+  {
+   "brand": "康體邁新眼藥膏 CODEMYCIN EYE OINTMENT",
+   "ingredient": "neomycin (sulfate)＋hydrocortisone acetate",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第003969號"
+  },
+  {
+   "brand": "眼用溫拿可通軟膏 EYE WINACORT OINTMENT \"WINSTON\"",
+   "ingredient": "neomycin (sulfate)＋triamcinolone acetonide",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第010414號"
+  },
+  {
+   "brand": "紐安必新眼軟膏 NEOBACIN OPHTHALMIC OINTMENT",
+   "ingredient": "neomycin sulfate＋bacitracin",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "內衛藥製字第011133號"
+  },
+  {
+   "brand": "欣舒敏眼藥膏 Cindecason Ophthalmic Ointment",
+   "ingredient": "neomycin sulfate＋dexamethasone sodium phosphate",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第047717號"
+  },
+  {
+   "brand": "目施妥眼藥膏 MAXITROL STERILE OPHTHALMIC OINTMENT",
+   "ingredient": "polymyxin b sulfate＋dexamethasone＋neomycin sulfate",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥輸字第016876號"
+  },
+  {
+   "brand": "\"健喬\"鹽酸四環素眼藥膏１％ TETRACYCLINE HCL OPHTHALMIC OINTMENT 1% \"SYNMOSA\"",
+   "ingredient": "tetracycline (hcl)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "內衛藥製字第016430號"
+  },
+  {
+   "brand": "鹽酸四環素眼藥膏 TETRACYCLINE EYE OINTMENT \"OASIS\"",
+   "ingredient": "tetracycline (hcl)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第003697號"
+  },
+  {
+   "brand": "\"人人\"鹽酸四環素眼藥膏 Tetracycline Hydrochloride Ophthalmic Ointment \"GCPC\"",
+   "ingredient": "tetracycline hcl (eq to tetracycline hydrochloride)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛部藥製字第058129號"
+  },
+  {
+   "brand": "“溫士頓”鹽酸四環素眼藥膏 Tetracycline Ophthalmic Ointment“Winston”",
+   "ingredient": "tetracycline hcl (eq to tetracycline hydrochloride)",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第052555號"
+  },
+  {
+   "brand": "百福眼藥膏 Biomicin Sterile Ophthalmic Ointment",
+   "ingredient": "tobramycin",
+   "device": "點眼膏劑｜處方藥",
+   "licenseNo": "衛署藥製字第049932號"
+  },
+  {
+   "brand": "\"綠洲\" 維他命Ａ眼藥膏 VITA A EYE OINTMENT \"OASIS\"",
+   "ingredient": "vitamin a",
+   "device": "點眼膏劑｜限醫師使用",
+   "licenseNo": "衛署藥製字第004156號"
+  },
+  {
+   "brand": "\"溫士頓\"維他命A眼藥膏 Vitamin A Eye Ointment \"Winston\"",
+   "ingredient": "vitamin a water miscible",
+   "device": "點眼膏劑｜限醫師使用",
+   "licenseNo": "衛部藥製字第059018號"
+  }
+ ]
+}

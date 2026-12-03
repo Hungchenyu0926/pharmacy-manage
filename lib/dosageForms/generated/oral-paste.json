@@ -1,0 +1,329 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "護汝免痛口內膏２０％（苯若卡因）〝 PANCAINE ORABASE 20% (BENZOCAINE) \"PANBIOTIC\"",
+   "ingredient": "benzocaine (ethyl aminobenzoate)",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第042625號"
+  },
+  {
+   "brand": "妙潔口內膏２０公絲/公克（卡變諾）〝溫士頓〞 MILDSIL ORABASE 20MG/GM (CARBENOXOLONE) \"WINSTON\"",
+   "ingredient": "carbenoxolone disodium",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第043620號"
+  },
+  {
+   "brand": "\"西德有機\"口舒爽口內膏２０毫克（卡變諾） CARBOXE ORABASE 20MG (CARBENOXOLONE) \"SHITEH\"",
+   "ingredient": "carbenoxolone sodium",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第026232號"
+  },
+  {
+   "brand": "\"黃氏\" 治炎寧口內膏 CARBENONE ORABASE \"H.S.\"",
+   "ingredient": "carbenoxolone sodium",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第046353號"
+  },
+  {
+   "brand": "明炎優口內膏2% Ming Yan You Orabase 2%",
+   "ingredient": "carbenoxolone sodium",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛部藥製字第059858號"
+  },
+  {
+   "brand": "\"三友\"膚博氏口內膏1毫克/公克(的剎美剎松) \"Sun You\" ORABASE 1mg/g (Dexamethasone)",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛部藥製字第058769號"
+  },
+  {
+   "brand": "\"元宙\" 衛斯口口內膏 WETHYCO ORABASE \"Y.C.\"",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第046136號"
+  },
+  {
+   "brand": "\"明德\" 愛口隆口內１膏公絲/公克（的剎美剎松） ACOLON ORABASE 1MG/G (DEXAMETHASONE) \"MEIDER\"",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第031317號"
+  },
+  {
+   "brand": "\"杏輝\"得舒口內膏0.1%(迪皮質醇) DEXA ORABASE 0.1% \"SINPHAR\" (DEXAMETHASONE)",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第042271號"
+  },
+  {
+   "brand": "\"松林\"口樂樂口內膏1毫克/公克(的剎美剎松) Koulele Orabase 1mg/g \"SOUNLIN\" (Dexamethasone)",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛部藥製字第058640號"
+  },
+  {
+   "brand": "\"汎生\"口得樂 口內膏０．１％（迪皮質醇） KODOLO ORABASE 0.1% (DEXAMETHASONE) \"PANBIOTIC\"",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第041691號"
+  },
+  {
+   "brand": "\"西德有機\"口舒霖口內膏 \"SHITEH\"Dexamate",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第026230號"
+  },
+  {
+   "brand": "元福口內膏 NEO SMILE ORABASE",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第045685號"
+  },
+  {
+   "brand": "口康欣口內膏0.1% EUXINC ORABASE 0.1%",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第037874號"
+  },
+  {
+   "brand": "口樂寧口內膏 Koulening Oralbase",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第056713號"
+  },
+  {
+   "brand": "口炎可舒口內膏1毫克 Coenkasu Oralbase 1mg",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第048842號"
+  },
+  {
+   "brand": "口炎寧口內膏 DEXALTIN ORAL PASTE",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥輸字第019122號"
+  },
+  {
+   "brand": "口炎舒口內膏（的剎美剎松） COYENSU IN ORABASE (DEXAMETHASONE)",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第022355號"
+  },
+  {
+   "brand": "口舒 口內膏０．１％（迪皮質醇） CORSUM ORALBASE 0.1% (DEXAMETHASONE)",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第043699號"
+  },
+  {
+   "brand": "微笑口內膏１公絲/公克〝溫士頓〞 SMILE ORABASE 1MG/GM \"WINSTON\"",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第043681號"
+  },
+  {
+   "brand": "樂微舒口內膏 Lavisol Oralbase",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛部藥製字第061470號"
+  },
+  {
+   "brand": "欣舒服口內膏(的剎美沙松)1毫克/公克 HINSUL orabase (Dexamethasone) 1mg/g",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛部藥製字第058758號"
+  },
+  {
+   "brand": "歐康口內膏 Oracure Orabase",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛部藥製字第058050號"
+  },
+  {
+   "brand": "滴口舒口內膏 1 毫克/公克 Dicos Oral Base 1 mg/gm",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第049106號"
+  },
+  {
+   "brand": "瘉嘴炎 口內膏1公絲公克 DRXALINE ORAL PASTE 1MGGM",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第046259號"
+  },
+  {
+   "brand": "舒口寧口內膏 0.1% Secoli Oral Paste 0.1%",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第049800號"
+  },
+  {
+   "brand": "舒得淨口內膏 0.1% SUPERDEX ORABASE 0.1%",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第046605號"
+  },
+  {
+   "brand": "親平口內膏0.1% ZINE ORABASE 0.1%",
+   "ingredient": "dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第045183號"
+  },
+  {
+   "brand": "\"生達\" 口益口內膏０．１％（迪皮質醇） KOSA ORABASE 0.1%\"STANDARD\"(DEXAMETHASONE)",
+   "ingredient": "dexamethasone acetate",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第040724號"
+  },
+  {
+   "brand": "\"派頓\" 特消口內膏0.1% Dema Orabase 0.1% \"Patron\"",
+   "ingredient": "dexamethasone＋dexamethasone＋dexamethasone",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第048624號"
+  },
+  {
+   "brand": "威樂寧口炎凝膠 Kamistad Gel",
+   "ingredient": "lidocaine hcl＋camomile flower extract (1:4-5)",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥輸字第024416號"
+  },
+  {
+   "brand": "\"美西\" 口康寧口內膠１公絲/公克（安西諾隆） CORKELIN ORAL GEL 1MG/GM \"M.S.\"(TRIAMCINOLONE)",
+   "ingredient": "triamcinolone (acetonide)",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第036084號"
+  },
+  {
+   "brand": "施美宜安朗口內膏１毫克/公克 C.B. Trialon Oral Paste 1mg/gm",
+   "ingredient": "triamcinolone (acetonide)",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第043248號"
+  },
+  {
+   "brand": "\"元宙\" 元克隆口內膏（安西諾隆） YECOLON ORABASE (TRIAMCINOLONE)",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第025504號"
+  },
+  {
+   "brand": "\"嘉林\" 安施克口內膏０．１％（丙酮特安皮質醇） AMCICORT IN ORABASE 0.1% (TRIAMCINOLONE ACETONIDE) \"CL\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第036858號"
+  },
+  {
+   "brand": "\"明德\" 適口樂口內膏１公絲/公克（安西諾隆） SCORO ORABASE 1MG/G (TRIAMCINOLONE) \"MEIDER\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第031651號"
+  },
+  {
+   "brand": "\"杏輝\" 寧康口內膠（安西諾隆） NINCORT ORAL GEL (TRIAMCINOLONE) \"SINPHAR\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第021981號"
+  },
+  {
+   "brand": "\"派頓\" 舒口口內膏１公絲／公克（丙酮特安皮質醇） TRACORT ORABASE 1MG/GM \"PATRON\"(TRIAMCINOLONE ACETONIDE)",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第037063號"
+  },
+  {
+   "brand": "\"瑞士\" 樂口舒口內膏 RUCOS ORAL BASE",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第025428號"
+  },
+  {
+   "brand": "\"瑞安\" 口潰舒口內膏１毫克/克（安西諾隆） Oralog Orabase 1mg/g \"Purzer\" (Triamcinolone)",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第033541號"
+  },
+  {
+   "brand": "\"生達\"速達康口內膏１公絲/公克（安西諾隆） STACORT DENTAL PASTE 1MG/G \"STANDARD\"(TRIAMCINOLONE)",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第031614號"
+  },
+  {
+   "brand": "\"華盛頓\"喜諾口內膏 CINOLONE ORABASE \"W.P.\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第043255號"
+  },
+  {
+   "brand": "''意欣''嘴有效口內膏 Oralfix ORAL BASE",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第057980號"
+  },
+  {
+   "brand": "利口炎口內膏（安西諾隆） LECORTIN ORAL BASE (TRIAMCINOLONE)",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第021887號"
+  },
+  {
+   "brand": "康可癒 口內膏 Kanheal Orabase",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛部藥製字第060366號"
+  },
+  {
+   "brand": "牙得安口內膏 0.1% Solon orabase 0.1%",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第048504號"
+  },
+  {
+   "brand": "益口樂口內膏 Yikoule orabase \"S.L.\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第035942號"
+  },
+  {
+   "brand": "舒口炎口內膏 1 毫克/ 公克 Shu Kou Yan oral paste 1mg/ g",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第051196號"
+  },
+  {
+   "brand": "袪炎口內膏１公絲/公克〝溫士頓〞 CHEER ORABASE 1MG/GM \"WINSTON\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第043602號"
+  },
+  {
+   "brand": "速舒口內膏０．１％（丙酮特安皮質醇）〝井田〞 SEU-SU ORAL BASE 0.1% (TRIAMCINOLONE ACETONIDE) \"Chinteng\"",
+   "ingredient": "triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第041732號"
+  },
+  {
+   "brand": "\"羅得\"愛口口內膏１公絲/公克（丙酮特安皮質醇） AYCO IN ORABASE 1MG/GM \"ROOT\" (TRIAMCINOLONE ACETONIDE)",
+   "ingredient": "triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第034089號"
+  },
+  {
+   "brand": "\"黃氏\" 舒炎寧口內膏 SUYENIN ORAL BASE \"H.S.\"",
+   "ingredient": "triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第046189號"
+  },
+  {
+   "brand": "口得安口內膏 Cortibond Orabase",
+   "ingredient": "triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide",
+   "device": "口內膏｜處方藥",
+   "licenseNo": "衛署藥製字第052122號"
+  },
+  {
+   "brand": "\"長安\"嘴破口內膏 Zuipo in Orabase",
+   "ingredient": "triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide＋triamcinolone acetonide",
+   "device": "口內膏｜指示藥",
+   "licenseNo": "衛署藥製字第027672號"
+  }
+ ]
+}

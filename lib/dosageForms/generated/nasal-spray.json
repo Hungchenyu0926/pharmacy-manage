@@ -1,0 +1,581 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "能伏鼻三價鼻噴式流感疫苗 FluMist Trivalent Flu Vaccine",
+   "ingredient": "a/switzerland/6849/2025(h1n1)(a/missouri/11/2025-like virus)＋b/perth/115/2025 (b/victoria lineage)(b/tokyo/eis13-175/2025-like virus)＋a/darwin/1369/2025 (h3n2)(a/darwin/1454/2025-like virus)",
+   "device": "鼻用噴液懸浮劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001286號"
+  },
+  {
+   "brand": "噴立停 鼻用噴液劑140微公克/劑量 Azetin Nasal Spray 140mcg/dose",
+   "ingredient": "azelastine hydrochloride",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048635號"
+  },
+  {
+   "brand": "愛鼻安鼻用噴液劑液 Azela Nasal Spray 0.1% W/V",
+   "ingredient": "azelastine hydrochloride",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047879號"
+  },
+  {
+   "brand": "欣輔寧137/50定量鼻用噴霧劑 Synfanas Nasal Spray",
+   "ingredient": "azelastine hydrochloride＋fluticasone propionate micronized",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛部藥製字第062105號"
+  },
+  {
+   "brand": "能伏鼻四價鼻噴式流感疫苗 FluMist Quadrivalent Flu Vaccine",
+   "ingredient": "b/phuket/3073/2013 (b/yamagata lineage)＋a/norway/31694/2022 (h1n1, a/victoria/4897/2022-like)＋a/norway/16606/2021 (h3n2, a/darwin/9/2021-like)＋b/austria/1359417/2021 (b/victoria lineage)-like virus",
+   "device": "鼻用噴液懸浮劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001283號"
+  },
+  {
+   "brand": "\"黃氏\"鼻康納鼻用噴液 ５０μＧ/ＳＰＲＡＹ BETONASE AQUEOUS NASAL SPRAY 50μG/SPRAY \"H.S.\"",
+   "ingredient": "beclomethasone dipropionate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第044299號"
+  },
+  {
+   "brand": "'' 黃氏\"倍康納鼻用噴液 Beclomase Aqueous Nasal Spray \" H.S.\"",
+   "ingredient": "beclomethasone dipropionate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048804號"
+  },
+  {
+   "brand": "倍樂水性噴鼻液42微公克/劑量 Belax Aqua Nasal Spray 42 mcg/dose",
+   "ingredient": "beclomethasone dipropionate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第041040號"
+  },
+  {
+   "brand": "倍樂水性噴鼻液１００微公克/劑量 BELAX AQUA NASAL SPRAY 100MCG/DOSE",
+   "ingredient": "beclomethasone dipropionate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第043574號"
+  },
+  {
+   "brand": "必可通噴鼻劑０．４２毫克/公克（貝克每松） BECOTON NASAL SPRAY 0.42MG/GM (BECLOMETHASONE) \"B&F\"",
+   "ingredient": "beclomethasone dipropionate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第039432號"
+  },
+  {
+   "brand": "鼻舒鼻用懸液劑100MCG/DOSE BECLOMET NASAL AQUA 100 MCG/DOSE NASAL SPRAY",
+   "ingredient": "beclomethasone dipropionate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第020454號"
+  },
+  {
+   "brand": "\"元宙\"鼻通暢鼻用噴液劑 Nasflow Nasal Spray \"Y.C.\"",
+   "ingredient": "benzalkonium chloride＋chlorpheniramine maleate＋naphazoline hcl",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061093號"
+  },
+  {
+   "brand": "心安鼻舒鼻噴劑 Taiyo Rhinitis Spray Alpha",
+   "ingredient": "benzalkonium chloride＋naphazoline hydrochloride＋chlorpheniramine maleate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第027184號"
+  },
+  {
+   "brand": "\"大豐\"鼻速通噴鼻液 BISTON NASAL SOLUTION \"T.F.\"",
+   "ingredient": "benzethonium chloride＋naphazoline hcl＋chlorpheniramine maleate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第033483號"
+  },
+  {
+   "brand": "\"強生\" 適鼻能 鼻腔定量噴液劑64微公克/劑量 BUNO NASAL AQUA 64ug/dose \"JOHNSON\"",
+   "ingredient": "budesonide",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048636號"
+  },
+  {
+   "brand": "\"生達\" 力明鼻腔定量噴液劑５０微公絲＼劑量 (亞丁皮質醇) ALLERCORT NASAL AQUA 50μG/DOSE \"STANDARD\" (BUDESONIDE)",
+   "ingredient": "budesonide",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045447號"
+  },
+  {
+   "brand": "“衛達”鼻得順 鼻腔定量噴液劑 100 微克/劑量 Budeson Aqua Nasal Spray 100 mcg/dose“Weidar”",
+   "ingredient": "budesonide",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第051392號"
+  },
+  {
+   "brand": "舒可鼻 鼻腔定量噴液劑 2毫克/毫升 Budesonide Nasal Spray 2mg/mL",
+   "ingredient": "budesonide",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第049075號"
+  },
+  {
+   "brand": "悅寧 鼻腔定量噴液劑32微公克/劑量 BESONIN AQUA NASAL SPRAY 32 UG/DOSE",
+   "ingredient": "budesonide micronized",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046637號"
+  },
+  {
+   "brand": "碧適清 鼻腔定量噴液劑50微公克/劑量 BESONIN AQUA NASAL SPRAY 50MCG/DOSE",
+   "ingredient": "budesonide micronized",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045719號"
+  },
+  {
+   "brand": "碧適清鼻腔定量噴液劑100微公克/劑量 BESONIN AQUA NASAL SPRAY 100mcg/dose",
+   "ingredient": "budesonide micronized",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第045485號"
+  },
+  {
+   "brand": "碧適清鼻腔定量噴液劑64微公克/劑量 Besonin Aqua Nasal spray 64mcg/dose",
+   "ingredient": "budesonide micronized",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060313號"
+  },
+  {
+   "brand": "海必適鼻腔定量噴液劑64微公克/劑量 HEBIS AQUA NASAL SPRAY 64 mcg/dose",
+   "ingredient": "budesonide micronized＋budesonide micronized",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046639號"
+  },
+  {
+   "brand": "\"美時\" 全妥 噴鼻液10毫克/毫升 BUTARO NASAL SPRAY 10MG/ML \"LOTUS\"",
+   "ingredient": "butorphanol tartrate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第046641號"
+  },
+  {
+   "brand": "鼻通噴液劑 NAZAL SPRAY",
+   "ingredient": "chlorpheniramine maleate＋chlorpheniramine maleate＋naphazoline hcl＋naphazoline hcl＋benzalkonium chloride＋benzalkonium chloride",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛署藥製字第032860號"
+  },
+  {
+   "brand": "雪之元噴鼻液 YUKINOMOTO NASAL SPRAY",
+   "ingredient": "chlorpheniramine maleate＋lidocaine＋naphazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024908號"
+  },
+  {
+   "brand": "\"派頓\"浠樂通點鼻液 SILETONG NASAL DROPS \"PATRON\"",
+   "ingredient": "chlorpheniramine maleate＋naphazoline hcl",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛署藥製字第014320號"
+  },
+  {
+   "brand": "\"近江兄弟\"鼻立通噴液 BILITON NASAL SPRAY \"O.B.\"",
+   "ingredient": "chlorpheniramine maleate＋naphazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第039047號"
+  },
+  {
+   "brand": "寧疤寧黑圓圈噴鼻劑 080 BLACK SHADOW NASAL SPRAYS",
+   "ingredient": "chlorpheniramine maleate＋naphazoline hcl",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛署藥製字第032148號"
+  },
+  {
+   "brand": "甕鼻寧點鼻液 ANPYL SOLUTION",
+   "ingredient": "chlorpheniramine maleate＋naphazoline hcl",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛署藥製字第041371號"
+  },
+  {
+   "brand": "\"黃氏\" 敏保鼻用噴液劑 Cromyn Nasal Spray \"H.S.\"",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047809號"
+  },
+  {
+   "brand": "艾麗鼻用噴液劑２．８ＭＧ/ＳＰＲＡＹ ALLERGOCROM NASAL SPRAY SOLUTION 2.8MG/SPRAY",
+   "ingredient": "cromolyn sodium (eq to sodium cromoglicate)(eq to sodium cromoglycate)",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021824號"
+  },
+  {
+   "brand": "迷你寧鼻腔噴霧劑１０ＵＧ／ＤＯＳＥ MINIRIN NASAL SPRAY 10 UG/DOSE",
+   "ingredient": "desmopressin acetate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第021874號"
+  },
+  {
+   "brand": "維圖可鼻噴劑10毫克 Valtoco (diazepam nasal spray) 10 mg",
+   "ingredient": "diazepam",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029015號"
+  },
+  {
+   "brand": "維圖可鼻噴劑5毫克 Valtoco (diazepam nasal spray) 5 mg",
+   "ingredient": "diazepam",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029017號"
+  },
+  {
+   "brand": "維圖可鼻噴劑7.5毫克 Valtoco (diazepam nasal spray) 7.5 mg",
+   "ingredient": "diazepam",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029016號"
+  },
+  {
+   "brand": "\"健康\"宜鼻噴鼻液 YIPI NASAL SOLUTION \"HEALTH\"",
+   "ingredient": "diphenhydramine hcl＋naphazoline hcl＋procaine hcl",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第023380號"
+  },
+  {
+   "brand": "速開朗鼻噴劑 SPRAVATO (esketamine) Nasal Spray",
+   "ingredient": "esketamine hcl",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028215號"
+  },
+  {
+   "brand": "艾敏釋鼻用噴液懸浮劑 Avamys Nasal Spray",
+   "ingredient": "fluticasone furoate",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024877號"
+  },
+  {
+   "brand": "輔停敏鼻用噴液懸浮劑 27.5微公克/劑量 Flutimy Nasal Spray 27.5 mcg/spray",
+   "ingredient": "fluticasone furoate",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛部藥製字第061525號"
+  },
+  {
+   "brand": "歐治鼻舒敏抗過敏鼻噴劑 Otrivin Anti-Allergy Nasal Spray",
+   "ingredient": "fluticasone propionate",
+   "device": "鼻用噴液懸浮劑｜指示藥",
+   "licenseNo": "衛署藥輸字第021477號"
+  },
+  {
+   "brand": "康利舒冒舒敏鼻噴劑 Cold-Free Anti-Allergy Nasal Spray",
+   "ingredient": "fluticasone propionate micronized",
+   "device": "鼻用噴液懸浮劑｜指示藥",
+   "licenseNo": "衛部藥製字第059738號"
+  },
+  {
+   "brand": "\"健喬\"帝伏寧137/50定量鼻噴懸液劑 Dufanas Nasal Spray",
+   "ingredient": "fluticasone propionate micronized＋azelastine hydrochloride",
+   "device": "鼻用懸液劑｜處方藥",
+   "licenseNo": "衛部藥製字第060851號"
+  },
+  {
+   "brand": "謀敏態鼻用噴液劑 MOMATE NASAL SPRAY (Mometasone Furoate Monohydrate Nasal Spray 50mcg)",
+   "ingredient": "mometasone furoate monohydrate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028510號"
+  },
+  {
+   "brand": "內舒拿水溶性鼻用噴液劑 NASONEX AQUEOUS NASAL SPRAY",
+   "ingredient": "mometasone furoate monohydrate micronized eq to mometasone furoate anhydrous",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第022924號"
+  },
+  {
+   "brand": "樂鼻寧水性鼻用噴液劑50微公克/劑量 Momenase Aqueous Nasal Spray 50mcg/dose",
+   "ingredient": "mometasone furoate monohydrate micronized eq to mometasone furoate anhydrous",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058777號"
+  },
+  {
+   "brand": "\"艾力特\" 佑鼻噴霧液 UNIBE NASAL SPRAY \"ELT\"",
+   "ingredient": "naphazoline hcl＋chlorpheniramine maleate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第020501號"
+  },
+  {
+   "brand": "嘉舒樂噴鼻液 KASULO NASAL SPRAY \"C.S.P.\"",
+   "ingredient": "naphazoline hcl＋chlorpheniramine maleate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第015762號"
+  },
+  {
+   "brand": "噴通點鼻液 PEN TUNG NAZAL SPRAY",
+   "ingredient": "naphazoline hcl＋chlorpheniramine maleate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第001153號"
+  },
+  {
+   "brand": "\"溫士頓\"舒鼻喜噴鼻液 SUBICIN NASAL SPRAY \"WINSTON\"",
+   "ingredient": "naphazoline hcl＋diphenhydramine hcl＋procaine hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第016222號"
+  },
+  {
+   "brand": "\"長安\"汎鼻寧噴劑 FUANPILIN SPRAY \"C.A.\"",
+   "ingredient": "naphazoline hcl＋diphenhydramine hcl＋procaine hcl",
+   "device": "鼻用氣化噴霧劑｜指示藥",
+   "licenseNo": "衛署藥製字第019585號"
+  },
+  {
+   "brand": "\"尼斯可\"噴鼻液 NASAL SPRAY \"NYSCO\"",
+   "ingredient": "naphazoline nitrate＋naphazoline nitrate＋chlorpheniramine maleate＋chlorpheniramine maleate",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第021719號"
+  },
+  {
+   "brand": "\"中美\"鼻那通噴鼻液０．１％（奧每達佐林） BERTON NASAL SPRAY 0.1% (OXYMETAZOLINE) \"C.M.\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038772號"
+  },
+  {
+   "brand": "\"喜達\"鼻炎噴鼻液 Bienpan Nasal Solution \"Cida\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060919號"
+  },
+  {
+   "brand": "\"生達\"醫鼻易噴鼻液０．５毫克／毫升（異每達佐林） SINDECON NASAL SPRAY 0.5MG/ML \"STANDARD\" (OXYMETAZOLINE)",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第035546號"
+  },
+  {
+   "brand": "\"羅得\"利鼻通液0.05% LIBITON NASAL SOLUTION 0.05% \"R.T.\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第033076號"
+  },
+  {
+   "brand": "\"黃氏\"安捷兒噴鼻液 Anjet J. Nasal Spray \"H.S.\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038215號"
+  },
+  {
+   "brand": "“人人”鼻復寧噴鼻液 EPHRINE NASAL SPRAY \"GCPC\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第016353號"
+  },
+  {
+   "brand": "〝井田〞鼻通爽噴鼻液０．０５％ PITOSAN NASAL SPRAY 0.05% \"CHINTENG\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第039046號"
+  },
+  {
+   "brand": "〝派頓〞速通鼻噴鼻劑０．１％（奧每達佐林） SUTON-P NASAL SPRAY 0.1% (OXYMETAZOLINE) \"PATRON\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第040546號"
+  },
+  {
+   "brand": "〝華盛頓〞樂寧噴鼻液 NASLINE NASAL SOLUTION \"W.P.\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第044368號"
+  },
+  {
+   "brand": "奧每達佐林鼻用噴液劑 OXYMETAZOLINE Nasal Spray",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第014620號"
+  },
+  {
+   "brand": "安捷噴鼻液〝黃氏〞 AN-JET NASAL SPRAY \"H.S.\"",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第043974號"
+  },
+  {
+   "brand": "康鼻鼻用噴液劑 COMBAT NASAL SPRAY",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第021045號"
+  },
+  {
+   "brand": "思鼻力鼻通液０．５公絲/公撮 NOSTRA NASAL SPRAY 0.5MG/ML",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第043440號"
+  },
+  {
+   "brand": "拿舒理鼻噴劑0.05% Nasolax Nasal Spray 0.05%",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第057785號"
+  },
+  {
+   "brand": "渡邊鼻通好噴鼻液 WATANABE PITONHO NASAL SOLUTION",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第046031號"
+  },
+  {
+   "brand": "溫敏噴鼻劑0.5毫克/毫升 WIN-MIN NASAL SPRAY 0.5MG/ML",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第041468號"
+  },
+  {
+   "brand": "溫維噴鼻劑 WIN-WAY NASAL SPRAY",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第023148號"
+  },
+  {
+   "brand": "瑞寧噴鼻液（奧每達佐林） SWININ NASAL SOLUTION (OXYMETAZOLINE)",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第017733號"
+  },
+  {
+   "brand": "鼻拿通鼻用噴液劑 Suber Nasal Spray",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第048725號"
+  },
+  {
+   "brand": "鼻暢順鼻用噴液劑 Bichanshun Nasal Solution",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060930號"
+  },
+  {
+   "brand": "鼻通敏噴液劑 NAZAL M SPRAY",
+   "ingredient": "oxymetazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第060502號"
+  },
+  {
+   "brand": "鼻速通噴鼻劑１毫克/毫升（奧每達佐林） BI SHU TUN NASAL SPRAY 1MG/ML(OXYMETAZOLINE)",
+   "ingredient": "oxymetazoline hcl",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038771號"
+  },
+  {
+   "brand": "必愈鼻鼻用噴霧劑 P.A.B. NASAL SPRAY",
+   "ingredient": "phenylephrine hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "內衛藥製字第005906號"
+  },
+  {
+   "brand": "新黴素鼻孔噴霧劑 BIOMYCIN NASAL SPRAY \"CBC\"",
+   "ingredient": "phenylephrine＋prednisolone＋neomycin sulfate＋diphenhydramine hcl",
+   "device": "鼻用氣化噴霧劑｜處方藥",
+   "licenseNo": "內衛藥製字第011931號"
+  },
+  {
+   "brand": "“中美”鼻舒康噴鼻液 Bisoucan Nasal Spray“C.M.”",
+   "ingredient": "procaine hcl＋naphazoline hcl＋diphenhydramine hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第049759號"
+  },
+  {
+   "brand": "英明格鼻用噴液劑20毫克 IMIGRAN NASSAL SPRAY 20MG",
+   "ingredient": "sumatriptan",
+   "device": "鼻用噴液劑｜限醫師使用",
+   "licenseNo": "衛署藥輸字第023741號"
+  },
+  {
+   "brand": "特索寧水性鼻用噴液劑55微公克/劑量 Trisonin Aqueous Nasal Spray 55 mcg/dose",
+   "ingredient": "triamcinolone acetonide",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛署藥製字第057919號"
+  },
+  {
+   "brand": "爽通鼻劑 SANTON NASAL SOLUTION",
+   "ingredient": "tripelennamine hcl＋naphazoline nitrate",
+   "device": "點鼻液劑｜指示藥",
+   "licenseNo": "衛署藥製字第001601號"
+  },
+  {
+   "brand": "星特潤噴鼻液 TYRVAYA Nasal Spray",
+   "ingredient": "varenicline tartrate",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028833號"
+  },
+  {
+   "brand": "\"大豐\"克敏通噴鼻液0.1% Clomiton Nasal Spray 0.1% \"T.F.\"",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第061432號"
+  },
+  {
+   "brand": "\"強生\"欣鼻通噴鼻液0.1% Jolax AQ Nasal Spray 0.1% (Xylometazoline Hydrochloride) \"Johnson\"",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第059249號"
+  },
+  {
+   "brand": "\"應元\" 鼻順噴鼻液 0.1% BISUNG NASAL SOLUTION 0.1%\"Y.Y.\"",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第046692號"
+  },
+  {
+   "brand": "\"黃氏\"鼻通樂噴鼻液 Flowfree Nasal Spray \"H.S.\"",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第059724號"
+  },
+  {
+   "brand": "“汎生”歐瑞芬噴鼻液 0.1% Orzefin Nasal solution 0.1%“Panbiotic”",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第055891號"
+  },
+  {
+   "brand": "再柔靈噴鼻液 0.1% Xyzoline Nasal Spray 0.1%",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第048785號"
+  },
+  {
+   "brand": "噴可通噴鼻液 0.1% Pen Ke Tong Nasal Solution 0.1%",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第049954號"
+  },
+  {
+   "brand": "塞羅通噴鼻液 Xylo-POS Nasal Spray Solution",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024930號"
+  },
+  {
+   "brand": "大正百保能噴鼻液0.1% Taisho Pabron Nasal Spray 0.1%",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第047345號"
+  },
+  {
+   "brand": "斯斯鼻通噴鼻液０．１％ SUZULEX NASAL SPRAY 0.1%",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥製字第043631號"
+  },
+  {
+   "brand": "樂佐寧噴鼻液0.1% NAZOLINE NASAL SPRAY 0.1%",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥製字第062098號"
+  },
+  {
+   "brand": "歐治鼻 噴鼻液 0.1%(西羅美塔柔林) Otrivin Moisturzing 0.1 %, nasal drops in Metered-Dose-Spray",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第024654號"
+  },
+  {
+   "brand": "歐治鼻 噴鼻液0.05% Otrivin Moisturizing Nasal Metered-Dose Spray 0.05%",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025186號"
+  },
+  {
+   "brand": "歐治鼻薄荷噴鼻液0.1% (西羅美塔柔林) Otrivin Menthol 0.1%, nasal drops in Metered-Dose-Spray",
+   "ingredient": "xylometazoline hcl",
+   "device": "鼻用噴液劑｜指示藥",
+   "licenseNo": "衛部藥輸字第026450號"
+  },
+  {
+   "brand": "樂佐寧複方噴鼻液 Nazoline Duo Nasal Spray",
+   "ingredient": "xylometazoline hcl＋ipratropium bromide (monohydrate)",
+   "device": "鼻用噴液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059891號"
+  }
+ ]
+}

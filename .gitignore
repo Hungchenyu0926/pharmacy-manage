@@ -32,6 +32,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# claude code local settings
+.claude
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 翻譯檢查的編譯輸出
+/.check-out

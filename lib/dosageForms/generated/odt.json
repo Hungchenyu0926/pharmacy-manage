@@ -1,0 +1,467 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "諾快寧口溶錠1000毫克 CURAM 1000MG DISPERSIBLE TABLETS",
+   "ingredient": "amoxicillin (as trihydate)＋clavulanate (potassium)",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025311號"
+  },
+  {
+   "brand": "大塚安立復口溶錠 10 毫克 OTSUKA ABILIFY DISCMELT 10mg Orally Disintegrating Tablets",
+   "ingredient": "aripiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024947號"
+  },
+  {
+   "brand": "大塚安立復口溶錠 15 毫克 OTSUKA ABILIFY DISCMELT 15mg Orally Disintegrating Tablets",
+   "ingredient": "aripiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024998號"
+  },
+  {
+   "brand": "愛必克口腔崩散錠10毫克 ABIK 10MG OD TABLETS",
+   "ingredient": "aripiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027318號"
+  },
+  {
+   "brand": "羅亞達口溶錠10毫克 Arizole Orally Disintegrating Tablets 10mg",
+   "ingredient": "aripiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第058180號"
+  },
+  {
+   "brand": "羅亞達口溶錠15毫克 Arizole Orally Disintegrating Tablets 15mg",
+   "ingredient": "aripiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第057962號"
+  },
+  {
+   "brand": "必利停口溶錠 10毫克 Labixten orodispersible tablets 10mg",
+   "ingredient": "bilastine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027854號"
+  },
+  {
+   "brand": "銳思定口溶錠0.5毫克 REXULTI OD Tablets 0.5 mg",
+   "ingredient": "brexpiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029028號"
+  },
+  {
+   "brand": "銳思定口溶錠1毫克 REXULTI OD Tablets 1 mg",
+   "ingredient": "brexpiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029029號"
+  },
+  {
+   "brand": "銳思定口溶錠2毫克 REXULTI OD Tablets 2 mg",
+   "ingredient": "brexpiprazole",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029027號"
+  },
+  {
+   "brand": "大塚普達口溶錠100毫克 Pletaal OD Tablets 100mg",
+   "ingredient": "cilostazol",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025993號"
+  },
+  {
+   "brand": "大塚普達口溶錠50毫克 Pletaal OD Tablets 50mg",
+   "ingredient": "cilostazol",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025994號"
+  },
+  {
+   "brand": "諾快寧口溶錠625毫克 CURAM 625MG DISPERSIBLE TABLETS",
+   "ingredient": "clavulanate (potassium)＋amoxicillin (as trihydate)",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025310號"
+  },
+  {
+   "brand": "諾樂寧凍晶口溶錠25μg Nocdurna 25μg",
+   "ingredient": "desmopressin",
+   "device": "凍晶口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027324號"
+  },
+  {
+   "brand": "諾樂寧凍晶口溶錠50μg Nocdurna 50μg",
+   "ingredient": "desmopressin",
+   "device": "凍晶口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027325號"
+  },
+  {
+   "brand": "迷你寧 凍晶口溶錠 120 μg MINIRIN Melt 120 μg",
+   "ingredient": "desmopressin",
+   "device": "凍晶口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025020號"
+  },
+  {
+   "brand": "迷你寧 凍晶口溶錠 60 μg MINIRIN Melt 60 μg",
+   "ingredient": "desmopressin",
+   "device": "凍晶口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025021號"
+  },
+  {
+   "brand": "迷你寧 凍晶口溶錠 240 μg MINIRIN Melt 240 μg",
+   "ingredient": "desmopressin acetate",
+   "device": "凍晶口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027393號"
+  },
+  {
+   "brand": "“生達”好思佳口腔崩散錠 5毫克 Arezil ODT Tablets 5 mg “Standard”",
+   "ingredient": "donepezil hydrochloride",
+   "device": "口腔崩散錠｜處方藥",
+   "licenseNo": "衛署藥製字第056646號"
+  },
+  {
+   "brand": "多憶安口腔崩散錠10毫克 Donepezil Mylan 10 mg",
+   "ingredient": "donepezil hydrochloride",
+   "device": "口腔崩散錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028550號"
+  },
+  {
+   "brand": "多憶安口腔崩散錠5毫克 Donepezil Mylan 5mg",
+   "ingredient": "donepezil hydrochloride",
+   "device": "口腔崩散錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026876號"
+  },
+  {
+   "brand": "好思佳口腔崩散錠10毫克 Arezil ODT Tablets 10mg",
+   "ingredient": "donepezil hydrochloride",
+   "device": "口腔崩散錠｜處方藥",
+   "licenseNo": "衛部藥製字第061073號"
+  },
+  {
+   "brand": "愛憶欣口崩錠10毫克 Aricept Evess 10mg Orodispersible Tablets",
+   "ingredient": "donepezil hydrochloride",
+   "device": "口腔崩散錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027473號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 100微公克 Fentora Buccal Tablets 100mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026562號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 400微公克 Fentora Buccal Tablets 400mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026561號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 600微公克 Fentora Buccal Tablets 600mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026563號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 800微公克 Fentora Buccal Tablets 800mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026559號"
+  },
+  {
+   "brand": "吩妥拉口頰錠200微公克 Fentora Buccal Tablets 200mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026560號"
+  },
+  {
+   "brand": "平舒疼口頰溶片1200微公克 PAINKYL fentanyl (buccal soluble films) 1200mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025985號"
+  },
+  {
+   "brand": "平舒疼口頰溶片200微公克 PAINKYL fentanyl (buccal soluble films) 200mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025981號"
+  },
+  {
+   "brand": "平舒疼口頰溶片400微公克 PAINKYL fentanyl (buccal soluble films) 400mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025982號"
+  },
+  {
+   "brand": "平舒疼口頰溶片600微公克 PAINKYL fentanyl (buccal soluble films) 600mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025983號"
+  },
+  {
+   "brand": "平舒疼口頰溶片800微公克 PAINKYL fentanyl (buccal soluble films) 800mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025984號"
+  },
+  {
+   "brand": "理冒敏福口溶錠 Fucole Minlife Orally Disintegrating Tablets",
+   "ingredient": "loratadine",
+   "device": "口溶錠｜指示藥",
+   "licenseNo": "衛署藥製字第048662號"
+  },
+  {
+   "brand": "\"信東\"舒解憂口溶錠15毫克 Sinmaron O.D. Tablets 15mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第056755號"
+  },
+  {
+   "brand": "“信東”舒解憂口溶錠 30 毫克 Sinmaron O.D. Tablets 30mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第055012號"
+  },
+  {
+   "brand": "彌憂停口溶錠30毫克 Mirtine Orally Disintegrating Tablets 30mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第057284號"
+  },
+  {
+   "brand": "美妥平口溶錠 30 毫克 Mirtapine Orally Disintegrating tablets 30mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第049656號"
+  },
+  {
+   "brand": "美憂寧口溶錠 15 毫克 Meronin orally Disintegrating Tablets 15 mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第048691號"
+  },
+  {
+   "brand": "美憂寧口溶錠 30 毫克 Meronin orally Disintegrating Tablets 30mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第049634號"
+  },
+  {
+   "brand": "鴻汶緩憂口溶錠30毫克 Apa-Mirtazapine O.D.T. 30mg",
+   "ingredient": "mirtazapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第056800號"
+  },
+  {
+   "brand": "樂活優口溶錠30毫克 REMERON SOLTAB 30MG",
+   "ingredient": "mirtazapine (as coated mirtazapine containing 24% active ingredient)",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024009號"
+  },
+  {
+   "brand": "\"台裕\"憂立平口崩片10毫克 Olipine Orally Disintegrating Tablets 10mg \"Tai Yu\"",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第057995號"
+  },
+  {
+   "brand": "\"台裕\"憂立平口崩片5毫克 Olipine Orally Disintegrating Tablets 5mg \"Tai Yu\"",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第058204號"
+  },
+  {
+   "brand": "安保普能平口溶錠10毫克 Apo-Olanzapine ODT 10mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025901號"
+  },
+  {
+   "brand": "安保普能平口溶錠5毫克 Apo-Olanzapine ODT 5mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025900號"
+  },
+  {
+   "brand": "悠悅平口溶錠10毫克 Ozapex Orodispersible Tablets 10mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026489號"
+  },
+  {
+   "brand": "悠悅平口溶錠5毫克 Ozapex Orodispersible Tablets 5mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026264號"
+  },
+  {
+   "brand": "樂安神口溶錠10毫克 Lanapine Orally Disintegrating Tablets 10mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第059073號"
+  },
+  {
+   "brand": "樂安神口溶錠5毫克 Lanapine Orally Disintegrating Tablets 5mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第059050號"
+  },
+  {
+   "brand": "欣樂平口溶錠10毫克 Slanpine Orodispersible tablets 10mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第058397號"
+  },
+  {
+   "brand": "欣樂平口溶錠5毫克 Slanpine Orodispersible tablets 5mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第058189號"
+  },
+  {
+   "brand": "納得復口溶錠5毫克 Nodoff Orally Disintegrating Tablets 5 mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第061823號"
+  },
+  {
+   "brand": "若寧口溶錠10毫克 Olan Orally Disintegrating Tablets 10mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第057321號"
+  },
+  {
+   "brand": "若寧口溶錠5毫克 Olan Orally Disintegrating Tablets 5mg",
+   "ingredient": "olanzapine",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第056680號"
+  },
+  {
+   "brand": "津普速 口溶錠10毫克 ZYPREXA ZYDIS 10MG ORODISPERSIBLE TABLETS",
+   "ingredient": "olanzapine micronized",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023912號"
+  },
+  {
+   "brand": "津普速 口溶錠5毫克 ZYPREXA ZYDIS 5MG ORODISPERSIBLE TABLETS",
+   "ingredient": "olanzapine micronized",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第023913號"
+  },
+  {
+   "brand": "力清之口溶錠2毫克 LIVALO OD Tablets 2mg",
+   "ingredient": "pitavastatin calcium hydrate",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027002號"
+  },
+  {
+   "brand": "抑凝安口溶錠20毫克 Efient OD Tablets 20 mg",
+   "ingredient": "prasugrel hydrochloride",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028397號"
+  },
+  {
+   "brand": "紐舒泰口溶錠75毫克 Nurtec ODT 75 mg",
+   "ingredient": "rimegepant sulfate",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028633號"
+  },
+  {
+   "brand": "薄力士口溶膜 Please orally soluble film 50mg (Sildenafil)",
+   "ingredient": "sildenafil",
+   "device": "口溶膜｜處方藥",
+   "licenseNo": "衛部藥輸字第026508號"
+  },
+  {
+   "brand": "薄力士口溶膜100毫克 Please orally soluble film 100mg (Sildenafil)",
+   "ingredient": "sildenafil",
+   "device": "口溶膜｜處方藥",
+   "licenseNo": "衛部藥輸字第028025號"
+  },
+  {
+   "brand": "威而鋼口溶膜50毫克 VIAGRA 50mg orally disintegrating films",
+   "ingredient": "sildenafil citrate",
+   "device": "口溶膜｜處方藥",
+   "licenseNo": "衛部藥輸字第028643號"
+  },
+  {
+   "brand": "威而鋼口溶錠50毫克 Viagra orodispersible tablets 50 mg",
+   "ingredient": "sildenafil citrate",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026295號"
+  },
+  {
+   "brand": "武倍威剛口溶錠50毫克 QVIGOR orodispersible tablets 50mg",
+   "ingredient": "sildenafil citrate",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第062104號"
+  },
+  {
+   "brand": "剛挺口溶錠50毫克 Wellnitin ODT 50mg Orodispersible Tablets",
+   "ingredient": "sildenafil citrate＋sildenafil citrate",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第059777號"
+  },
+  {
+   "brand": "加倍力口溶膜20毫克 Caliberi Orodispersible Film 20mg",
+   "ingredient": "tadalafil",
+   "device": "口溶膜｜處方藥",
+   "licenseNo": "衛部藥輸字第027874號"
+  },
+  {
+   "brand": "加倍力口溶膜5毫克 Caliberi Orodispersible Film 5mg",
+   "ingredient": "tadalafil",
+   "device": "口溶膜｜處方藥",
+   "licenseNo": "衛部藥輸字第027873號"
+  },
+  {
+   "brand": "暢利淨D持續釋放口溶錠0.2毫克 Tamlosin D Tablets 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第058548號"
+  },
+  {
+   "brand": "活路利淨D 持續釋放口溶錠0.2毫克 Harnalidge D tablets 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024403號"
+  },
+  {
+   "brand": "漢洛欣持續釋放口溶錠 0.2 毫克 Hanlosin S.R.O.D. Tablets 0.2 mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第055576號"
+  },
+  {
+   "brand": "益利舒持續釋放口溶錠0.2毫克 Tamokas D Tablets 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第061460號"
+  },
+  {
+   "brand": "益利舒持續釋放口溶錠0.4毫克 Tamokas D Tablets 0.4mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第061435號"
+  },
+  {
+   "brand": "索立頻持續釋放口溶錠0.2毫克 Sorifan D Tablets 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第061814號"
+  },
+  {
+   "brand": "索立頻持續釋放口溶錠0.4毫克 Sorifan D Tablets 0.4mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛部藥製字第061813號"
+  },
+  {
+   "brand": "若通持續釋放口溶錠0.2毫克 Zotan Orally Disintegrating Tablets 0.2mg",
+   "ingredient": "tamsulosin hydrochloride",
+   "device": "持續釋放口溶錠｜處方藥",
+   "licenseNo": "衛署藥製字第057948號"
+  },
+  {
+   "brand": "怡日鋼口溶錠10毫克 Ezgun",
+   "ingredient": "vardenafil hydrochloride trihydrate",
+   "device": "口溶錠｜處方藥",
+   "licenseNo": "衛部藥輸字第028077號"
+  }
+ ]
+}

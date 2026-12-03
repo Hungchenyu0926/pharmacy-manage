@@ -1,0 +1,245 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "喜顧痛 貼布75毫克 ZICTHORU PATCH 75 mg",
+   "ingredient": "diclofenac sodium",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029134號"
+  },
+  {
+   "brand": "利睿貼穿皮貼片劑10毫克/日 Adlarity Transdermal System 10 mg/Day",
+   "ingredient": "donepezil hydrochloride",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028999號"
+  },
+  {
+   "brand": "利睿貼穿皮貼片劑5毫克/日 Adlarity Transdermal System 5 mg/Day",
+   "ingredient": "donepezil hydrochloride",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028998號"
+  },
+  {
+   "brand": "“楊森”多瑞喜穿皮貼片劑 100 微公克/小時 Durogesic D-TRANS Transdermal Patch 100 μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024797號"
+  },
+  {
+   "brand": "“楊森”多瑞喜穿皮貼片劑 12 微公克/小時 Durogesic D-TRANS Transdermal Patch 12 μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024870號"
+  },
+  {
+   "brand": "“楊森”多瑞喜穿皮貼片劑 25 微公克/小時 Durogesic D-TRANS Transdermal Patch 25 μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024841號"
+  },
+  {
+   "brand": "“楊森”多瑞喜穿皮貼片劑 50 微公克/小時 Durogesic D-TRANS Transdermal Patch 50 μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024842號"
+  },
+  {
+   "brand": "“楊森”多瑞喜穿皮貼片劑 75 微公克/小時 Durogesic D-TRANS Transdermal Patch 75 μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024840號"
+  },
+  {
+   "brand": "“管制藥品廠”吩坦尼基質型穿皮貼片劑25微公克/小時 Fentanyl Matrix Transdermal Patch 25 μg/hr “PPCD”",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第062068號"
+  },
+  {
+   "brand": "“管制藥品廠”吩坦尼穿皮貼片劑12.5 微公克/小時 Fentanyl Transdermal Patch 12.5 μg/hr “PPCD”",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第061539號"
+  },
+  {
+   "brand": "“管制藥品廠”吩坦尼穿皮貼片劑75微公克/小時 Fentany Transdermal Patch 75 µg/hr \"PPCD\"",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第061540號"
+  },
+  {
+   "brand": "歐必德穿皮貼片劑 100微公克/小時 Opiodur Transdermal Patch 100μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027660號"
+  },
+  {
+   "brand": "歐必德穿皮貼片劑 12微公克/小時 Opiodur Transdermal Patch 12μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027656號"
+  },
+  {
+   "brand": "歐必德穿皮貼片劑 25微公克/小時 Opiodur Transdermal Patch 25μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027657號"
+  },
+  {
+   "brand": "歐必德穿皮貼片劑 50微公克/小時 Opiodur Transdermal Patch 50μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027658號"
+  },
+  {
+   "brand": "歐必德穿皮貼片劑 75微公克/小時 Opiodur Transdermal Patch 75μg/h",
+   "ingredient": "fentanyl",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第027659號"
+  },
+  {
+   "brand": "“管制藥品廠”吩坦尼穿皮貼片劑 25 微公克/小時 Fentanyl Transdermal Patch 25 μg/hr“PPCD”",
+   "ingredient": "fentanyl (eq to fentanyl base)",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥製字第050018號"
+  },
+  {
+   "brand": "“管制藥品廠”吩坦尼穿皮貼片劑50微公克/小時 Fentanyl Transdermal Patch 50 μg/hr “PPCD”",
+   "ingredient": "fentanyl (eq to fentanyl base)",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第061910號"
+  },
+  {
+   "brand": "\"信東\"淨菸經皮吸收戒菸貼片2.08毫克/平方公分（尼古丁） SMOKFREE NICOTINE TDDS 2.08 MG/CM2 (NICOTINE)",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛署藥製字第038646號"
+  },
+  {
+   "brand": "停菸貼片10 (17.5毫克) Smokquit TDDS 10 (17.5mg)",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛部藥製字第058386號"
+  },
+  {
+   "brand": "停菸貼片20 (35毫克) Smokquit TDDS 20 (35mg)",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛部藥製字第058301號"
+  },
+  {
+   "brand": "停菸貼片30 (52.5毫克) Smokquit TDDS 30 (52.5mg)",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛部藥製字第060923號"
+  },
+  {
+   "brand": "克菸貼片１０ NICOTINELL TTS 10",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛署藥輸字第022088號"
+  },
+  {
+   "brand": "克菸貼片２０ NICOTINELL TTS20",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛署藥輸字第022089號"
+  },
+  {
+   "brand": "克菸貼片３０ NICOTINELL TTS 30",
+   "ingredient": "nicotine",
+   "device": "穿皮貼片劑｜指示藥",
+   "licenseNo": "衛署藥輸字第022090號"
+  },
+  {
+   "brand": "尼古清戒菸貼片10毫克 Nicorette TX patch 10 mg",
+   "ingredient": "nicotine",
+   "device": "貼片劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028584號"
+  },
+  {
+   "brand": "尼古清戒菸貼片15毫克 Nicorette TX patch 15 mg",
+   "ingredient": "nicotine",
+   "device": "貼片劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028583號"
+  },
+  {
+   "brand": "尼古清戒菸貼片25毫克 Nicorette TX patch 25mg",
+   "ingredient": "nicotine",
+   "device": "貼片劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028678號"
+  },
+  {
+   "brand": "護心貼片 NITRODERM TTS 5",
+   "ingredient": "nitroglycerin (in lactose)",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第010671號"
+  },
+  {
+   "brand": "歐保尿克快適貼布 OABLOK Ex PATCH",
+   "ingredient": "oxybutynin chloride (eq to oxibutinina hcl )",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028008號"
+  },
+  {
+   "brand": "\"得生\"利斯狄明穿皮貼片10 Li Si Ti Ming Patch 10 \"T.S.\"",
+   "ingredient": "rivastigmine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第060867號"
+  },
+  {
+   "brand": "\"得生\"利斯狄明穿皮貼片5 Li Si Ti Ming Patch 5 \"T.S.\"",
+   "ingredient": "rivastigmine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第060824號"
+  },
+  {
+   "brand": "利思貼片10 Riva patch 10",
+   "ingredient": "rivastigmine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第061504號"
+  },
+  {
+   "brand": "利思貼片5 Riva patch 5",
+   "ingredient": "rivastigmine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第061928號"
+  },
+  {
+   "brand": "憶思能穿皮貼片10 Exelon Patch 10",
+   "ingredient": "rivastigmine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第026029號"
+  },
+  {
+   "brand": "憶思能穿皮貼片5 EXELON PATCH 5",
+   "ingredient": "rivastigmine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025234號"
+  },
+  {
+   "brand": "紐普洛穿皮貼片劑 2 毫克/ 24 小時 Neupro Transdermal Patch 2mg/24h",
+   "ingredient": "rotigotine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024933號"
+  },
+  {
+   "brand": "紐普洛穿皮貼片劑 4 毫克/ 24 小時 Neupro Transdermal Patch 4mg/24h",
+   "ingredient": "rotigotine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024934號"
+  },
+  {
+   "brand": "紐普洛穿皮貼片劑 6 毫克/ 24 小時 Neupro Transdermal Patch 6mg/24h",
+   "ingredient": "rotigotine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024935號"
+  },
+  {
+   "brand": "紐普洛穿皮貼片劑 8 毫克/ 24 小時 Neupro Transdermal Patch 8mg/24h",
+   "ingredient": "rotigotine",
+   "device": "穿皮貼片劑｜處方藥",
+   "licenseNo": "衛署藥輸字第024936號"
+  }
+ ]
+}

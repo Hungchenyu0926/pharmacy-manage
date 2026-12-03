@@ -1,0 +1,101 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "福善美保骨錠 70毫克/5600國際單位 Fosamax Plus Tablets 70mg/5600 IU",
+   "ingredient": "alendronate (as sodium)＋vitamin d3 100000 i.u./g",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026136號"
+  },
+  {
+   "brand": "\"杏輝\"杏節挺錠 PlusDmax Tablets \"Sinphar\"",
+   "ingredient": "alendronate sodium",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛署藥製字第057366號"
+  },
+  {
+   "brand": "善骨實“山德士”膜衣錠70毫克 Alendronate Sandoz 70mg Tablets",
+   "ingredient": "alendronate sodium",
+   "device": "膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025104號"
+  },
+  {
+   "brand": "可骨華錠 70 毫克 COVAXIN Tablets 70mg",
+   "ingredient": "alendronate sodium trihydrate",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛署藥製字第049787號"
+  },
+  {
+   "brand": "安保健骨錠 70 毫克 Apo-Alendronate 70mg tablets",
+   "ingredient": "alendronate sodium trihydrate",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025364號"
+  },
+  {
+   "brand": "摩適美錠70毫克 Mosmass Tablets 70mg",
+   "ingredient": "alendronate sodium trihydrate",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛署藥輸字第025890號"
+  },
+  {
+   "brand": "骨密妥發泡錠 Binosto (alendronate sodium) Effervescent Tablets for oral solution, 70 mg",
+   "ingredient": "alendronate sodium trihydrate",
+   "device": "發泡錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026565號"
+  },
+  {
+   "brand": "安骨卓錠 Alendro-Dthen, Tablets",
+   "ingredient": "alendronate sodium trihydrate＋cholecalciferol ( eq to vit d3) ( eq to vitamin d3)",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028728號"
+  },
+  {
+   "brand": "歐骨宜膜衣錠35毫克 Walkin 35mg Film-coated Tablet",
+   "ingredient": "risedronate sodium",
+   "device": "膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026272號"
+  },
+  {
+   "brand": "瑞骨卓150毫克膜衣錠 Reosteo 150mg Tablets",
+   "ingredient": "risedronate sodium",
+   "device": "膜衣錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027022號"
+  },
+  {
+   "brand": "瑞倍適錠1.5毫克 Rybelsus Tablets 1.5 mg",
+   "ingredient": "semaglutide",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001327號"
+  },
+  {
+   "brand": "瑞倍適錠14毫克 Rybelsus Tablets 14mg",
+   "ingredient": "semaglutide",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001171號"
+  },
+  {
+   "brand": "瑞倍適錠3毫克 Rybelsus Tablets 3mg",
+   "ingredient": "semaglutide",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001169號"
+  },
+  {
+   "brand": "瑞倍適錠4毫克 Rybelsus Tablets 4 mg",
+   "ingredient": "semaglutide",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001325號"
+  },
+  {
+   "brand": "瑞倍適錠7毫克 Rybelsus Tablets 7mg",
+   "ingredient": "semaglutide",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001170號"
+  },
+  {
+   "brand": "瑞倍適錠9毫克 Rybelsus Tablets 9 mg",
+   "ingredient": "semaglutide",
+   "device": "錠劑｜處方藥",
+   "licenseNo": "衛部菌疫輸字第001326號"
+  }
+ ]
+}

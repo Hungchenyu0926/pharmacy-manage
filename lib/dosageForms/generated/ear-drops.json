@@ -1,0 +1,65 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "氯黴素液耳科用 CHLORAMPHENICOL OTIC SOLUTION \"Sintong\"",
+   "ingredient": "chloramphenicol＋benzocaine (ethyl aminobenzoate)",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "內衛藥製字第001828號"
+  },
+  {
+   "brand": "環星氟耳滴劑 Cetraxal plus ear drops",
+   "ingredient": "fluocinolone acetonide＋ciprofloxacin hcl",
+   "device": "耳用滴劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028269號"
+  },
+  {
+   "brand": "舒耳爽耳用滴劑 Siproxan Otic Drops",
+   "ingredient": "hydrocortisone＋ciprofloxacin hcl",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "衛署藥製字第048220號"
+  },
+  {
+   "brand": "\"杏輝\"美康耳用滴劑 MYCOMB OTIC DROPS \"SINPHAR\"",
+   "ingredient": "neomycin (sulfate)＋gramicidin＋nystatin＋triamcinolone acetonide",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥製字第022867號"
+  },
+  {
+   "brand": "耳多贊邦點耳液劑 OTOZAMBON EAR DROPS",
+   "ingredient": "neomycin sulfate＋lidocaine hcl＋polymyxin b sulfate",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第023964號"
+  },
+  {
+   "brand": "耳復欣點耳液 EARFLO OTIC SOLUTION",
+   "ingredient": "ofloxacin",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "衛署藥製字第047116號"
+  },
+  {
+   "brand": "耳普欣點耳液0.3% Ofloxin Otic solution 0.3%",
+   "ingredient": "ofloxacin",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059063號"
+  },
+  {
+   "brand": "耳療舒點耳液 Olasil Ear drops",
+   "ingredient": "polymyxin b sulfate＋lidocaine hcl＋neomycin sulfate",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "衛部藥製字第059734號"
+  },
+  {
+   "brand": "寶耳康耳用滴劑 Protectier Otic Drops",
+   "ingredient": "triamcinolone acetonide＋gramicidin＋nystatin＋neomycin (sulfate)",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛部藥製字第059069號"
+  },
+  {
+   "brand": "耳得康耳滴劑 Odicon Eardrops",
+   "ingredient": "triamcinolone acetonide＋neomycin sulfate＋gramicidin＋nystatin",
+   "device": "點耳液劑｜處方藥",
+   "licenseNo": "衛部藥製字第058318號"
+  }
+ ]
+}

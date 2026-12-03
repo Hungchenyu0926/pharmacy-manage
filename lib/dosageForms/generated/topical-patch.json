@@ -1,0 +1,101 @@
+{
+ "checkedAt": "2026-12-02",
+ "brands": [
+  {
+   "brand": "\"得生\"辣椒止痛貼布 Capsaicin Pain Relief Patch \"T.S.\"",
+   "ingredient": "capsaicin",
+   "device": "貼布劑｜指示藥",
+   "licenseNo": "衛部藥製字第059882號"
+  },
+  {
+   "brand": "\"得生\"袪痛貼貼片 DISPAIN PATCH \"T.S.\"",
+   "ingredient": "flurbiprofen",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛署藥製字第046451號"
+  },
+  {
+   "brand": "人生非比波芬酸痛貼布 FUBIPROFEN PLASTER \"JENSHENG\"",
+   "ingredient": "flurbiprofen",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛署藥製字第048448號"
+  },
+  {
+   "brand": "富帝芬貼片 FLUR DI FEN PATCH",
+   "ingredient": "flurbiprofen＋flurbiprofen",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛署藥製字第040358號"
+  },
+  {
+   "brand": "氟洛吩貼片 FLU RO FEN PATCH",
+   "ingredient": "flurbiprofen＋flurbiprofen",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛署藥製字第046453號"
+  },
+  {
+   "brand": "撒隆適布肌兒帕奇貼片 SALONSIP GEL-PATCH",
+   "ingredient": "glycol salicylate＋dl-camphor＋l-menthol＋tocopherol acetate",
+   "device": "貼片劑｜指示藥",
+   "licenseNo": "衛署藥輸字第023545號"
+  },
+  {
+   "brand": "\"人生\"治酸痛藥布 CHISUNTON PLASTER \"JENSHENG\"",
+   "ingredient": "indomethacin (eq to indometacin)",
+   "device": "貼布劑｜指示藥",
+   "licenseNo": "衛署藥製字第042252號"
+  },
+  {
+   "brand": "〝近江兄弟〞萬痛安酸痛貼布 WANTONAN MEDICATED PLASTER 〝Omi-Brotherhood〞",
+   "ingredient": "l-menthol＋methyl salicylate＋dl-camphor",
+   "device": "貼片劑｜成藥",
+   "licenseNo": "衛署藥製字第048748號"
+  },
+  {
+   "brand": "人生舒冷巴佈膏 COOL PAP \"JEN SHENG\"",
+   "ingredient": "l-menthol＋tocopherol acetate alpha dl-＋dl-camphor＋glycol salicylate",
+   "device": "貼布劑｜成藥",
+   "licenseNo": "衛署成製字第007868號"
+  },
+  {
+   "brand": "\"意欣\"利多卡因貼片5% Lidocaine Patch 5% \"L.L.\"",
+   "ingredient": "lidocaine",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第059291號"
+  },
+  {
+   "brand": "\"真富\"剋疼貼片 Ke Teng Patch \"Z.F\"",
+   "ingredient": "lidocaine",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第060505號"
+  },
+  {
+   "brand": "\"護民\"消疼貼貼片5% Xiao Teng Patch 5% \"H.M\"",
+   "ingredient": "lidocaine",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第060998號"
+  },
+  {
+   "brand": "美帝貼片5% Medisuper Patch 5%",
+   "ingredient": "lidocaine",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛部藥製字第058223號"
+  },
+  {
+   "brand": "遠疼貼貼片 5% Lidopat Patch 5%",
+   "ingredient": "lidocaine",
+   "device": "貼片劑｜處方藥",
+   "licenseNo": "衛署藥製字第049320號"
+  },
+  {
+   "brand": "痛貼貼溫感貼片劑 OKyuko Z",
+   "ingredient": "tocopherol acetate＋glycyrrhetic acid (eq to glycyrrhetinic acid)＋l-menthol＋methyl salicylate＋mentha oil＋dl-camphor＋4-hydroxy-3-methoxybenzyl nonylic acid amide",
+   "device": "貼片劑｜指示藥",
+   "licenseNo": "衛署藥輸字第025000號"
+  },
+  {
+   "brand": "吉品貼布 PAPUCOOL",
+   "ingredient": "tocopherol acetate＋l-menthol＋dl-camphor＋salicylic acid monoglycol ester",
+   "device": "貼片劑｜指示藥",
+   "licenseNo": "衛署藥輸字第022519號"
+  }
+ ]
+}

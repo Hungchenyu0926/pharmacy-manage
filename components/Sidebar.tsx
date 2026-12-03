@@ -25,16 +25,28 @@ const navItems = [
     label: '慢箋提醒管理',
   },
   {
-    href: '/drug-lending',
+    href: '/drug-check',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M19 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z" />
-        <path d="M12 11h4M12 16h4M8 11h.01M8 16h.01" />
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <path d="M9 12l2 2 4-4"/>
       </svg>
     ),
-    label: '藥品借還管理',
+    label: '用藥安全評估',
+  },
+  {
+    href: '/dosage-forms',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M18 2l4 4M17 7l3-3M19 9l-8.7 8.7a1 1 0 0 1-1.4 0l-2.6-2.6a1 1 0 0 1 0-1.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/>
+      </svg>
+    ),
+    label: '特殊劑型衛教',
   },
 ];
+
+const isActivePath = (pathname: string, href: string) =>
+  href === '/' ? pathname === '/' : pathname.startsWith(href);
 
 export default function Sidebar() {
   const pathname = usePathname();
@@ -51,7 +63,7 @@ export default function Sidebar() {
             </svg>
           </div>
           <div>
-            <div className="font-bold text-sm text-[#0e141b] leading-tight">立安藥局</div>
+            <div className="font-bold text-sm text-[#0e141b] leading-tight">藥局</div>
             <div className="text-xs text-[#4e7397]">管理系統</div>
           </div>
         </div>
@@ -60,7 +72,7 @@ export default function Sidebar() {
       {/* 導覽選單 */}
       <nav className="flex-1 px-3 py-4 space-y-1">
         {navItems.map((item) => {
-          const isActive = pathname === item.href;
+          const isActive = isActivePath(pathname, item.href);
           return (
             <Link
               key={item.href}
@@ -83,7 +95,7 @@ export default function Sidebar() {
 
       {/* 底部版本資訊 */}
       <div className="px-5 py-4 border-t border-[#e7edf3]">
-        <p className="text-xs text-[#94a3b8]">立安藥局 © 2025</p>
+        <p className="text-xs text-[#94a3b8]">藥局 © 2025</p>
       </div>
     </div>
   );
@@ -96,7 +108,7 @@ export default function Sidebar() {
       </aside>
 
       {/* 手機版 Hamburger */}
-      <div className="lg:hidden fixed top-0 left-0 right-0 z-40 bg-white border-b border-[#e7edf3] px-4 py-3 flex items-center gap-3">
+      <div className="no-print lg:hidden fixed top-0 left-0 right-0 z-40 bg-white border-b border-[#e7edf3] px-4 py-3 flex items-center gap-3">
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="p-1.5 rounded-lg text-[#4e7397] hover:bg-[#f1f5f9]"
@@ -115,16 +127,16 @@ export default function Sidebar() {
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
             </svg>
           </div>
-          <span className="font-bold text-sm text-[#0e141b]">立安藥局 管理系統</span>
+          <span className="font-bold text-sm text-[#0e141b]">藥局管理系統</span>
         </div>
       </div>
 
       {/* 手機版下拉選單 */}
       {mobileOpen && (
-        <div className="lg:hidden fixed top-[52px] left-0 right-0 z-30 bg-white border-b border-[#e7edf3] shadow-lg">
+        <div className="no-print lg:hidden fixed top-[52px] left-0 right-0 z-30 bg-white border-b border-[#e7edf3] shadow-lg">
           <nav className="px-3 py-2 space-y-1">
             {navItems.map((item) => {
-              const isActive = pathname === item.href;
+              const isActive = isActivePath(pathname, item.href);
               return (
                 <Link
                   key={item.href}
