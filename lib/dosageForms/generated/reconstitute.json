@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "brands": [
   {
    "brand": "安美西林 懸液用粉５０公絲/公撮〝汎生〞 AMOXICILLIN POWDER FOR ORAL SUSPENSION 50MG/ML \"PANBIOTIC\"",
@@ -254,6 +254,12 @@
    "licenseNo": "內衛藥製字第000938號"
   },
   {
+   "brand": "愛樂素水溶性懸浮液 IROSE POWDER FOR SUSPENSION",
+   "ingredient": "erythromycin (estolate)",
+   "device": "懸浮劑｜處方藥",
+   "licenseNo": "衛署藥製字第001702號"
+  },
+  {
    "brand": "毅力黴素口服懸浮液用粉（紅絲菌素月桂硫酸醯） ERYMYCIN (ERYTHROMYCIN ESTOLATE) FOR ORAL SUSPENSION \"VPP\"",
    "ingredient": "erythromycin (estolate)",
    "device": "懸液用粉劑｜處方藥",
@@ -306,6 +312,18 @@
    "ingredient": "polyethylene glycol 4000",
    "device": "口服懸液用粉劑｜處方藥",
    "licenseNo": "衛署藥輸字第023462號"
+  },
+  {
+   "brand": "瀉必寧10毫克懸浮液用顆粒劑 Hidrasec Infants 10mg Granules for oral suspension",
+   "ingredient": "racecadotril",
+   "device": "懸浮液用顆粒劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026651號"
+  },
+  {
+   "brand": "瀉必寧30毫克懸浮液用顆粒劑 Hidrasec Children 30mg Granules for oral suspension",
+   "ingredient": "racecadotril",
+   "device": "懸浮液用顆粒劑｜處方藥",
+   "licenseNo": "衛部藥輸字第026652號"
   },
   {
    "brand": "利控鉀口服懸液用粉劑10克 LOKELMA 10g Powder for Oral Suspension",

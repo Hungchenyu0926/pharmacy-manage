@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "brands": [
   {
    "brand": "芬司得陰道栓劑 FEMSTAT VAGINAL SUPPOSITORY",
@@ -140,6 +140,12 @@
    "licenseNo": "衛部藥輸字第027702號"
   },
   {
+   "brand": "寶貝生陰道釋放系統 PROPESS 10mg Vaginal Delivery System",
+   "ingredient": "dinoprostone",
+   "device": "陰道釋放系統｜限醫師使用",
+   "licenseNo": "衛部藥輸字第026266號"
+  },
+  {
    "brand": "普洛舒定－益二型陰道錠 PROSTIN E2 VAGINAL TABLETS",
    "ingredient": "dinoprostone",
    "device": "陰道錠｜處方藥",
@@ -222,6 +228,18 @@
    "ingredient": "estrogens conjugated",
    "device": "陰道用乳膏劑｜處方藥",
    "licenseNo": "衛部藥製字第060503號"
+  },
+  {
+   "brand": "舞悠 NuvaRing",
+   "ingredient": "etonogestrel＋estradiol ethinyl (eq to ethinyloestradiol)(eq to ethinylestradiol)",
+   "device": "陰道避孕環｜處方藥",
+   "licenseNo": "衛署藥輸字第024612號"
+  },
+  {
+   "brand": "洛黴欣陰道軟膠囊 LOMEXIN",
+   "ingredient": "fenticonazole nitrate",
+   "device": "陰道用軟膠囊劑｜處方藥",
+   "licenseNo": "衛署藥輸字第020053號"
   },
   {
    "brand": "\"派頓\"勝碘陰道栓劑２００毫克（普威隆碘） SAINT-IODINE VAGINAL SUPPOSITORIES 200MG \"PATRON\" (POVIDONE-IODINE)",

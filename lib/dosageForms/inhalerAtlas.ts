@@ -7,6 +7,8 @@ const CLASS_RULES: [string, RegExp][] = [
   ['LAMA', /tiotropium|umeclidinium|glycopyrronium/i],
   ['SABA', /salbutamol|fenoterol|terbutaline/i],
   ['SAMA', /ipratropium/i],
+  ['PAH', /iloprost/i],
+  ['MUC', /mesna/i],
 ];
 
 export function inhalerClass(ingredient: string): string {
@@ -19,6 +21,8 @@ export const CLASS_LEGEND: [string, string][] = [
   ['LABA', '長效乙二型交感神經刺激劑（indacaterol、olodaterol、vilanterol 為每日一次的超長效）'],
   ['LAMA', '長效抗膽鹼藥物'],
   ['ICS', '吸入型類固醇（用完需漱口）'],
+  ['PAH', '肺動脈高血壓用藥（iloprost，需專用霧化器）'],
+  ['MUC', '化痰劑（黏液溶解）'],
 ];
 
 // 產品照片與一般用法：取自使用者提供並已授權的《台灣目前常用吸入藥物及吸入器圖鑑》。

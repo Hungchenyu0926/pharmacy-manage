@@ -6,7 +6,8 @@ import { mdiT, turbuhalerT, elliptaT, accuhalerT, capsuleT, respimatT, nebulizer
 // 品牌依食藥署藥品許可證開放資料（InfoId 36）篩選：未註銷且有效日期未過，查證日 2026-11-30。
 // 已註銷而未列：Pulmicort（都保／懸浮吸入液）、Spiriva HandiHaler（膠囊）、Bricanyl、Seebri Breezhaler、
 // Symbicort Turbuhaler 80/4.5、Serevent、Oxis、Airomir、Atrovent 定量噴霧。
-// 尚無專頁：Foster NEXThaler（衛部藥輸字第026816、027946號）、Bufomix Easyhaler（衛部藥輸字第028118號）。
+// 2026-12-02 全面盤點後補上：Foster NEXThaler 列在易利達頁（同為「開蓋即上藥」），Bufomix Easyhaler 列在都保頁（同成分；操作不同，
+// 品牌表已註明），Ventavis 與 mesna 吸入液列在噴霧器頁。這三種裝置仍無專屬操作步驟，衛教時依仿單。
 
 const inhalerSources = [
   { label: 'GINA（Global Initiative for Asthma）年度報告', url: 'https://ginasthma.org/reports/' },
@@ -191,6 +192,7 @@ export const inhalerTurbuhaler: DosageForm = {
   brands: [
     { brand: '吸必擴都保定量粉狀吸入劑 Symbicort Turbuhaler 160/4.5', ingredient: 'budesonide＋formoterol', device: '都保｜含類固醇', licenseNo: '衛署藥輸字第023265號' },
     { brand: '吸必擴都保定量粉狀吸入劑 Symbicort Turbuhaler 320/9', ingredient: 'budesonide＋formoterol', device: '都保｜含類固醇', licenseNo: '衛署藥輸字第023980號' },
+    { brand: '布芬司粉狀吸入劑 320/9 微克/劑量 Bufomix Easyhaler', ingredient: 'budesonide＋formoterol', device: '易吸樂 Easyhaler｜含類固醇｜操作與都保不同：先搖、按壓一下上藥再吸，依仿單', licenseNo: '衛部藥輸字第028118號' },
   ],
   brandsCheckedAt: VERSION,
   sources: inhalerSources,
@@ -263,6 +265,8 @@ export const inhalerEllipta: DosageForm = {
     { brand: '潤娃易利達 Relvar Ellipta 184/22', ingredient: 'fluticasone furoate＋vilanterol', device: '易利達｜含類固醇', licenseNo: '衛部藥輸字第027034號' },
     { brand: '肺樂喜易利達 Trelegy Ellipta 92/55/22', ingredient: 'fluticasone furoate＋umeclidinium＋vilanterol', device: '易利達｜含類固醇', licenseNo: '衛部藥輸字第027395號' },
     { brand: '肺樂喜易利達 Trelegy Ellipta 184/55/22', ingredient: 'fluticasone furoate＋umeclidinium＋vilanterol', device: '易利達｜含類固醇', licenseNo: '衛部藥輸字第028240號' },
+    { brand: '肺舒坦耐舒樂乾粉吸入劑 100/6 Foster NEXThaler', ingredient: 'beclomethasone＋formoterol', device: '耐舒樂 NEXThaler｜含類固醇｜同樣開蓋即上藥、吸完關蓋，細節依仿單', licenseNo: '衛部藥輸字第026816號' },
+    { brand: '肺舒坦耐舒樂乾粉吸入劑 200/6 Foster NEXThaler', ingredient: 'beclomethasone＋formoterol', device: '耐舒樂 NEXThaler｜含類固醇｜同樣開蓋即上藥、吸完關蓋，細節依仿單', licenseNo: '衛部藥輸字第027946號' },
   ],
   brandsCheckedAt: VERSION,
   sources: inhalerSources,
@@ -545,6 +549,10 @@ export const inhalerNebulizer: DosageForm = {
   },
   brands: [
     { brand: '定喘樂單一劑量吸入液 Atrovent Nebuliser Solution 0.5 mg/2 mL', ingredient: 'ipratropium', device: '吸入用液劑（單一劑量）', licenseNo: '衛署藥輸字第018863號' },
+    { brand: '菲塔敏思 Ventavis Nebuliser Solution', ingredient: 'iloprost', device: '吸入用液劑｜肺動脈高血壓｜需原廠指定霧化器', licenseNo: '衛署罕藥輸字第000011號' },
+    { brand: '菲塔敏思 20 微克/毫升 Ventavis Nebuliser Solution', ingredient: 'iloprost', device: '吸入用液劑｜肺動脈高血壓｜需原廠指定霧化器', licenseNo: '衛部罕藥輸字第000053號' },
+    { brand: '"南光"美喜吸入用液劑 200 毫克/毫升 Mesa', ingredient: 'mesna', device: '吸入用液劑｜化痰', licenseNo: '衛署藥製字第043835號' },
+    { brand: '息汝痰吸入液 200 公絲/公撮 "信東" Siruta', ingredient: 'mesna', device: '吸入用液劑｜化痰', licenseNo: '衛署藥製字第044060號' },
     { brand: '冠喘衛單一劑量吸入液 Combivent UDV', ingredient: 'ipratropium＋salbutamol', device: '吸入用液劑（單一劑量）', licenseNo: '衛署藥輸字第023357號' },
     { brand: '倍舒美吸入液 Besmate', ingredient: 'ipratropium＋salbutamol', device: '吸入用液劑', licenseNo: '衛署藥製字第049369號' },
     { brand: '適氣寧吸入液 Ipratramol', ingredient: 'ipratropium＋salbutamol', device: '吸入用液劑', licenseNo: '衛署藥製字第055577號' },

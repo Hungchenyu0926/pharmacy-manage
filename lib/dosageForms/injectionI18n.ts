@@ -347,8 +347,8 @@ export const teriparatidePenT: Handouts = {
 };
 
 export const osteoporosisLongActingT: Handouts = {
-  en: t('Long-acting osteoporosis injection: what to do', [
-    'Check whether your injection is every six months or every month.',
+  en: t('Long-acting osteoporosis injection or infusion: what to do', [
+    'Check which one you get: a once-a-year drip, an injection every three or six months, or a monthly injection.',
     'Write the date of your next injection on a calendar or phone and come back on time.',
     'If you take the medicine home from the pharmacy, keep it in the fridge and bring it to your appointment in a cool bag.',
     'Before the injection, tell your doctor if you plan a tooth extraction, a dental implant, or surgery soon.',
@@ -357,11 +357,11 @@ export const osteoporosisLongActingT: Handouts = {
   ], ['For the six-monthly injection, being late for too long weakens your bones. Keep to the schedule.',
     'After a year of the monthly injection, your doctor will switch you to another osteoporosis medicine. Keep up the treatment.',
     'Always tell your dentist that you are on an osteoporosis injection.',
-    'Walk often, keep floors at home dry, and be careful not to fall.'],
+    'Drink plenty of water before and after the drip. For a few days afterwards you may have a fever or body aches; this usually goes away on its own. Ask your pharmacist if you feel unwell.'],
   ['Numbness or tingling in the hands, feet, or around the mouth, or muscle cramps', 'Jaw pain, loose teeth, or a tooth extraction wound that does not heal',
     'New pain in the thigh or groin', 'Chest pain, weakness on one side, or slurred speech (get medical help right away)']),
-  vi: t('Thuốc tiêm loãng xương tác dụng dài: cần làm gì', [
-    'Xác nhận thuốc của bạn là nửa năm tiêm một lần hay mỗi tháng một lần.',
+  vi: t('Thuốc tiêm, truyền loãng xương tác dụng dài: cần làm gì', [
+    'Xác nhận bạn dùng loại nào: truyền dịch mỗi năm một lần, tiêm ba tháng hoặc nửa năm một lần, hay tiêm mỗi tháng một lần.',
     'Ghi ngày tiêm lần sau vào lịch hoặc điện thoại, tái khám đúng hẹn.',
     'Nếu mang thuốc từ nhà thuốc về nhà, để trong tủ lạnh, khi tái khám dùng túi giữ lạnh mang đi.',
     'Trước khi tiêm, báo bác sĩ nếu sắp nhổ răng, cấy ghép răng hoặc phẫu thuật.',
@@ -370,10 +370,10 @@ export const osteoporosisLongActingT: Handouts = {
   ], ['Với thuốc nửa năm một lần, tiêm trễ quá lâu sẽ làm xương yếu đi, nhớ tiêm đúng hẹn.',
     'Thuốc tiêm mỗi tháng sau một năm bác sĩ sẽ đổi sang thuốc loãng xương khác, cần tiếp tục điều trị.',
     'Khi khám răng, nhất định phải nói bạn đang tiêm thuốc loãng xương.',
-    'Đi bộ thường xuyên, giữ sàn nhà khô ráo, cẩn thận té ngã.'],
+    'Trước và sau khi truyền dịch hãy uống nhiều nước; vài ngày sau có thể sốt, đau nhức toàn thân, thường tự khỏi, nếu khó chịu hãy hỏi dược sĩ.'],
   ['Tê bì tay chân hoặc quanh miệng, chuột rút', 'Đau hàm, răng lung lay, vết nhổ răng mãi không lành', 'Đau mới ở đùi hoặc vùng bẹn', 'Đau ngực, yếu một bên tay chân, nói ngọng (đi khám ngay)']),
-  id: t('Suntikan osteoporosis kerja panjang: yang perlu dilakukan', [
-    'Pastikan suntikan Anda setiap enam bulan atau setiap bulan.',
+  id: t('Suntikan atau infus osteoporosis kerja panjang: yang perlu dilakukan', [
+    'Pastikan jenisnya: infus setahun sekali, suntikan tiap tiga atau enam bulan, atau suntikan setiap bulan.',
     'Catat tanggal suntikan berikutnya di kalender atau ponsel, kontrol tepat waktu.',
     'Jika obat dibawa pulang dari apotek, simpan di kulkas dan bawa ke klinik dengan tas pendingin.',
     'Sebelum disuntik, beri tahu dokter jika akan cabut gigi, implan gigi, atau operasi.',
@@ -382,10 +382,10 @@ export const osteoporosisLongActingT: Handouts = {
   ], ['Untuk suntikan enam bulanan, terlambat terlalu lama membuat tulang melemah; ingat tepat waktu.',
     'Setelah setahun suntikan bulanan, dokter akan mengganti dengan obat osteoporosis lain; lanjutkan pengobatan.',
     'Saat ke dokter gigi, selalu sampaikan bahwa Anda memakai suntikan osteoporosis.',
-    'Sering berjalan kaki, jaga lantai rumah tetap kering, hati-hati jangan jatuh.'],
+    'Minum banyak air sebelum dan sesudah infus; beberapa hari setelahnya bisa demam atau pegal seluruh tubuh, biasanya hilang sendiri; jika tidak nyaman, tanyakan apoteker.'],
   ['Kesemutan di tangan, kaki, atau sekitar mulut, atau kram otot', 'Nyeri rahang, gigi goyang, atau luka cabut gigi tidak sembuh', 'Nyeri baru di paha atau selangkangan', 'Nyeri dada, lemah di satu sisi tubuh, atau bicara pelo (segera ke dokter)']),
-  th: t('ยาฉีดกระดูกพรุนออกฤทธิ์นาน: ต้องทำอย่างไร', [
-    'ตรวจดูว่ายาของคุณฉีดทุกหกเดือนหรือทุกเดือน',
+  th: t('ยาฉีดและยาหยดกระดูกพรุนออกฤทธิ์นาน: ต้องทำอย่างไร', [
+    'ตรวจดูว่าคุณได้ยาแบบไหน: ยาหยดเข้าเส้นปีละครั้ง ยาฉีดทุกสามหรือหกเดือน หรือยาฉีดทุกเดือน',
     'จดวันฉีดครั้งต่อไปในปฏิทินหรือโทรศัพท์ และมาตามนัดให้ตรงเวลา',
     'ถ้ารับยาจากร้านยากลับบ้าน ให้เก็บในตู้เย็น และใส่กระเป๋าเก็บความเย็นนำไปตอนพบแพทย์',
     'ก่อนฉีด ให้บอกแพทย์ถ้ากำลังจะถอนฟัน ฝังรากฟันเทียม หรือผ่าตัด',
@@ -394,10 +394,10 @@ export const osteoporosisLongActingT: Handouts = {
   ], ['ยาฉีดทุกหกเดือน ถ้าฉีดช้าไปนานกระดูกจะแย่ลง ต้องฉีดให้ตรงนัด',
     'ยาฉีดทุกเดือนครบหนึ่งปีแล้ว แพทย์จะเปลี่ยนเป็นยากระดูกพรุนตัวอื่น ต้องรักษาต่อ',
     'เวลาไปหาทันตแพทย์ ต้องบอกเสมอว่าฉีดยากระดูกพรุนอยู่',
-    'เดินบ่อย ๆ รักษาพื้นบ้านให้แห้ง และระวังหกล้ม'],
+    'ก่อนและหลังให้ยาหยดเข้าเส้นให้ดื่มน้ำมาก ๆ หลังจากนั้นสองสามวันอาจมีไข้ ปวดเมื่อยทั้งตัว มักหายเอง ถ้าไม่สบายให้ถามเภสัชกร'],
   ['ชาที่มือ เท้า หรือรอบปาก หรือเป็นตะคริว', 'ปวดขากรรไกร ฟันโยก หรือแผลถอนฟันไม่หาย', 'ปวดที่ต้นขาหรือขาหนีบขึ้นมาใหม่', 'เจ็บหน้าอก อ่อนแรงซีกหนึ่ง หรือพูดไม่ชัด (ไปพบแพทย์ทันที)']),
-  tl: t('Pangmatagalang injection para sa osteoporosis: ano ang gagawin', [
-    'Alamin kung ang injection mo ay tuwing anim na buwan o buwan-buwan.',
+  tl: t('Pangmatagalang injection o suwero para sa osteoporosis: ano ang gagawin', [
+    'Alamin kung alin ang sa iyo: suwero isang beses sa isang taon, injection tuwing tatlo o anim na buwan, o buwanang injection.',
     'Isulat sa kalendaryo o phone ang petsa ng susunod na injection at bumalik sa tamang oras.',
     'Kung iuuwi mo ang gamot mula sa botika, itago sa ref at dalhin sa appointment gamit ang cooler bag.',
     'Bago ang injection, sabihin sa doktor kung magpapabunot o magpapa-implant ng ngipin, o maooperahan.',
@@ -406,7 +406,7 @@ export const osteoporosisLongActingT: Handouts = {
   ], ['Sa injection tuwing anim na buwan, ang matagal na pagkaantala ay nagpapahina ng buto; sundin ang iskedyul.',
     'Pagkatapos ng isang taon ng buwanang injection, papalitan ng doktor ng ibang gamot sa osteoporosis; ituloy ang gamutan.',
     'Laging sabihin sa dentista na nagpapa-injection ka para sa osteoporosis.',
-    'Maglakad nang madalas, panatilihing tuyo ang sahig sa bahay, at mag-ingat na hindi madapa.'],
+    'Uminom ng maraming tubig bago at pagkatapos ng suwero; sa loob ng ilang araw ay maaaring lagnatin o mangalay ang buong katawan, kadalasang kusang nawawala; magtanong sa parmasyutiko kung masama ang pakiramdam.'],
   ['Pamamanhid o pangingilig ng kamay, paa, o paligid ng bibig, o pulikat', 'Pananakit ng panga, umuugang ngipin, o sugat ng binunot na ngipin na hindi gumagaling',
     'Bagong pananakit sa hita o singit', 'Pananakit ng dibdib, panghihina ng isang bahagi ng katawan, o pagkautal (magpatingin agad)']),
 };

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "brands": [
   {
    "brand": "氯黴素液耳科用 CHLORAMPHENICOL OTIC SOLUTION \"Sintong\"",
@@ -18,6 +18,12 @@
    "ingredient": "hydrocortisone＋ciprofloxacin hcl",
    "device": "點耳液劑｜處方藥",
    "licenseNo": "衛署藥製字第048220號"
+  },
+  {
+   "brand": "\"杏輝\"美康耳用滴劑 MYCOMB OTIC DROPS \"SINPHAR\"",
+   "ingredient": "neomycin (sulfate)＋gramicidin＋nystatin＋triamcinolone acetonide",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥製字第022867號"
   },
   {
    "brand": "耳多贊邦點耳液劑 OTOZAMBON EAR DROPS",
@@ -42,6 +48,12 @@
    "ingredient": "polymyxin b sulfate＋lidocaine hcl＋neomycin sulfate",
    "device": "點耳液劑｜處方藥",
    "licenseNo": "衛部藥製字第059734號"
+  },
+  {
+   "brand": "寶耳康耳用滴劑 Protectier Otic Drops",
+   "ingredient": "triamcinolone acetonide＋gramicidin＋nystatin＋neomycin (sulfate)",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛部藥製字第059069號"
   },
   {
    "brand": "耳得康耳滴劑 Odicon Eardrops",

@@ -18,9 +18,11 @@ EYE_OINT = {'點眼膏劑', '眼用軟膏劑', '眼用凝膠劑'}
 NASAL = {'鼻用噴液劑', '鼻用懸液劑', '鼻用噴液懸浮劑', '鼻用氣化噴霧劑', '點鼻液劑'}
 EAR = {'點耳液劑', '耳用滴劑'}
 SYSTEMIC_PATCH_IN_PATCH = re.compile(r'NITROGLYCERIN|NICOTINE', re.I)
-VAGINAL = {'陰道錠', '陰道栓劑', '陰道用凝膠劑', '陰道用乳膏劑'}
-ORAL_LIQUID = {'內服液劑', '糖漿劑', '口服液劑', '懸液劑'}
-RECONSTITUTE = {'懸液用粉劑', '懸液用顆粒劑', '口服懸液用粉劑', '糖漿用顆粒劑', '糖漿用粉劑'}
+VAGINAL = {'陰道錠', '陰道栓劑', '陰道用凝膠劑', '陰道用乳膏劑', '陰道用軟膠囊劑', '陰道避孕環', '陰道釋放系統'}
+# 2026-12-02 全面盤點後補上：酏劑、口服滴劑、內服乳劑、各種「懸浮液」寫法
+ORAL_LIQUID = {'內服液劑', '糖漿劑', '口服液劑', '懸液劑', '酏劑', '內服乳劑', '口服懸液劑', '內服懸液劑', '口服溶液劑', '懸浮液'}
+RECONSTITUTE = {'懸液用粉劑', '懸液用顆粒劑', '口服懸液用粉劑', '糖漿用顆粒劑', '糖漿用粉劑', '懸浮液用顆粒劑', '懸浮劑'}
+NOT_ORAL_LIQUID = re.compile(r'疫苗|VACCINE|I-131', re.I)
 FASTING_TAB = re.compile(r'SEMAGLUTIDE|ALENDRON|RISEDRON|IBANDRON', re.I)
 
 
@@ -34,13 +36,20 @@ def classify(form: str, ingredient: str, name: str = ''):
         return 'vaginal'
     if form == '栓劑':
         return 'suppository'
-    if form in ORAL_LIQUID:
+    # 劑型只寫「滴劑」的：名稱有「耳」是點耳劑，其餘是口服滴劑
+    if form == '滴劑':
+        return 'ear-drops' if re.search(r'耳|\bOTIC\b', name, re.I) else 'oral-liquid'
+    # 劑型只寫「溶液劑」的：只收名稱標明口服的（排除外用、喉噴、口頰黏膜吸收）
+    if form == '溶液劑' and re.search(r'口服|SYRUP|ORAL SOLUTION', name, re.I) and not NOT_ORAL_LIQUID.search(name):
+        return 'oral-liquid'
+    if form in ORAL_LIQUID and not NOT_ORAL_LIQUID.search(name):
         return 'oral-liquid'
     if form in RECONSTITUTE:
         return 'reconstitute'
-    if re.search(r'口溶|崩散', form):
+    # 口頰錠、口頰溶片（如 fentanyl 口頰劑型）放在口溶錠頁
+    if re.search(r'口溶|崩散|口頰錠|口頰溶片', form):
         return 'odt'
-    if re.search(r'持續|緩釋|控釋|延長|腸溶', form) and re.search(r'錠|膠囊|顆粒', form):
+    if re.search(r'持續|緩釋|控釋|延長|腸溶|長效', form) and re.search(r'錠|膠囊|顆粒', form):
         return 'modified-release'
     if form == '口內膏':
         return 'oral-paste'

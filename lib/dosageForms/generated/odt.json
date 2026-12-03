@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "brands": [
   {
    "brand": "諾快寧口溶錠1000毫克 CURAM 1000MG DISPERSIBLE TABLETS",
@@ -138,6 +138,66 @@
    "ingredient": "donepezil hydrochloride",
    "device": "口腔崩散錠｜處方藥",
    "licenseNo": "衛部藥輸字第027473號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 100微公克 Fentora Buccal Tablets 100mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026562號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 400微公克 Fentora Buccal Tablets 400mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026561號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 600微公克 Fentora Buccal Tablets 600mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026563號"
+  },
+  {
+   "brand": "吩妥拉口頰錠 800微公克 Fentora Buccal Tablets 800mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026559號"
+  },
+  {
+   "brand": "吩妥拉口頰錠200微公克 Fentora Buccal Tablets 200mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰錠｜處方藥",
+   "licenseNo": "衛部藥輸字第026560號"
+  },
+  {
+   "brand": "平舒疼口頰溶片1200微公克 PAINKYL fentanyl (buccal soluble films) 1200mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025985號"
+  },
+  {
+   "brand": "平舒疼口頰溶片200微公克 PAINKYL fentanyl (buccal soluble films) 200mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025981號"
+  },
+  {
+   "brand": "平舒疼口頰溶片400微公克 PAINKYL fentanyl (buccal soluble films) 400mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025982號"
+  },
+  {
+   "brand": "平舒疼口頰溶片600微公克 PAINKYL fentanyl (buccal soluble films) 600mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025983號"
+  },
+  {
+   "brand": "平舒疼口頰溶片800微公克 PAINKYL fentanyl (buccal soluble films) 800mcg",
+   "ingredient": "fentanyl citrate",
+   "device": "口頰溶片｜處方藥",
+   "licenseNo": "衛署藥輸字第025984號"
   },
   {
    "brand": "理冒敏福口溶錠 Fucole Minlife Orally Disintegrating Tablets",

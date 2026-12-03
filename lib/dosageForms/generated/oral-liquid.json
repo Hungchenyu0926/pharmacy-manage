@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "brands": [
   {
    "brand": "濟而剛 口服液 ZIAGEN ORAL SOLUTION",
@@ -108,6 +108,12 @@
    "ingredient": "acetaminophen (eq to paracetamol)",
    "device": "內服液劑｜指示藥",
    "licenseNo": "衛署藥製字第036953號"
+  },
+  {
+   "brand": "克熱痛懸浮液100毫克/毫升(乙醯胺酚) DE-FEVER SUSPENSION 100MG/ML (ACETAMINOPHEN)",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "內服懸液劑｜指示藥",
+   "licenseNo": "衛署藥製字第037079號"
   },
   {
    "brand": "克燒小兒解熱鎮痛液２４毫克/毫升 Kids only feverfree Solution 24mg/ml",
@@ -824,10 +830,34 @@
    "licenseNo": "衛署藥製字第033949號"
   },
   {
+   "brand": "\"人人\" 溴敏達酏劑 EXTAMINE-P ELIXIR \"GCPC\"",
+   "ingredient": "brompheniramine maleate＋phenylephrine hcl",
+   "device": "酏劑｜指示藥",
+   "licenseNo": "衛署藥製字第038138號"
+  },
+  {
+   "brand": "\"寶齡\" 可利治敏酏劑 CORTIMIN ELIXIR \"BOWLIN\"",
+   "ingredient": "brompheniramine maleate＋phenylephrine hcl",
+   "device": "酏劑｜指示藥",
+   "licenseNo": "衛署藥製字第016412號"
+  },
+  {
    "brand": "\"約克\" 舒鼻樂糖漿 SUBILO SYRUPS \"Y.K.\"",
    "ingredient": "brompheniramine maleate＋phenylephrine hcl",
    "device": "糖漿劑｜指示藥",
    "licenseNo": "衛署藥製字第022780號"
+  },
+  {
+   "brand": "\"長安\"妥克敏酏劑 TOKERMIN ELIXIRS \"C.A.\"",
+   "ingredient": "brompheniramine maleate＋phenylephrine hcl",
+   "device": "酏劑｜指示藥",
+   "licenseNo": "衛署藥製字第021321號"
+  },
+  {
+   "brand": "欣得康酏劑 SINTAPP ELIXIR",
+   "ingredient": "brompheniramine maleate＋phenylephrine hcl",
+   "device": "酏劑｜指示藥",
+   "licenseNo": "衛署藥製字第022107號"
   },
   {
    "brand": "欣敏樂內服液劑 XIN MIN RE SOLUTION",
@@ -2294,6 +2324,12 @@
    "licenseNo": "衛署藥製字第055294號"
   },
   {
+   "brand": "\"晟德\" 地高新酏劑 50 微公絲/公撮 CARDIACIN ELIXIR 50MCG/ML \"CENTER\"",
+   "ingredient": "digoxin",
+   "device": "酏劑｜處方藥",
+   "licenseNo": "衛署藥製字第047126號"
+  },
+  {
    "brand": "\"生達\" 優喉溶液2.5公絲/公撮 EUFAN SOLUTION 2.5MG/ML \"STANDARD\"",
    "ingredient": "dimemorfan phosphate＋dimemorfan phosphate",
    "device": "內服液劑｜處方藥",
@@ -2750,6 +2786,12 @@
    "licenseNo": "衛署藥製字第046242號"
   },
   {
+   "brand": "\"生達\"吐必止懸浮液１公絲/公撮（多普利杜） DOMPEDON SUSPENSION 1MG/ML \"STANDARD\" (DOMPERIDONE)",
+   "ingredient": "domperidone",
+   "device": "懸浮液｜處方藥",
+   "licenseNo": "衛署藥製字第041481號"
+  },
+  {
    "brand": "“榮民”平吐寧懸液劑 1 毫克/毫升 Tonine Suspension 1mg/mL",
    "ingredient": "domperidone",
    "device": "懸液劑｜處方藥",
@@ -2852,6 +2894,12 @@
    "licenseNo": "衛署藥製字第040251號"
   },
   {
+   "brand": "飛癲寧口服溶液2.2毫克/毫升 Fintepla Oral Solution 2.2 mg/mL",
+   "ingredient": "fenfluramine hcl",
+   "device": "口服溶液劑｜處方藥",
+   "licenseNo": "衛部罕藥輸字第000110號"
+  },
+  {
    "brand": "〝晟德〞適喘寧液０．５公絲/公撮 STROLIN LIQUID 0.5MG/ML \"CENTER\"",
    "ingredient": "fenoterol hydrobromide",
    "device": "糖漿劑｜處方藥",
@@ -2870,22 +2918,40 @@
    "licenseNo": "衛署藥製字第050253號"
   },
   {
+   "brand": "富鐵好滴劑 FERRUM HAUSMANN DROPS",
+   "ingredient": "ferric hydroxide polymaltose",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022368號"
+  },
+  {
    "brand": "\"瑞安\" 福滿內服液劑10毫克/毫升 \"PURZER\" FUMIDE ORAL SOLUTION 10MG/ML",
    "ingredient": "furosemide",
    "device": "內服液劑｜處方藥",
    "licenseNo": "衛署藥製字第044046號"
   },
   {
-   "brand": "輪達停口服活性五價輪狀病毒疫苗 RotaTeq (Rotavirus vaccine, live, oral, pentavalent)",
-   "ingredient": "g4 reassortant＋g3 reassortant＋p1 reassortant＋g1 reassortant＋g2 reassortant",
-   "device": "內服液劑｜處方藥",
-   "licenseNo": "衛署菌疫輸字第000825號"
-  },
-  {
    "brand": "“晟德”釋癲停內服液劑 Remaltin Oral Solution “Center”",
    "ingredient": "gabapentin",
    "device": "內服液劑｜處方藥",
    "licenseNo": "衛署藥製字第049713號"
+  },
+  {
+   "brand": "\"克里薩斯\"瑙狀元銀杏滴劑 BRAIXIN DROPS",
+   "ingredient": "ginkgo biloba extract",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第043526號"
+  },
+  {
+   "brand": "\"愛福好\"通血脈滴劑9.6毫克/毫升（銀杏葉類黃酮配醣體） GINKGO DROPS 9.6MG/ML \"AIFUHAO\"(GINKGOFLAVONGLYCOSIDE)",
+   "ingredient": "ginkgo biloba extract",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第038274號"
+  },
+  {
+   "brand": "\"應元\"血利通滴劑９．６毫克（銀杏葉類黃酮配醣體） CIRLITON DROPS 9.6MG(GINKGOFLAVONGLYCOSIDES)\"Y.Y.\"",
+   "ingredient": "ginkgo biloba extract",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥製字第037668號"
   },
   {
    "brand": "\"杏輝\"杏銀液９．６公絲/公撮（白果配醣體） GINKGO SOLUTION 9.6MG/ML \"SINPHAR\" (GINKGOFLAVONGLYCOSIDE)",
@@ -2912,6 +2978,12 @@
    "licenseNo": "衛署藥製字第039008號"
   },
   {
+   "brand": "享寧滴劑9.6毫克/毫升(銀杏葉類黃酮配糖體) SCHNIN DROPS 9.6 MG/ML (GINKGOFLAVON GLYCOSIDE)",
+   "ingredient": "ginkgo biloba extract",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第038736號"
+  },
+  {
    "brand": "利活行液9.6毫克/毫升 RIVOSIN SOLUTION 9.6MG/ML",
    "ingredient": "ginkgo biloba extract",
    "device": "內服液劑｜處方藥",
@@ -2924,10 +2996,28 @@
    "licenseNo": "衛署藥製字第037585號"
   },
   {
+   "brand": "\"循克\"天方銀杏滴劑(銀杏葉類黃酮配醣體) TENFON GINKGO DROPS(GINKGOFLAVONGLYCOSIDE)",
+   "ingredient": "ginkgo biloba extract((9.6mg ginkgo flavonglycosides calculated as quercetin,kaempferol and isorhamnetin,2.4mg terpenlactones )",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第038821號"
+  },
+  {
    "brand": "\"約克\"循保寧液9.6毫克/毫升 Ginbonin Solution 9.6 mg/ml \"Y.K.\"",
    "ingredient": "ginkgo biloba extract((9.6mg ginkgo flavonglycosides calculated as quercetin,kaempferol and isorhamnetin,2.4mg terpenlactones )",
    "device": "內服液劑｜指示藥",
    "licenseNo": "衛署藥製字第038731號"
+  },
+  {
+   "brand": "“汎生”杏酮滴劑 9.6毫克/毫升 Xington Drops 9.6 mg/ml“Panbiotic”",
+   "ingredient": "ginkgo biloba extract((9.6mg ginkgo flavonglycosides calculated as quercetin,kaempferol and isorhamnetin,2.4mg terpenlactones )",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥製字第049033號"
+  },
+  {
+   "brand": "杏葆滴劑9.6毫克/毫升(銀杏葉類黃酮配醣體) EUMED DROPS 9.6MG/ML(GINGOFLAVONGLYCOSIDES)",
+   "ingredient": "ginkgo biloba extract((9.6mg ginkgo flavonglycosides calculated as quercetin,kaempferol and isorhamnetin,2.4mg terpenlactones )",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第037669號"
   },
   {
    "brand": "\"黃氏\" 循克滴劑9.6毫克/毫升（銀杏葉類黃酮配醣體） GIKO DROPS 9.6MG/ML \"H.S.\" (GINKGOFLAVONGLYCOSIDES)",
@@ -2936,10 +3026,28 @@
    "licenseNo": "衛署藥製字第036332號"
   },
   {
+   "brand": "\"寶齡\"樂立循滴劑４０毫克/毫升（銀杏葉類黃酮配醣體） CIRCULON DROPS 40MG/ML \"PBF\"(GINKGOFLAVON GLYCOSIDES)",
+   "ingredient": "ginkgo biloba extract(eq. to 9.6mg ginkgo flavonglycosides calculated as quercetin, kaempferol and isorhamnetin )",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第036476號"
+  },
+  {
+   "brand": "循利寧滴劑 Shunlinin Drops",
+   "ingredient": "ginkgo biloba extract(eq. to 9.6mg ginkgo flavonglycosides calculated as quercetin, kaempferol and isorhamnetin )",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第037561號"
+  },
+  {
    "brand": "三石血順通滴劑 Tristone Drops",
    "ingredient": "ginkgo biloba folium extract",
    "device": "內服液劑｜指示藥",
    "licenseNo": "衛署藥製字第036602號"
+  },
+  {
+   "brand": "\"大豐\" 暢脈滴劑9.6毫克/毫升(銀杏葉類黃酮配醣體) Veincurrent Drops 9.6mg/ml \"T.F.\" (Ginkgoflavoneglycosides)",
+   "ingredient": "ginkgo biloba purified extract (equivalent to 9.6mg ginkgoflavoneglycosides calculated as quercetin, kaempferol and isorhamnetin)",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第039062號"
   },
   {
    "brand": "阿莎力液 A-SALI SOLUTION",
@@ -3422,6 +3530,12 @@
    "licenseNo": "衛署藥製字第019299號"
   },
   {
+   "brand": "哈樂寧滴劑 HALOLIUM DROPS \"ROYAL\"",
+   "ingredient": "haloperidol",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥製字第020879號"
+  },
+  {
    "brand": "易寧優液(哈羅嗶利杜) BININ-U SOLUTION (HALOPERIDOL)",
    "ingredient": "haloperidol",
    "device": "內服液劑｜處方藥",
@@ -3432,12 +3546,6 @@
    "ingredient": "haloperidol",
    "device": "內服液劑｜處方藥",
    "licenseNo": "衛署藥製字第030383號"
-  },
-  {
-   "brand": "安在時Ｂ型肝炎疫苗 ENGERIX -B",
-   "ingredient": "hepatitis b, antigen, surface",
-   "device": "懸液劑｜處方藥",
-   "licenseNo": "衛署菌疫輸字第000301號"
   },
   {
    "brand": "\"信東\" 信達康液 SINTABEX SOLUTION \"S.T.\"",
@@ -3594,6 +3702,12 @@
    "ingredient": "kaolin (white)(bolus alba)＋pectin",
    "device": "懸液劑｜指示藥",
    "licenseNo": "內衛藥製字第005500號"
+  },
+  {
+   "brand": "克瀉素乳劑 ANTI-DIA EMULSION.",
+   "ingredient": "kaolin colloidal＋pectin",
+   "device": "內服乳劑｜指示藥",
+   "licenseNo": "內衛藥製字第012107號"
   },
   {
    "brand": "\"生達\"高克痢懸乳液 PECOLIN SUSPENSION \"STANDARD\"",
@@ -3866,6 +3980,12 @@
    "licenseNo": "衛署藥製字第005662號"
   },
   {
+   "brand": "得胃康懸浮液 GASTRON EXTRA SUSPENSION",
+   "ingredient": "magnesium carbonate＋aluminum hydroxide (dried gel)",
+   "device": "內服懸液劑｜指示藥",
+   "licenseNo": "衛署藥製字第038175號"
+  },
+  {
    "brand": "優順康懸液 STOMACON SUSPENSION",
    "ingredient": "magnesium carbonate＋aluminum hydroxide dried gel",
    "device": "懸液劑｜指示藥",
@@ -3956,10 +4076,22 @@
    "licenseNo": "內衛藥製字第010696號"
   },
   {
+   "brand": "邁芮倍口服溶液 LIVMARLI Oral Solution",
+   "ingredient": "maralixibat chloride",
+   "device": "口服溶液劑｜處方藥",
+   "licenseNo": "衛部罕藥輸字第000093號"
+  },
+  {
    "brand": "\"人人\"每非那懸浮液１６１/４公絲 MEFENA SUSPENSION 161/4MG (MEFENAMIC ACID) \"GCPC\"",
    "ingredient": "mefenamic acid",
    "device": "懸液劑｜處方藥",
    "licenseNo": "衛署藥製字第022284號"
+  },
+  {
+   "brand": "\"生達\"保適當懸浮液（每非那） PASSTON SUSPENSION \"STANDARD\" (MEFENAMIC ACID)",
+   "ingredient": "mefenamic acid",
+   "device": "口服懸液劑｜處方藥",
+   "licenseNo": "衛署藥製字第021402號"
   },
   {
    "brand": "\"杏輝\"美格多口服懸浮液40毫克/毫升 Megetol Oral Suspension 40mg/mL \"Sinphar\"",
@@ -4008,6 +4140,12 @@
    "ingredient": "memantine hydrochloride",
    "device": "內服液劑｜處方藥",
    "licenseNo": "衛署藥製字第056707號"
+  },
+  {
+   "brand": "“美時”威智滴劑 Witgen Oral Drop“LOTUS”",
+   "ingredient": "memantine hydrochloride",
+   "device": "滴劑｜處方藥",
+   "licenseNo": "衛署藥製字第052438號"
   },
   {
    "brand": "咳舒佳液 COSICA LIQUID",
@@ -4286,6 +4424,12 @@
    "licenseNo": "衛署藥輸字第024768號"
   },
   {
+   "brand": "暢快拉拉滴劑7.5毫克/毫升 LaLa Fun Sodium Picosulfate Drops 7.5 mg/ml",
+   "ingredient": "picosulfate sodium",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第044130號"
+  },
+  {
    "brand": "絲丹蔻艾立通液7.5毫克/毫升 \"ELITON\" LIQUID 7.5MG/ML",
    "ingredient": "picosulfate sodium",
    "device": "內服液劑｜指示藥",
@@ -4392,6 +4536,12 @@
    "ingredient": "polygala fluidextract＋platycodon fluid extract＋chlorpheniramine maleate＋guaiacol glycolate (eq to glyceryl guaiacolate)＋ammonium chloride",
    "device": "糖漿劑｜指示藥",
    "licenseNo": "衛署藥製字第026416號"
+  },
+  {
+   "brand": "\"生達\"普治胃懸浮液 POLYGEL SUSPENSION \"STANDARD\"",
+   "ingredient": "polymagal＋dimethicone (eq to dimethylpolysiloxane or polydimethyl siloxane)",
+   "device": "懸浮液｜指示藥",
+   "licenseNo": "衛署藥製字第021794號"
   },
   {
    "brand": "“晟德”珀他昔內服液 Potamagcid Solution “Center”",
@@ -4694,6 +4844,12 @@
    "licenseNo": "內衛藥製字第015143號"
   },
   {
+   "brand": "敵敏克必酏劑 HISTAPP ELIXIR",
+   "ingredient": "pseudoephedrine hcl＋brompheniramine maleate",
+   "device": "酏劑｜指示藥",
+   "licenseNo": "衛署藥製字第011897號"
+  },
+  {
    "brand": "\"約克\"可嗽平糖漿 COSOPIN SYRUP \"Y.K.\"",
    "ingredient": "pseudoephedrine hcl＋chlorpheniramine maleate＋guaiacol glyceryl ether (eq to guaifenesin)＋codeine phosphate",
    "device": "糖漿劑｜處方藥",
@@ -4964,6 +5120,12 @@
    "licenseNo": "衛署藥製字第015237號"
   },
   {
+   "brand": "特魯希口服懸浮液 5毫克/毫升 Teglutik 5MG/ML Oral suspension",
+   "ingredient": "riluzole",
+   "device": "口服懸液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第028266號"
+  },
+  {
    "brand": "\"晟德\" 賽力多內服液劑1毫克/毫升 Seridol Oral Solution 1mg/ml \"Center\"",
    "ingredient": "risperidone",
    "device": "內服液劑｜處方藥",
@@ -5144,6 +5306,12 @@
    "licenseNo": "衛署藥製字第038303號"
   },
   {
+   "brand": "\"韋淳\"胃平寧乳劑 Simethicone STELLA",
+   "ingredient": "simethicone emulsion 30%",
+   "device": "內服乳劑｜指示藥",
+   "licenseNo": "衛部藥輸字第028204號"
+  },
+  {
    "brand": "皆樂懸液 MACGEL SUSPENSION \"YUNG SHIN\"",
    "ingredient": "simethicone emulsion 30%＋magnesium hydroxide＋aluminum hydroxide dried gel",
    "device": "懸液劑｜指示藥",
@@ -5204,6 +5372,12 @@
    "licenseNo": "衛署藥製字第056753號"
   },
   {
+   "brand": "易潔通濃縮口服液 Izinova concentrate for oral solution",
+   "ingredient": "sodium sulfate anhydrous (eq to sodium sulphate anhydrous)＋potassium sulfate＋magnesium sulphate heptahydrate",
+   "device": "溶液劑｜處方藥",
+   "licenseNo": "衛部藥輸字第029024號"
+  },
+  {
    "brand": "癲安液200毫克/毫升 Deproate Solution 200mg/mL",
    "ingredient": "sodium valproate",
    "device": "內服液劑｜處方藥",
@@ -5214,6 +5388,12 @@
    "ingredient": "sucralfate",
    "device": "懸液劑｜處方藥",
    "licenseNo": "衛署藥製字第048937號"
+  },
+  {
+   "brand": "〝生達〞保胃懸乳液 SCRAT SUSPENSION \"STANDARD\"",
+   "ingredient": "sucralfate",
+   "device": "懸浮液｜處方藥",
+   "licenseNo": "衛署藥製字第043945號"
   },
   {
    "brand": "\"應元\"糖漿 SYRUPUS SIMPLEX \"Y.Y.\"",
@@ -5468,6 +5648,12 @@
    "licenseNo": "衛署藥製字第037075號"
   },
   {
+   "brand": "\"長安\"鼻塞酏劑 RHINITIS ELIXIR",
+   "ingredient": "triprolidine hcl＋phenylephrine hcl",
+   "device": "酏劑｜指示藥",
+   "licenseNo": "衛署藥製字第026811號"
+  },
+  {
    "brand": "\"羅得\"鼻感寧液 BECANDINE SOLUTION \"R.T.\"",
    "ingredient": "triprolidine hcl＋pseudoephedrine hcl",
    "device": "內服液劑｜指示藥",
@@ -5508,6 +5694,42 @@
    "ingredient": "valproate sodium",
    "device": "內服液劑｜處方藥",
    "licenseNo": "衛署藥製字第035962號"
+  },
+  {
+   "brand": "\"意欣\"立樂鈣乳劑 BOCA Calcium emulsion \"LONG LIFE\"",
+   "ingredient": "vitamin a (vitamin a + vitamin d3)＋vitamin a water miscible＋calcium phosphate tribasic (calcium phosphate)",
+   "device": "內服乳劑｜處方藥",
+   "licenseNo": "衛部藥製字第058037號"
+  },
+  {
+   "brand": "好乖小兒滴劑 GOOD BABY DROPS \"C.J.\"",
+   "ingredient": "vitamin a palmitate＋ergocalciferol (vit d2calciferol)＋ascorbic acid (vit c)",
+   "device": "滴劑｜指示藥",
+   "licenseNo": "衛署藥製字第038499號"
+  },
+  {
+   "brand": "鈣立滿乳劑 OK Calcium Suspension",
+   "ingredient": "vitamin a＋cholecalciferol ( eq to vit d3) ( eq to vitamin d3)＋tricalcium phosphate",
+   "device": "內服乳劑｜處方藥",
+   "licenseNo": "衛署藥製字第056768號"
+  },
+  {
+   "brand": "鈣可補 乳劑 Calad Calcium Suspension",
+   "ingredient": "vitamin a＋tricalcium phosphate＋cholecalciferol ( eq to vit d3) ( eq to vitamin d3)",
+   "device": "內服乳劑｜處方藥",
+   "licenseNo": "衛署藥製字第050191號"
+  },
+  {
+   "brand": "\"生達\" 優乳鈣乳劑 ALL-RIGHT CALCIUM SUSPENSION \"STANDARD\"",
+   "ingredient": "vitamin a＋vitamin a (vitamin a + vitamin d3)＋calcium phosphate tribasic (calcium phosphate)",
+   "device": "內服乳劑｜處方藥",
+   "licenseNo": "衛署藥製字第040096號"
+  },
+  {
+   "brand": "立妥威溶液劑 RETROVIR SYRUP",
+   "ingredient": "zidovudine",
+   "device": "溶液劑｜處方藥",
+   "licenseNo": "衛署藥輸字第022014號"
   },
   {
    "brand": "賀必容內服液 Herbiron Oral Solution",

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "brands": [
   {
    "brand": "戒酒妥333毫克腸溶錠 ALGLUTOL 333 mg Delayed-Release Tablets",
@@ -12,6 +12,12 @@
    "ingredient": "acemetacin",
    "device": "持續性藥效膠囊劑｜處方藥",
    "licenseNo": "衛署藥製字第046072號"
+  },
+  {
+   "brand": "理冒治痛長效錠 650 毫克 Fucole-TP Extended Release Tablets 650mg",
+   "ingredient": "acetaminophen (eq to paracetamol)",
+   "device": "長效錠｜指示藥",
+   "licenseNo": "衛署藥製字第048970號"
   },
   {
    "brand": "\"強生\" 欣比腸溶微粒膠囊100毫克 JOHNPIRIN E.M. CAPSULES 100MG \"JOHNSON\"",
@@ -1838,6 +1844,24 @@
    "licenseNo": "衛部藥製字第059042號"
   },
   {
+   "brand": "亞眠靚長效錠 Somn Well XR Tablets",
+   "ingredient": "melatonin",
+   "device": "長效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第027800號"
+  },
+  {
+   "brand": "泰豪眠長效錠2毫克(褪黑激素) Circadin® 2 mg Prolonged-release Tablets",
+   "ingredient": "melatonin",
+   "device": "長效錠｜處方藥",
+   "licenseNo": "衛部藥輸字第029116號"
+  },
+  {
+   "brand": "\"安適凡特\"長效腸溶膜衣錠1200毫克 Mezavant XL, 1200mg gastro-resistant, prolonged release tablets",
+   "ingredient": "mesalazine(mesalamine)",
+   "device": "長效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第025351號"
+  },
+  {
    "brand": "美腸順 腸溶錠 400毫克 Mesaclon Enteric Film Coated Tablets 400 mg",
    "ingredient": "mesalazine(mesalamine)",
    "device": "腸溶膜衣錠｜處方藥",
@@ -3098,6 +3122,12 @@
    "licenseNo": "衛署藥製字第047457號"
   },
   {
+   "brand": "\"克能達\" 舒敏長效錠劑 TRAMAL RETARD 100MG",
+   "ingredient": "tramadol hcl",
+   "device": "長效膜衣錠｜處方藥",
+   "licenseNo": "衛署藥輸字第021840號"
+  },
+  {
    "brand": "\"美時\" 妙而通持續釋放錠１００毫克（鹽酸妥美度） MUACTION SUSTAINED RELEASE TABLETS 100MG \"Lotus\" (TRAMADOL HYDROCHLORIDE)",
    "ingredient": "tramadol hcl",
    "device": "持續性藥效錠｜處方藥",
@@ -3294,6 +3324,18 @@
    "ingredient": "verapamil hcl",
    "device": "持續性藥效錠｜處方藥",
    "licenseNo": "衛署藥輸字第019953號"
+  },
+  {
+   "brand": "使蒂諾斯長效錠6.25毫克 Stilnox CR Tablet 6.25 mg",
+   "ingredient": "zolpidem tartrate",
+   "device": "長效錠｜處方藥",
+   "licenseNo": "衛署藥輸字第024677號"
+  },
+  {
+   "brand": "舒快眠長效錠6.25毫克 Zodin CR Tablets 6.25mg",
+   "ingredient": "zolpidem tartrate",
+   "device": "長效錠｜處方藥",
+   "licenseNo": "衛部藥製字第059716號"
   }
  ]
 }
